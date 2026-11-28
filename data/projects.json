@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T22:43:44.327Z",
+  "updatedAt": "2026-11-28T22:51:01.193Z",
   "items": [
     {
       "name": "Todo App - Apple 风格",
@@ -13336,6 +13336,125 @@
       "icon": "megaphone",
       "bg": "linear-gradient(135deg, #713F12 0%, #A16207 100%)",
       "tool": "Web / Ad Network",
+      "hot": 0
+    },
+    {
+      "name": "Wizstar R1 - 一句话生成 Seedance 2.0 级商品视频",
+      "desc": "Wizstar 自研的 AI 视频模型，最多融合 9 张参考图与视频，生成 5-15 秒带原生音频的商品视频，动画与 3D 表现出众、可用输出率对标 Seedance 2.0 却只要三分之一价格；2026-11-27 登上 Product Hunt 当日榜第 1（275 票、Featured），会员可无限免费生成。",
+      "url": "https://wizstar.com/",
+      "category": "电商营销",
+      "tags": [
+        "PH 日榜#1",
+        "275 票",
+        "商品视频",
+        "Seedance 级",
+        "AI 数字人"
+      ],
+      "icon": "video",
+      "bg": "linear-gradient(135deg, #DD6B20 0%, #E53E3E 100%)",
+      "tool": "自研 Wizstar R1 视频模型",
+      "hot": 0
+    },
+    {
+      "name": "π RuView - 用普通 WiFi 信号隔墙监测呼吸心率",
+      "desc": "把普通 WiFi 信号变成实时空间智能：无需摄像头、无需穿戴设备，隔墙、黑暗中也能检测人员、测量呼吸与心率、追踪移动和房间状态；GitHub 105,408 星（2026-11-28 GitHub API 实测），是「无感生命体征监测」最具想象力的开源项目之一。",
+      "url": "https://github.com/ruvnet/RuView",
+      "category": "医疗健康",
+      "tags": [
+        "105.4K 星",
+        "WiFi 感知",
+        "生命体征",
+        "无摄像头",
+        "开源"
+      ],
+      "icon": "wifi",
+      "bg": "linear-gradient(135deg, #2C7A7B 0%, #319795 100%)",
+      "tool": "WiFi CSI / Rust / 机器学习",
+      "hot": 0
+    },
+    {
+      "name": "MR Office - 浏览器里最接近 Microsoft Office 的开源 AI 办公套件",
+      "desc": "在浏览器里编辑真实 Word、Excel、PowerPoint、PDF 和代码的开源 Office 编辑器，每个编辑器内置 Copilot 协同编辑，还提供 MCP 服务让 Claude、ChatGPT、Cursor、Codex 直接创建编辑文档、一行代码即可嵌入应用；GitHub 5,468 星（2026-11-28 实测），11 月建仓即冲上趋势榜。",
+      "url": "https://github.com/XinaTian/MROffice",
+      "category": "AI办公",
+      "tags": [
+        "5.5K 星",
+        "开源 Office",
+        "MCP 服务",
+        "Copilot",
+        "浏览器"
+      ],
+      "icon": "file-text",
+      "bg": "linear-gradient(135deg, #2C5282 0%, #2B6CB0 100%)",
+      "tool": "TypeScript / MCP / Copilot",
+      "hot": 0
+    },
+    {
+      "name": "nod - n8n 官方开源「有自己的电脑」的个人 Agent",
+      "desc": "n8n 官方出品的开源个人 Agent，拥有自己的电脑：能在真实网站上追发票、准备会议、取消试用，动手前会先征询你的同意，数据跑在自己机器上、模型随便选；GitHub 4,797 星（2026-11-28 实测，9 月建仓），本周增长 46% 登 GitHub Trending。",
+      "url": "https://github.com/n8n-io/nod",
+      "category": "Agent",
+      "tags": [
+        "4.8K 星",
+        "n8n 官方",
+        "个人 Agent",
+        "本地运行",
+        "开源"
+      ],
+      "icon": "bot",
+      "bg": "linear-gradient(135deg, #553C9A 0%, #6B46C1 100%)",
+      "tool": "TypeScript / n8n",
+      "hot": 0
+    },
+    {
+      "name": "fast-anything - 别整体重写 Rust，只重写最慢的 5%",
+      "desc": "先给应用做性能剖析，挑出最耗时的函数，让 coding agent 只把这段移植成 Rust 并验证行为一致才替换、可完整回滚；作者实测 Python 模糊去重从 4.91 秒降到 42 毫秒（116 倍），支持 Python/JS/TS/Ruby/Java/Go 等；GitHub 4,677 星（2026-11-28 实测），4 天暴涨约 4000 星。",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "category": "效率工具",
+      "tags": [
+        "4.7K 星",
+        "116 倍提速",
+        "Rust 热点移植",
+        "MCP",
+        "开源"
+      ],
+      "icon": "zap",
+      "bg": "linear-gradient(135deg, #4C51BF 0%, #5A67D8 100%)",
+      "tool": "Rust / Coding Agent / MCP",
+      "hot": 0
+    },
+    {
+      "name": "inference-optimisation-skill - 把本地大模型调参写成标准流程的 Agent 技能",
+      "desc": "把本地大模型推理提速从「玄学调参」变成可复现的标准流程：用爬山法系统搜索解码、投机解码、prefill、KV、启动、TTFT 等最优参数，适配任意硬件和量化方案；GitHub 2,920 星（2026-11-28 实测），11 月中旬建仓即登开源 AI 热榜。",
+      "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
+      "category": "AI工具",
+      "tags": [
+        "2.9K 星",
+        "推理提速",
+        "Agent 技能",
+        "本地 LLM",
+        "开源"
+      ],
+      "icon": "cpu",
+      "bg": "linear-gradient(135deg, #7B2CBF 0%, #B83280 100%)",
+      "tool": "Agent Skill / 爬山优化",
+      "hot": 0
+    },
+    {
+      "name": "mobile-agent-testers - 20 个 AI 测试员同时在 20 台手机上找 Bug",
+      "desc": "用 GitHub 免费 runner，让 20 个 Claude Code Agent 在 iOS 模拟器和 Android 模拟器上并行上手 20 台手机，自动发现流程断裂、翻译错误、布局错乱和无障碍问题，把移动端 QA 成本打下来；GitHub 2,700 星（2026-11-28 实测），11 月中旬建仓即登开源热榜。",
+      "url": "https://github.com/pierridotite/mobile-agent-testers",
+      "category": "效率工具",
+      "tags": [
+        "2.7K 星",
+        "20 台手机并行",
+        "移动 QA",
+        "Claude Code",
+        "开源"
+      ],
+      "icon": "smartphone",
+      "bg": "linear-gradient(135deg, #9C4221 0%, #C05621 100%)",
+      "tool": "Claude Code / iOS Simulator / Android",
       "hot": 0
     }
   ],

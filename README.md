@@ -4,13 +4,13 @@
 >
 > 👈 **返回主站对应模块**：[Vibe Coding 作品展](https://soycodetrail.top/vibe-coding)  ·  🏠 全站：[https://soycodetrail.top](https://soycodetrail.top)
 >
-> 🤖 本仓库内容由脚本自动同步自主站，**与网站保持实时同步**（source 数据变更 → GitHub Actions 推送即更新）。最近同步：2026-11-27 22:43:44 UTC
+> 🤖 本仓库内容由脚本自动同步自主站，**与网站保持实时同步**（source 数据变更 → GitHub Actions 推送即更新）。最近同步：2026-11-28 22:51:01 UTC
 
 ## 📚 系列展示站（更多精选内容，互相导流）
 
 - [DeepSeek Harness 插件库](https://github.com/soycodetrail/deepseek-harness-plugins) · [主站模块 ↗](https://soycodetrail.top/dsh-plugins) · [在线浏览 ↗](https://soycodetrail.github.io/deepseek-harness-plugins/)
 
-## 📑 内容导航（846 个条目 / 15 个分类）
+## 📑 内容导航（853 个条目 / 15 个分类）
 
 - [📁 Web 应用](#cat-web-应用)
 - [📁 AI 工具](#cat-ai-工具)
@@ -610,6 +610,8 @@
   标签：10.7K 星 / 国产开源 / 开箱即用 / 自主任务 / Agent
 - [mini-swe-agent - 100 行代码解决 GitHub Issue 的极简 Agent](https://github.com/SWE-agent/mini-swe-agent) — SWE-bench / SWE-agent 团队出品的极简编码 Agent：整个 Agent 类只有约 100 行 Python，只给模型 bash 一个工具、无需复杂配置，却在 SWE-bench Verified 上拿下 74%+ 的成绩，支持本地或 Docker 运行、任意模型接入；GitHub 10,143 星、MIT 开源，是「少即是多」的 Agent 典范。  
   标签：10.1K 星 / 100 行代码 / SWE-bench 74% / 极简 Agent / MIT
+- [nod - n8n 官方开源「有自己的电脑」的个人 Agent](https://github.com/n8n-io/nod) — n8n 官方出品的开源个人 Agent，拥有自己的电脑：能在真实网站上追发票、准备会议、取消试用，动手前会先征询你的同意，数据跑在自己机器上、模型随便选；GitHub 4,797 星（2026-11-28 实测，9 月建仓），本周增长 46% 登 GitHub Trending。  
+  标签：4.8K 星 / n8n 官方 / 个人 Agent / 本地运行 / 开源
 
 <a id="cat-效率工具" name="cat-效率工具"></a>
 
@@ -833,6 +835,10 @@
   标签：6.4K 星 / 单日+928 / 124 拒审模式 / 上架合规 / 开源技能包
 - [BMAD-METHOD - 敏捷 AI 驱动开发方法框架](https://github.com/bmad-code-org/BMAD-METHOD) — 把 AI 编码变成有纪律的敏捷流程：分析师、产品经理、架构师、开发者、QA 多角色协作，覆盖从头脑风暴到上线的完整链路；GitHub 55,792 星，是与 Spec Kit 齐名的爆款 AI 开发方法论项目。  
   标签：55.8K 星 / 敏捷开发 / 多角色协作 / SDD / 开源
+- [fast-anything - 别整体重写 Rust，只重写最慢的 5%](https://github.com/EL4CTEO/fast-anything) — 先给应用做性能剖析，挑出最耗时的函数，让 coding agent 只把这段移植成 Rust 并验证行为一致才替换、可完整回滚；作者实测 Python 模糊去重从 4.91 秒降到 42 毫秒（116 倍），支持 Python/JS/TS/Ruby/Java/Go 等；GitHub 4,677 星（2026-11-28 实测），4 天暴涨约 4000 星。  
+  标签：4.7K 星 / 116 倍提速 / Rust 热点移植 / MCP / 开源
+- [mobile-agent-testers - 20 个 AI 测试员同时在 20 台手机上找 Bug](https://github.com/pierridotite/mobile-agent-testers) — 用 GitHub 免费 runner，让 20 个 Claude Code Agent 在 iOS 模拟器和 Android 模拟器上并行上手 20 台手机，自动发现流程断裂、翻译错误、布局错乱和无障碍问题，把移动端 QA 成本打下来；GitHub 2,700 星（2026-11-28 实测），11 月中旬建仓即登开源热榜。  
+  标签：2.7K 星 / 20 台手机并行 / 移动 QA / Claude Code / 开源
 
 <a id="cat-游戏" name="cat-游戏"></a>
 
@@ -1176,6 +1182,8 @@
   标签：PH 日榜#1 / 299 票 / 会议转 PPT / Zoom 官方 / 可编辑
 - [MyClaw 3.0 - 给每个人配一支永不休眠的 AI 团队](https://myclaw.ai/) — 用 OpenClaw、Claude Code、Codex、Hermes Agent 等引擎组建 AI 同事，每人独立角色、工具、技能与 50+ 模型选择，共享记忆跑在常驻云电脑上、关掉笔记本也能干活，支持从 Web、Slack、Telegram、WhatsApp 派活；2026-11-25 登上 Product Hunt 当日榜第 1（337 票、61 评论）。  
   标签：PH 日榜#1 / 337 票 / AI 团队 / 共享记忆 / 50+ 模型
+- [MR Office - 浏览器里最接近 Microsoft Office 的开源 AI 办公套件](https://github.com/XinaTian/MROffice) — 在浏览器里编辑真实 Word、Excel、PowerPoint、PDF 和代码的开源 Office 编辑器，每个编辑器内置 Copilot 协同编辑，还提供 MCP 服务让 Claude、ChatGPT、Cursor、Codex 直接创建编辑文档、一行代码即可嵌入应用；GitHub 5,468 星（2026-11-28 实测），11 月建仓即冲上趋势榜。  
+  标签：5.5K 星 / 开源 Office / MCP 服务 / Copilot / 浏览器
 
 <a id="cat-教育学习" name="cat-教育学习"></a>
 
@@ -1527,6 +1535,8 @@
   标签：PH 周榜#3 / 427 票 / $15.5M A轮 / 广告 Agent / 视频生成
 - [distribution.dev - 一次投放覆盖整个开发者广告网络](https://distribution.dev/) — 由 daily.dev 与 DEV（dev.to）等开发者社区联合构建的开发者广告网络，设置一个广告活动即可同时在多个头部开发者网站投放、内容自动适配各站风格；2026-11-24 登上 Product Hunt 当日榜第 1（284 票），是独立开发者做增长的新型弹药房。  
   标签：PH 日榜#1 / 284 票 / 开发者广告 / 一次投放 / 增长
+- [Wizstar R1 - 一句话生成 Seedance 2.0 级商品视频](https://wizstar.com/) — Wizstar 自研的 AI 视频模型，最多融合 9 张参考图与视频，生成 5-15 秒带原生音频的商品视频，动画与 3D 表现出众、可用输出率对标 Seedance 2.0 却只要三分之一价格；2026-11-27 登上 Product Hunt 当日榜第 1（275 票、Featured），会员可无限免费生成。  
+  标签：PH 日榜#1 / 275 票 / 商品视频 / Seedance 级 / AI 数字人
 
 <a id="cat-音乐音频" name="cat-音乐音频"></a>
 
@@ -1661,6 +1671,8 @@
   标签：$19.9K/月 / RevenueCat 验证 / 2.2万用户 / AI 独立开发 / 健康追踪
 - [Brawler - 用 AI 给拳击动作打分的手机私教](https://wrestleai.app) — 上传空击、沙袋或对练视频，AI 自动评分站架、防守、步伐、组合拳与头部移动；据创始人自述由 Rork 一口气生成 10 万行代码，RevenueCat 验证近 30 天收入 55,118 美元、超 10 万次下载、App Store 4.8 星，是无技术背景创作者 vibe coding 的代表作。  
   标签：$55K/30天 / RevenueCat 验证 / 10万+下载 / 4.8 星 / AI 健身
+- [π RuView - 用普通 WiFi 信号隔墙监测呼吸心率](https://github.com/ruvnet/RuView) — 把普通 WiFi 信号变成实时空间智能：无需摄像头、无需穿戴设备，隔墙、黑暗中也能检测人员、测量呼吸与心率、追踪移动和房间状态；GitHub 105,408 星（2026-11-28 GitHub API 实测），是「无感生命体征监测」最具想象力的开源项目之一。  
+  标签：105.4K 星 / WiFi 感知 / 生命体征 / 无摄像头 / 开源
 
 <a id="cat-社交社区" name="cat-社交社区"></a>
 
@@ -1785,6 +1797,8 @@
   标签：78.8K 星 / GitHub Trending / 代码知识图谱 / 省 Token / 开源
 - [autoresearch - Karpathy 让 AI 自己搞科研的实验场](https://github.com/karpathy/autoresearch) — Andrej Karpathy 出品：让编码 Agent 在单 GPU 的 nanochat 训练环境里自主改代码、每 5 分钟跑一轮实验、按 val_bpb 指标自动保留或回滚改进，630 行代码把「AI 做科研」变成可复现循环；GitHub 100,708 星、13.8K fork，登上 Hacker News 热榜（208 分），是自主研究 Agent 的现象级项目。  
   标签：100.7K 星 / Karpathy 出品 / Hacker News / 自主研究 / 开源
+- [inference-optimisation-skill - 把本地大模型调参写成标准流程的 Agent 技能](https://github.com/sybil-solutions/inference-optimisation-skill) — 把本地大模型推理提速从「玄学调参」变成可复现的标准流程：用爬山法系统搜索解码、投机解码、prefill、KV、启动、TTFT 等最优参数，适配任意硬件和量化方案；GitHub 2,920 星（2026-11-28 实测），11 月中旬建仓即登开源 AI 热榜。  
+  标签：2.9K 星 / 推理提速 / Agent 技能 / 本地 LLM / 开源
 
 <a id="cat-web应用" name="cat-web应用"></a>
 
