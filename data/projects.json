@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T22:51:01.193Z",
+  "updatedAt": "2026-11-29T23:59:37.381Z",
   "items": [
     {
       "name": "Todo App - Apple 风格",
@@ -13455,6 +13455,125 @@
       "icon": "smartphone",
       "bg": "linear-gradient(135deg, #9C4221 0%, #C05621 100%)",
       "tool": "Claude Code / iOS Simulator / Android",
+      "hot": 0
+    },
+    {
+      "name": "Laper - 100% 用 AI 写出来的百万美金 AI 编剧软件",
+      "desc": "面向编剧、导演和分镜师的 AI 剧本软件：按行业标准排版、映射故事结构、自动拆解角色/场景/镜头清单，AI 只当帮手不代写；作者赵纯想用 Claude Code + Codex 写出 150 万行代码、每周 200 次提交，Stripe 验证 46,509 美元 MRR、1,433 个订阅（TrustMRR 2026-10），华人独立开发者的 vibe coding 标杆。",
+      "url": "https://laper.ai",
+      "category": "AI办公",
+      "tags": [
+        "$46.5K MRR",
+        "150万行AI代码",
+        "编剧软件",
+        "Stripe验证",
+        "独立开发"
+      ],
+      "icon": "film",
+      "bg": "linear-gradient(135deg, #3E2723 0%, #5D4037 100%)",
+      "tool": "Claude Code / OpenAI Codex",
+      "hot": 0
+    },
+    {
+      "name": "Post Bridge - 用 Cursor 做进 Stripe 收入榜第 3 的 Shopify 神器",
+      "desc": "把已有的 WordPress 博客挂到 Shopify 店铺的子目录下，让 SEO 权重全部沉淀在真正卖货的域名上，约 1 分钟接入、保留原编辑器与插件；独立开发者用 Cursor 做成，Stripe 验证 48,821 美元 MRR，位列 SHIPPED&PAID「AI 打造应用收入榜」全球第 3（2026-11 榜单）。",
+      "url": "https://postbridge.app",
+      "category": "电商营销",
+      "tags": [
+        "$48.8K MRR",
+        "收入榜第3",
+        "Shopify",
+        "SEO",
+        "Stripe验证"
+      ],
+      "icon": "shopping-bag",
+      "bg": "linear-gradient(135deg, #6A1B9A 0%, #C2185B 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "VIctory - 在 Windows 上原生运行 GTA VI 的开源项目",
+      "desc": "让玩家自备游戏文件，在 Windows 上原生跑 Xbox Series X|S 版的《GTA VI》，游戏 x86-64 代码原封不动在其进程内运行、底层由项目补齐并提前转换着色器与管线；GitHub 14,381 星（2026-11-30 实测），建仓即冲上 GitHub 新项目榜前列，是本月话题度最高的硬核逆向工程项目。",
+      "url": "https://github.com/Marvisak/VIctory",
+      "category": "游戏",
+      "tags": [
+        "14.4K 星",
+        "GTA VI",
+        "原生运行",
+        "逆向工程",
+        "开源"
+      ],
+      "icon": "gamepad-2",
+      "bg": "linear-gradient(135deg, #33691E 0%, #558B2F 100%)",
+      "tool": "C++ / Windows 逆向工程",
+      "hot": 0
+    },
+    {
+      "name": "Lemo-Opuscar - 99 种电影风格，让编码 Agent 用代码拍片",
+      "desc": "给编码 Agent 的 99 种电影/画面风格工具箱：选一种风格、讲一个故事，Claude Code 就用 canvas/WebGL 逐帧写出整部短片（自配乐、旁白、混音），不用视频生成模型也不用素材库；GitHub 22,820 星（2026-11-30 实测），单日涨约 2,935 星，是 code-native 影像创作的新范式。",
+      "url": "https://lemomo-ai.github.io/lemo-opuscar/",
+      "category": "设计创意",
+      "tags": [
+        "22.8K 星",
+        "99种电影风格",
+        "代码拍片",
+        "Claude Code",
+        "开源"
+      ],
+      "icon": "clapperboard",
+      "bg": "linear-gradient(135deg, #0F3460 0%, #16213E 100%)",
+      "tool": "Claude Code Plugin",
+      "hot": 0
+    },
+    {
+      "name": "deer-flow - 字节跳动开源的长程 SuperAgent 框架",
+      "desc": "字节跳动开源的超级 Agent 框架，用沙箱、记忆、工具、技能、子 Agent 与消息网关编排数分钟到数小时的长程任务，research / coding / 创作一把抓；GitHub 85,957 星（2026-11-30 实测），2.0 重写版发布即登顶 GitHub Trending 日榜。",
+      "url": "https://github.com/bytedance/deer-flow",
+      "category": "Agent",
+      "tags": [
+        "86K 星",
+        "字节跳动",
+        "SuperAgent",
+        "Trending榜首",
+        "开源"
+      ],
+      "icon": "workflow",
+      "bg": "linear-gradient(135deg, #004D40 0%, #00695C 100%)",
+      "tool": "Python / LangGraph",
+      "hot": 0
+    },
+    {
+      "name": "Instagram Agent Skill - 13 个技能包揽账号内容运营",
+      "desc": "为 Claude Code 打造的 13 个 /ig-* 技能，覆盖 Reels 脚本、爆款研究、caption 优化、去 AI 味、主页评分、一周排期与数据复盘，本地 Python 工具零依赖、按账号自身基线判断什么是真爆款；GitHub 10,391 星（2026-11-30 实测），11 月单月新增 6,511 星登上 GitHub 月榜。",
+      "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+      "category": "社交社区",
+      "tags": [
+        "10.4K 星",
+        "13个IG技能",
+        "内容运营",
+        "Agent Skill",
+        "开源"
+      ],
+      "icon": "camera",
+      "bg": "linear-gradient(135deg, #B71C1C 0%, #D32F2F 100%)",
+      "tool": "Claude Code / Agent Skills",
+      "hot": 0
+    },
+    {
+      "name": "AI Agents for Beginners - 微软官方 Agent 入门课",
+      "desc": "微软官方开源的 AI Agent 入门教程，从 Agent 基础概念到多 Agent 协作、工具调用、RAG 与 MCP 逐课实战，每章配可运行示例代码；GitHub 81,248 星（2026-11-30 实测），长期位居 GitHub Agent 学习类榜单前列，是入门 Agent 开发最热门的免费教材。",
+      "url": "https://github.com/microsoft/ai-agents-for-beginners",
+      "category": "教育学习",
+      "tags": [
+        "81K 星",
+        "微软官方",
+        "Agent教程",
+        "免费课程",
+        "开源"
+      ],
+      "icon": "graduation-cap",
+      "bg": "linear-gradient(135deg, #1A237E 0%, #283593 100%)",
+      "tool": "Microsoft / Python",
       "hot": 0
     }
   ],

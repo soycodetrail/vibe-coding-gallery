@@ -4,13 +4,13 @@
 >
 > 👈 **返回主站对应模块**：[Vibe Coding 作品展](https://soycodetrail.top/vibe-coding)  ·  🏠 全站：[https://soycodetrail.top](https://soycodetrail.top)
 >
-> 🤖 本仓库内容由脚本自动同步自主站，**与网站保持实时同步**（source 数据变更 → GitHub Actions 推送即更新）。最近同步：2026-11-28 22:51:01 UTC
+> 🤖 本仓库内容由脚本自动同步自主站，**与网站保持实时同步**（source 数据变更 → GitHub Actions 推送即更新）。最近同步：2026-11-29 23:59:37 UTC
 
 ## 📚 系列展示站（更多精选内容，互相导流）
 
 - [DeepSeek Harness 插件库](https://github.com/soycodetrail/deepseek-harness-plugins) · [主站模块 ↗](https://soycodetrail.top/dsh-plugins) · [在线浏览 ↗](https://soycodetrail.github.io/deepseek-harness-plugins/)
 
-## 📑 内容导航（853 个条目 / 15 个分类）
+## 📑 内容导航（860 个条目 / 15 个分类）
 
 - [📁 Web 应用](#cat-web-应用)
 - [📁 AI 工具](#cat-ai-工具)
@@ -612,6 +612,8 @@
   标签：10.1K 星 / 100 行代码 / SWE-bench 74% / 极简 Agent / MIT
 - [nod - n8n 官方开源「有自己的电脑」的个人 Agent](https://github.com/n8n-io/nod) — n8n 官方出品的开源个人 Agent，拥有自己的电脑：能在真实网站上追发票、准备会议、取消试用，动手前会先征询你的同意，数据跑在自己机器上、模型随便选；GitHub 4,797 星（2026-11-28 实测，9 月建仓），本周增长 46% 登 GitHub Trending。  
   标签：4.8K 星 / n8n 官方 / 个人 Agent / 本地运行 / 开源
+- [deer-flow - 字节跳动开源的长程 SuperAgent 框架](https://github.com/bytedance/deer-flow) — 字节跳动开源的超级 Agent 框架，用沙箱、记忆、工具、技能、子 Agent 与消息网关编排数分钟到数小时的长程任务，research / coding / 创作一把抓；GitHub 85,957 星（2026-11-30 实测），2.0 重写版发布即登顶 GitHub Trending 日榜。  
+  标签：86K 星 / 字节跳动 / SuperAgent / Trending榜首 / 开源
 
 <a id="cat-效率工具" name="cat-效率工具"></a>
 
@@ -1020,6 +1022,8 @@
   标签：PH 日榜#1 / 500 票 / AI 游戏引擎 / 字节+米哈游团队 / 一键发布
 - [PokeBonk - 一人用 AI 两周搓出的 3D 宝可梦割草爆款](https://pokebonk.com/) — 西班牙独立开发者 Charcher 借助 Blender + Claude Opus 生成 3D 资产、AI 辅助写代码，两周独自完成的 3D 宝可梦幸存者游戏：关都 151 只宝可梦、进化链、属性克制、多人联机一应俱全；2026-10-14 上线后预告片吸引 100 万人围观、注册玩家突破 50.4 万、数日内总玩家破 100 万，服务器被挤爆紧急扩容，登顶国内外游戏热榜。  
   标签：100 万+玩家 / 一人开发 / 两周完成 / 3D 割草 / 宝可梦
+- [VIctory - 在 Windows 上原生运行 GTA VI 的开源项目](https://github.com/Marvisak/VIctory) — 让玩家自备游戏文件，在 Windows 上原生跑 Xbox Series X|S 版的《GTA VI》，游戏 x86-64 代码原封不动在其进程内运行、底层由项目补齐并提前转换着色器与管线；GitHub 14,381 星（2026-11-30 实测），建仓即冲上 GitHub 新项目榜前列，是本月话题度最高的硬核逆向工程项目。  
+  标签：14.4K 星 / GTA VI / 原生运行 / 逆向工程 / 开源
 
 <a id="cat-金融财经" name="cat-金融财经"></a>
 
@@ -1184,6 +1188,8 @@
   标签：PH 日榜#1 / 337 票 / AI 团队 / 共享记忆 / 50+ 模型
 - [MR Office - 浏览器里最接近 Microsoft Office 的开源 AI 办公套件](https://github.com/XinaTian/MROffice) — 在浏览器里编辑真实 Word、Excel、PowerPoint、PDF 和代码的开源 Office 编辑器，每个编辑器内置 Copilot 协同编辑，还提供 MCP 服务让 Claude、ChatGPT、Cursor、Codex 直接创建编辑文档、一行代码即可嵌入应用；GitHub 5,468 星（2026-11-28 实测），11 月建仓即冲上趋势榜。  
   标签：5.5K 星 / 开源 Office / MCP 服务 / Copilot / 浏览器
+- [Laper - 100% 用 AI 写出来的百万美金 AI 编剧软件](https://laper.ai) — 面向编剧、导演和分镜师的 AI 剧本软件：按行业标准排版、映射故事结构、自动拆解角色/场景/镜头清单，AI 只当帮手不代写；作者赵纯想用 Claude Code + Codex 写出 150 万行代码、每周 200 次提交，Stripe 验证 46,509 美元 MRR、1,433 个订阅（TrustMRR 2026-10），华人独立开发者的 vibe coding 标杆。  
+  标签：$46.5K MRR / 150万行AI代码 / 编剧软件 / Stripe验证 / 独立开发
 
 <a id="cat-教育学习" name="cat-教育学习"></a>
 
@@ -1269,6 +1275,8 @@
   标签：54K 星 / Obsidian 官方 / 知识管理 / PKM / 开源
 - [深入理解 AI Agent - 李博杰的开源 Agent 教科书](https://github.com/bojieli/ai-agent-book) — 李博杰所著《深入理解 AI Agent：设计原理与工程实践》开源主仓库，放出全书正文、编译版 PDF 与 109 个可运行实验，系统讲透 Agent 的设计原理与工程落地，被开发者称为「Agent 领域的圣经」；GitHub 60,114 星、6,795 fork，稳居 AI 学习类榜单前列。  
   标签：60.1K 星 / 109 个实验 / 中文原创 / Agent 教程 / 开源书
+- [AI Agents for Beginners - 微软官方 Agent 入门课](https://github.com/microsoft/ai-agents-for-beginners) — 微软官方开源的 AI Agent 入门教程，从 Agent 基础概念到多 Agent 协作、工具调用、RAG 与 MCP 逐课实战，每章配可运行示例代码；GitHub 81,248 星（2026-11-30 实测），长期位居 GitHub Agent 学习类榜单前列，是入门 Agent 开发最热门的免费教材。  
+  标签：81K 星 / 微软官方 / Agent教程 / 免费课程 / 开源
 
 <a id="cat-设计创意" name="cat-设计创意"></a>
 
@@ -1440,6 +1448,8 @@
   标签：60K 星 / 设计品味 / 前端工程 / Agent Skills / 开源
 - [Screen Studio 4.0 - 像改文字一样剪辑录屏](https://screen.studio/) — Mac 上口碑爆棚的屏幕录制工具，自动完成缩放、运镜、音效与构图；4.0 带来玻璃放大镜、按转录文本剪辑、摄像头抠图、自动隐藏敏感信息、ProRes 与 4 倍速导出；2026-11-01 登上 Product Hunt 当日榜第 1（400+ 票）。  
   标签：PH 日榜#1 / 400+ 票 / 录屏工具 / 文本剪辑 / ProRes
+- [Lemo-Opuscar - 99 种电影风格，让编码 Agent 用代码拍片](https://lemomo-ai.github.io/lemo-opuscar/) — 给编码 Agent 的 99 种电影/画面风格工具箱：选一种风格、讲一个故事，Claude Code 就用 canvas/WebGL 逐帧写出整部短片（自配乐、旁白、混音），不用视频生成模型也不用素材库；GitHub 22,820 星（2026-11-30 实测），单日涨约 2,935 星，是 code-native 影像创作的新范式。  
+  标签：22.8K 星 / 99种电影风格 / 代码拍片 / Claude Code / 开源
 
 <a id="cat-电商营销" name="cat-电商营销"></a>
 
@@ -1537,6 +1547,8 @@
   标签：PH 日榜#1 / 284 票 / 开发者广告 / 一次投放 / 增长
 - [Wizstar R1 - 一句话生成 Seedance 2.0 级商品视频](https://wizstar.com/) — Wizstar 自研的 AI 视频模型，最多融合 9 张参考图与视频，生成 5-15 秒带原生音频的商品视频，动画与 3D 表现出众、可用输出率对标 Seedance 2.0 却只要三分之一价格；2026-11-27 登上 Product Hunt 当日榜第 1（275 票、Featured），会员可无限免费生成。  
   标签：PH 日榜#1 / 275 票 / 商品视频 / Seedance 级 / AI 数字人
+- [Post Bridge - 用 Cursor 做进 Stripe 收入榜第 3 的 Shopify 神器](https://postbridge.app) — 把已有的 WordPress 博客挂到 Shopify 店铺的子目录下，让 SEO 权重全部沉淀在真正卖货的域名上，约 1 分钟接入、保留原编辑器与插件；独立开发者用 Cursor 做成，Stripe 验证 48,821 美元 MRR，位列 SHIPPED&PAID「AI 打造应用收入榜」全球第 3（2026-11 榜单）。  
+  标签：$48.8K MRR / 收入榜第3 / Shopify / SEO / Stripe验证
 
 <a id="cat-音乐音频" name="cat-音乐音频"></a>
 
@@ -1730,6 +1742,8 @@
   标签：PH 日榜#3 / 271 票 / AI 角色扮演 / 实时视频 / 数字人
 - [AstrBot - 一个框架接入所有 IM 平台的 AI Agent](https://github.com/AstrBotDevs/AstrBot) — 一站式多平台 AI Agent 与聊天机器人框架，打通 QQ、企业微信、飞书、钉钉、Telegram、Slack 等主流 IM，集成大模型、多模态、MCP、Skills、知识库、Agent 沙箱与 1000+ 插件，被称为「OpenClaw 的国产替代」；GitHub 47,647 星、3,693 fork，持续高频迭代。  
   标签：47.6K 星 / 多平台 IM / 1000+ 插件 / Agent 沙箱 / 开源
+- [Instagram Agent Skill - 13 个技能包揽账号内容运营](https://github.com/Jakeschincariol/instagram-agent-skill) — 为 Claude Code 打造的 13 个 /ig-* 技能，覆盖 Reels 脚本、爆款研究、caption 优化、去 AI 味、主页评分、一周排期与数据复盘，本地 Python 工具零依赖、按账号自身基线判断什么是真爆款；GitHub 10,391 星（2026-11-30 实测），11 月单月新增 6,511 星登上 GitHub 月榜。  
+  标签：10.4K 星 / 13个IG技能 / 内容运营 / Agent Skill / 开源
 
 <a id="cat-ai工具" name="cat-ai工具"></a>
 
