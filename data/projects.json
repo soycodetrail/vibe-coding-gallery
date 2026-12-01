@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T23:59:37.381Z",
+  "updatedAt": "2026-12-01T00:57:22.480Z",
   "items": [
     {
       "name": "Todo App - Apple 风格",
@@ -13574,6 +13574,159 @@
       "icon": "graduation-cap",
       "bg": "linear-gradient(135deg, #1A237E 0%, #283593 100%)",
       "tool": "Microsoft / Python",
+      "hot": 0
+    },
+    {
+      "name": "PhoneBox - 把旧安卓手机变成桌面控制台",
+      "desc": "把闲置安卓手机变成 Windows / macOS / Linux 的桌面副屏与触控控制台，124 个小组件、30 套模板覆盖系统监控、AI 编码、媒体与自动化，USB 或 Wi-Fi 连接、无需云端；GitHub 9,409 星（2026-12-01 实测），本周 GitHub 飙升榜热门效率神器。",
+      "url": "https://github.com/ersinkoc/phonebox",
+      "category": "效率工具",
+      "tags": [
+        "9.4K 星",
+        "旧手机改造",
+        "桌面控制台",
+        "124小组件",
+        "开源"
+      ],
+      "icon": "smartphone",
+      "bg": "linear-gradient(135deg, #17323D 0%, #2A5A6B 100%)",
+      "tool": "Cross-platform / Vibe Coding",
+      "hot": 0
+    },
+    {
+      "name": "agent-autoloop - 让命令行 Agent 在后台自己接活",
+      "desc": "让你的命令行 Agent 在后台自己接活、自己跟进到底，平时不打扰，遇到拿不准的事才发卡片请你拍板，把 AI 变成不摸鱼的编外员工；GitHub 6,912 星（2026-12-01 实测），国产新锐项目、周增长榜前列。",
+      "url": "https://github.com/KKKKhazix/agent-autoloop",
+      "category": "Agent",
+      "tags": [
+        "6.9K 星",
+        "后台自动",
+        "人在回路",
+        "命令行Agent",
+        "开源"
+      ],
+      "icon": "workflow",
+      "bg": "linear-gradient(135deg, #2E0854 0%, #4B1D8F 100%)",
+      "tool": "CLI Agent / Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "llm.asm - 12 KB 裸机跑 Qwen3 的极限汇编",
+      "desc": "把 Qwen3-0.6B 推理压缩进 12 KB，还附带 22 KB 可裸机启动的操作系统，纯汇编手写、直接在 bare-metal 上跑大模型，极致硬核的 AI 推理实验；GitHub 4,139 星（2026-12-01 实测），5 天涨约 4 千星登上 GitHub 增速榜。",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "category": "AI 工具",
+      "tags": [
+        "4.1K 星",
+        "裸机推理",
+        "12KB",
+        "汇编",
+        "开源"
+      ],
+      "icon": "cpu",
+      "bg": "linear-gradient(135deg, #0F0F0F 0%, #434343 100%)",
+      "tool": "x86 Assembly",
+      "hot": 0
+    },
+    {
+      "name": "exact - Expo 官方 Agent Native 跨端构建框架",
+      "desc": "Expo 官方出品的 Agent Native 应用构建框架，基于 Rust、一次编写覆盖 Web / iOS / macOS / Android / Linux，高性能且专为编码 Agent 优化；GitHub 5,403 星（2026-12-01 实测），新建 30 天内冲上 5 千星的新锐基础设施。",
+      "url": "https://github.com/expo/exact",
+      "category": "Web 应用",
+      "tags": [
+        "5.4K 星",
+        "Expo官方",
+        "跨端框架",
+        "Rust",
+        "开源"
+      ],
+      "icon": "code",
+      "bg": "linear-gradient(135deg, #B01E1E 0%, #DE3C3C 100%)",
+      "tool": "Rust / Expo",
+      "hot": 0
+    },
+    {
+      "name": "Linger - 完全跑在本机的开源个人 Agent",
+      "desc": "完全跑在自己电脑上的开源个人 Agent，用模型与框架协同设计把 125B 大模型塞进 12GB 显卡（45.5 tokens/s），邮件、聊天、会议自动沉淀成私有记忆、还能组建 Agent 团队替你干活，本地推理零 token 费用；GitHub 5,571 星（2026-12-01 实测）。",
+      "url": "https://github.com/simplexai-labs/linger",
+      "category": "Agent",
+      "tags": [
+        "5.6K 星",
+        "本地Agent",
+        "125B模型",
+        "零token费",
+        "开源"
+      ],
+      "icon": "bot",
+      "bg": "linear-gradient(135deg, #0B2B26 0%, #1A4D42 100%)",
+      "tool": "Local LLM / PolyStrata",
+      "hot": 0
+    },
+    {
+      "name": "PortWatch VI - GTA VI 到底能不能在 PC 上跑",
+      "desc": "实时追踪「GTA VI 到底能不能在 PC 上跑」的社区移植进展，把全球玩家的逆向、重编译与模拟努力汇总成一个页面，话题性拉满；GitHub 7,907 星（2026-12-01 实测），单周暴涨约 7,450 星、登顶 GitHub 飙升榜第 6。",
+      "url": "https://github.com/4lwayz/portwatch-vi",
+      "category": "游戏",
+      "tags": [
+        "7.9K 星",
+        "GTA VI",
+        "周涨7450",
+        "硬件追踪",
+        "开源"
+      ],
+      "icon": "gamepad-2",
+      "bg": "linear-gradient(135deg, #5C1A1B 0%, #8E2B2D 100%)",
+      "tool": "GitHub Pages / Vibe Coding",
+      "hot": 0
+    },
+    {
+      "name": "AbMaxx - AI 腹肌教练，月入 4.7 万美元",
+      "desc": "拍照分析你的腹部形态、按体格与目标定制训练计划并追踪进度；RevenueCat 验证近 30 天收入 $47,034、MRR $24,302、6,924 个付费订阅、App Store 4.7 分（2,460 评分）（TrustMRR 2026-11-30），Lovable vibe coding 出来的健身变现爆款。",
+      "url": "https://abmaxx.app",
+      "category": "医疗健康",
+      "tags": [
+        "$47K月收入",
+        "AI健身",
+        "6924订阅",
+        "4.7分",
+        "Vibe Coding"
+      ],
+      "icon": "activity",
+      "bg": "linear-gradient(135deg, #1F3B4D 0%, #2E5E7E 100%)",
+      "tool": "Lovable",
+      "hot": 0
+    },
+    {
+      "name": "LocalRank.so - 本地 SEO 工具，累计收入 75 万美元",
+      "desc": "一站式本地 SEO 工具，帮代理商不招人也能让客户 30 天冲上 Google 第一；Stripe 验证 MRR $16,362、累计收入 $756,010（TrustMRR 2026-11-30），Cursor 开发的 B2B 变现标杆。",
+      "url": "https://localrank.so",
+      "category": "电商营销",
+      "tags": [
+        "$16K MRR",
+        "本地SEO",
+        "$756K累计",
+        "Cursor开发",
+        "B2B"
+      ],
+      "icon": "trending-up",
+      "bg": "linear-gradient(135deg, #274E13 0%, #3D7A1F 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "8Raise - AI 帮你找投资人，两个创始人 + Claude Code",
+      "desc": "描述你的融资需求，AI Agent 自动全网匹配投资人并给出邮箱、LinkedIn 与可查的背书理由，还能直接装进 Claude / ChatGPT / Gemini；€14,511 MRR、3,800+ 基金经理与创始人使用，两个创始人 + Claude Code 做成的金融垂直爆款。",
+      "url": "https://8raise.com",
+      "category": "金融财经",
+      "tags": [
+        "€14.5K MRR",
+        "融资Agent",
+        "3800+用户",
+        "Claude Code",
+        "金融"
+      ],
+      "icon": "target",
+      "bg": "linear-gradient(135deg, #3B2F2F 0%, #6B4F3F 100%)",
+      "tool": "Claude Code",
       "hot": 0
     }
   ],

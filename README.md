@@ -4,13 +4,13 @@
 >
 > 👈 **返回主站对应模块**：[Vibe Coding 作品展](https://soycodetrail.top/vibe-coding)  ·  🏠 全站：[https://soycodetrail.top](https://soycodetrail.top)
 >
-> 🤖 本仓库内容由脚本自动同步自主站，**与网站保持实时同步**（source 数据变更 → GitHub Actions 推送即更新）。最近同步：2026-11-29 23:59:37 UTC
+> 🤖 本仓库内容由脚本自动同步自主站，**与网站保持实时同步**（source 数据变更 → GitHub Actions 推送即更新）。最近同步：2026-12-01 00:57:22 UTC
 
 ## 📚 系列展示站（更多精选内容，互相导流）
 
 - [DeepSeek Harness 插件库](https://github.com/soycodetrail/deepseek-harness-plugins) · [主站模块 ↗](https://soycodetrail.top/dsh-plugins) · [在线浏览 ↗](https://soycodetrail.github.io/deepseek-harness-plugins/)
 
-## 📑 内容导航（860 个条目 / 15 个分类）
+## 📑 内容导航（869 个条目 / 15 个分类）
 
 - [📁 Web 应用](#cat-web-应用)
 - [📁 AI 工具](#cat-ai-工具)
@@ -100,6 +100,8 @@
   标签：PH 日榜#2 / 324 票 / YC 孵化 / 对话式建站 / Vibe Coding
 - [Tripmojo - 让同游伙伴都在看同一份计划的旅行 Agent](https://tripmojo.ai/) — 把散落在预订邮件里的机票、酒店信息收进共享行程，再在群聊里投票、查地点、跟踪航班变化与分摊费用——解决「旅程已经开始了，大家还没看同一份计划」的真实痛点；2026-11 周 Product Hunt 榜第 9（303 票）。  
   标签：PH 周榜#9 / 303 票 / 共享行程 / 群聊规划 / 费用分摊
+- [exact - Expo 官方 Agent Native 跨端构建框架](https://github.com/expo/exact) — Expo 官方出品的 Agent Native 应用构建框架，基于 Rust、一次编写覆盖 Web / iOS / macOS / Android / Linux，高性能且专为编码 Agent 优化；GitHub 5,403 星（2026-12-01 实测），新建 30 天内冲上 5 千星的新锐基础设施。  
+  标签：5.4K 星 / Expo官方 / 跨端框架 / Rust / 开源
 
 <a id="cat-ai-工具" name="cat-ai-工具"></a>
 
@@ -381,6 +383,8 @@
   标签：8.6K Star / 3天涨4895 / Rust 迁移 / 行为回放 / AI 编码
 - [Kolbo.AI - 一个订阅聚合 100 多种 AI 模型的创作工作台](https://kolbo.ai) — 用 Lovable、Cursor 与 Claude Code 打造的「AI 模型超市」，把 GPT、Claude、Midjourney、Suno、Kling、Veo、Flux、ElevenLabs 等 100+ 模型装进同一共享积分池；截至 2026-11-21 月经常性收入 48,223 美元、748 个付费订阅、累计营收 446,995 美元，经 Stripe / TrustMRR 验证，是 MissumAI 榜单上收入最高的 vibe coding 作品。  
   标签：$48K MRR / Stripe 验证 / 748 订阅 / 100+ 模型 / AI 聚合
+- [llm.asm - 12 KB 裸机跑 Qwen3 的极限汇编](https://github.com/alesha-pro/llm.asm) — 把 Qwen3-0.6B 推理压缩进 12 KB，还附带 22 KB 可裸机启动的操作系统，纯汇编手写、直接在 bare-metal 上跑大模型，极致硬核的 AI 推理实验；GitHub 4,139 星（2026-12-01 实测），5 天涨约 4 千星登上 GitHub 增速榜。  
+  标签：4.1K 星 / 裸机推理 / 12KB / 汇编 / 开源
 
 <a id="cat-agent" name="cat-agent"></a>
 
@@ -614,6 +618,10 @@
   标签：4.8K 星 / n8n 官方 / 个人 Agent / 本地运行 / 开源
 - [deer-flow - 字节跳动开源的长程 SuperAgent 框架](https://github.com/bytedance/deer-flow) — 字节跳动开源的超级 Agent 框架，用沙箱、记忆、工具、技能、子 Agent 与消息网关编排数分钟到数小时的长程任务，research / coding / 创作一把抓；GitHub 85,957 星（2026-11-30 实测），2.0 重写版发布即登顶 GitHub Trending 日榜。  
   标签：86K 星 / 字节跳动 / SuperAgent / Trending榜首 / 开源
+- [agent-autoloop - 让命令行 Agent 在后台自己接活](https://github.com/KKKKhazix/agent-autoloop) — 让你的命令行 Agent 在后台自己接活、自己跟进到底，平时不打扰，遇到拿不准的事才发卡片请你拍板，把 AI 变成不摸鱼的编外员工；GitHub 6,912 星（2026-12-01 实测），国产新锐项目、周增长榜前列。  
+  标签：6.9K 星 / 后台自动 / 人在回路 / 命令行Agent / 开源
+- [Linger - 完全跑在本机的开源个人 Agent](https://github.com/simplexai-labs/linger) — 完全跑在自己电脑上的开源个人 Agent，用模型与框架协同设计把 125B 大模型塞进 12GB 显卡（45.5 tokens/s），邮件、聊天、会议自动沉淀成私有记忆、还能组建 Agent 团队替你干活，本地推理零 token 费用；GitHub 5,571 星（2026-12-01 实测）。  
+  标签：5.6K 星 / 本地Agent / 125B模型 / 零token费 / 开源
 
 <a id="cat-效率工具" name="cat-效率工具"></a>
 
@@ -841,6 +849,8 @@
   标签：4.7K 星 / 116 倍提速 / Rust 热点移植 / MCP / 开源
 - [mobile-agent-testers - 20 个 AI 测试员同时在 20 台手机上找 Bug](https://github.com/pierridotite/mobile-agent-testers) — 用 GitHub 免费 runner，让 20 个 Claude Code Agent 在 iOS 模拟器和 Android 模拟器上并行上手 20 台手机，自动发现流程断裂、翻译错误、布局错乱和无障碍问题，把移动端 QA 成本打下来；GitHub 2,700 星（2026-11-28 实测），11 月中旬建仓即登开源热榜。  
   标签：2.7K 星 / 20 台手机并行 / 移动 QA / Claude Code / 开源
+- [PhoneBox - 把旧安卓手机变成桌面控制台](https://github.com/ersinkoc/phonebox) — 把闲置安卓手机变成 Windows / macOS / Linux 的桌面副屏与触控控制台，124 个小组件、30 套模板覆盖系统监控、AI 编码、媒体与自动化，USB 或 Wi-Fi 连接、无需云端；GitHub 9,409 星（2026-12-01 实测），本周 GitHub 飙升榜热门效率神器。  
+  标签：9.4K 星 / 旧手机改造 / 桌面控制台 / 124小组件 / 开源
 
 <a id="cat-游戏" name="cat-游戏"></a>
 
@@ -1024,6 +1034,8 @@
   标签：100 万+玩家 / 一人开发 / 两周完成 / 3D 割草 / 宝可梦
 - [VIctory - 在 Windows 上原生运行 GTA VI 的开源项目](https://github.com/Marvisak/VIctory) — 让玩家自备游戏文件，在 Windows 上原生跑 Xbox Series X|S 版的《GTA VI》，游戏 x86-64 代码原封不动在其进程内运行、底层由项目补齐并提前转换着色器与管线；GitHub 14,381 星（2026-11-30 实测），建仓即冲上 GitHub 新项目榜前列，是本月话题度最高的硬核逆向工程项目。  
   标签：14.4K 星 / GTA VI / 原生运行 / 逆向工程 / 开源
+- [PortWatch VI - GTA VI 到底能不能在 PC 上跑](https://github.com/4lwayz/portwatch-vi) — 实时追踪「GTA VI 到底能不能在 PC 上跑」的社区移植进展，把全球玩家的逆向、重编译与模拟努力汇总成一个页面，话题性拉满；GitHub 7,907 星（2026-12-01 实测），单周暴涨约 7,450 星、登顶 GitHub 飙升榜第 6。  
+  标签：7.9K 星 / GTA VI / 周涨7450 / 硬件追踪 / 开源
 
 <a id="cat-金融财经" name="cat-金融财经"></a>
 
@@ -1079,6 +1091,8 @@
   标签：50 万用户 / 45 天 / 估值工具 / 非技术创始人
 - [TheBold - 用创业执行记录换取投资人会面的 AI 融资台](https://thebold.vc) — 把融资准备变成可验证的门槛：跟踪并验证创业团队的真实进展与 traction、按投资人标准做针对性 AI 模拟面试，达标后才解锁配对投资人的日历直接预约；2026-11-17 登 Product Hunt 当日榜 #3（424 票、75 评论），把「找人引荐」改写成「先展示你做成了什么」。  
   标签：PH 日榜#3 / 424 票 / 融资 Agent / AI 模拟面试 / 执行验证
+- [8Raise - AI 帮你找投资人，两个创始人 + Claude Code](https://8raise.com) — 描述你的融资需求，AI Agent 自动全网匹配投资人并给出邮箱、LinkedIn 与可查的背书理由，还能直接装进 Claude / ChatGPT / Gemini；€14,511 MRR、3,800+ 基金经理与创始人使用，两个创始人 + Claude Code 做成的金融垂直爆款。  
+  标签：€14.5K MRR / 融资Agent / 3800+用户 / Claude Code / 金融
 
 <a id="cat-ai办公" name="cat-ai办公"></a>
 
@@ -1549,6 +1563,8 @@
   标签：PH 日榜#1 / 275 票 / 商品视频 / Seedance 级 / AI 数字人
 - [Post Bridge - 用 Cursor 做进 Stripe 收入榜第 3 的 Shopify 神器](https://postbridge.app) — 把已有的 WordPress 博客挂到 Shopify 店铺的子目录下，让 SEO 权重全部沉淀在真正卖货的域名上，约 1 分钟接入、保留原编辑器与插件；独立开发者用 Cursor 做成，Stripe 验证 48,821 美元 MRR，位列 SHIPPED&PAID「AI 打造应用收入榜」全球第 3（2026-11 榜单）。  
   标签：$48.8K MRR / 收入榜第3 / Shopify / SEO / Stripe验证
+- [LocalRank.so - 本地 SEO 工具，累计收入 75 万美元](https://localrank.so) — 一站式本地 SEO 工具，帮代理商不招人也能让客户 30 天冲上 Google 第一；Stripe 验证 MRR $16,362、累计收入 $756,010（TrustMRR 2026-11-30），Cursor 开发的 B2B 变现标杆。  
+  标签：$16K MRR / 本地SEO / $756K累计 / Cursor开发 / B2B
 
 <a id="cat-音乐音频" name="cat-音乐音频"></a>
 
@@ -1685,6 +1701,8 @@
   标签：$55K/30天 / RevenueCat 验证 / 10万+下载 / 4.8 星 / AI 健身
 - [π RuView - 用普通 WiFi 信号隔墙监测呼吸心率](https://github.com/ruvnet/RuView) — 把普通 WiFi 信号变成实时空间智能：无需摄像头、无需穿戴设备，隔墙、黑暗中也能检测人员、测量呼吸与心率、追踪移动和房间状态；GitHub 105,408 星（2026-11-28 GitHub API 实测），是「无感生命体征监测」最具想象力的开源项目之一。  
   标签：105.4K 星 / WiFi 感知 / 生命体征 / 无摄像头 / 开源
+- [AbMaxx - AI 腹肌教练，月入 4.7 万美元](https://abmaxx.app) — 拍照分析你的腹部形态、按体格与目标定制训练计划并追踪进度；RevenueCat 验证近 30 天收入 $47,034、MRR $24,302、6,924 个付费订阅、App Store 4.7 分（2,460 评分）（TrustMRR 2026-11-30），Lovable vibe coding 出来的健身变现爆款。  
+  标签：$47K月收入 / AI健身 / 6924订阅 / 4.7分 / Vibe Coding
 
 <a id="cat-社交社区" name="cat-社交社区"></a>
 
