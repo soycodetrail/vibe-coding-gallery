@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T00:57:22.480Z",
+  "updatedAt": "2026-12-03T03:11:14.843Z",
   "items": [
     {
       "name": "Todo App - Apple 风格",
@@ -13727,6 +13727,118 @@
       "icon": "target",
       "bg": "linear-gradient(135deg, #3B2F2F 0%, #6B4F3F 100%)",
       "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "Goose - Block 开源 AI Agent，5.7 万星",
+      "desc": "可扩展的开源 AI Agent，超越代码建议，能直接安装依赖、执行命令、编排工作流；GitHub 57,253 星（GitHub REST API 2026-12-02 实测），稳居本周 Trending 前排，Block/AAIF 出品。",
+      "url": "https://goose-docs.ai/",
+      "category": "Agent",
+      "tags": [
+        "5.7万星",
+        "Block开源",
+        "可扩展Agent",
+        "GitHub Trending"
+      ],
+      "icon": "bot",
+      "bg": "linear-gradient(135deg, #0F4C81 0%, #17A398 100%)",
+      "tool": "AI Agent",
+      "hot": 0
+    },
+    {
+      "name": "OpenBB - 开源金融数据平台，7.6 万星",
+      "desc": "面向分析师、量化交易员与 AI Agent 的开源金融数据平台，统一接入全球行情与基本面数据；GitHub 75,999 星（GitHub REST API 2026-12-02 实测），是金融财经领域最受欢迎的开源项目之一。",
+      "url": "https://openbb.co",
+      "category": "金融财经",
+      "tags": [
+        "7.6万星",
+        "开源金融",
+        "量化数据",
+        "AI Agent"
+      ],
+      "icon": "line-chart",
+      "bg": "linear-gradient(135deg, #0B2E59 0%, #1B6CA8 100%)",
+      "tool": "GitHub 开源",
+      "hot": 0
+    },
+    {
+      "name": "Twenty - 开源 Salesforce 替代，6.2 万星",
+      "desc": "为 AI 时代重新设计的开源 CRM，可自托管、完全可定制；GitHub 61,817 星（GitHub REST API 2026-12-02 实测），是开源销售/客户关系管理赛道的热门标杆。",
+      "url": "https://twenty.com",
+      "category": "效率工具",
+      "tags": [
+        "6.2万星",
+        "开源CRM",
+        "Salesforce替代",
+        "自托管"
+      ],
+      "icon": "contact",
+      "bg": "linear-gradient(135deg, #7C3AED 0%, #EC4899 100%)",
+      "tool": "GitHub 开源",
+      "hot": 0
+    },
+    {
+      "name": "PraisonAI - 私有化 AI Agent 框架，9841 星",
+      "desc": "面向高监管团队与普通用户的私有 AI Agent 框架，数据留在自己的环境里；GitHub 9,841 星（GitHub REST API 2026-12-02 实测），主打隐私合规与多 Agent 协作。",
+      "url": "https://praison.ai",
+      "category": "Agent",
+      "tags": [
+        "9841星",
+        "私有化Agent",
+        "隐私合规",
+        "开源"
+      ],
+      "icon": "shield-check",
+      "bg": "linear-gradient(135deg, #4F46E5 0%, #6D28D9 100%)",
+      "tool": "AI Agent",
+      "hot": 0
+    },
+    {
+      "name": "frontrun - AI 创投情报平台，月入 1.2 万美元",
+      "desc": "通过追踪投资人关注关系，比融资新闻提前数周发现初创公司；MRR $12,446、113 个付费订阅、累计收入 $49,789，Stripe API 验证（TrustMRR 2026-12-01），约 1,500 名 VC 与天使投资人使用。",
+      "url": "https://frontrun.vc",
+      "category": "金融财经",
+      "tags": [
+        "$12.4K MRR",
+        "Stripe验证",
+        "创投情报",
+        "MCP"
+      ],
+      "icon": "trending-up",
+      "bg": "linear-gradient(135deg, #B8860B 0%, #E8B830 100%)",
+      "tool": "AI Agent",
+      "hot": 0
+    },
+    {
+      "name": "notis.ai - WhatsApp AI 助手，月入 1.32 万美元",
+      "desc": "住在 WhatsApp 里的私人 AI 助手，把语音留言自动转成任务与提醒，无需用户养成新习惯；MRR $13,200、Stripe API 验证（TrustMRR 2026-12-02），一人运营的典型 AI 变现爆款。",
+      "url": "https://notis.ai",
+      "category": "AI办公",
+      "tags": [
+        "$13.2K MRR",
+        "Stripe验证",
+        "WhatsApp",
+        "语音转任务"
+      ],
+      "icon": "wand",
+      "bg": "linear-gradient(135deg, #2563EB 0%, #8B5CF6 100%)",
+      "tool": "AI Agent",
+      "hot": 0
+    },
+    {
+      "name": "Obvious - AI 软件工厂，Product Hunt 日榜冠军",
+      "desc": "把软件工程做成「软件工厂」：团队定义标准与计划，Agent 持续 QA，每个改动附带录屏、测试结果与风险矩阵作为证据；上线首日拿下 Product Hunt 日榜 #1（346 票、60 评论），并推出带最高 100 万美元责任险的 Obvious Seal 自主审批 PR。",
+      "url": "https://www.obvious.ai/",
+      "category": "AI工具",
+      "tags": [
+        "PH日榜#1",
+        "346票",
+        "软件工厂",
+        "$1M责任险"
+      ],
+      "icon": "factory",
+      "bg": "linear-gradient(135deg, #1E3A5F 0%, #2E8B9A 100%)",
+      "tool": "AI Agent",
       "hot": 0
     }
   ],

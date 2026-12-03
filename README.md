@@ -4,13 +4,13 @@
 >
 > 👈 **返回主站对应模块**：[Vibe Coding 作品展](https://soycodetrail.top/vibe-coding)  ·  🏠 全站：[https://soycodetrail.top](https://soycodetrail.top)
 >
-> 🤖 本仓库内容由脚本自动同步自主站，**与网站保持实时同步**（source 数据变更 → GitHub Actions 推送即更新）。最近同步：2026-12-01 00:57:22 UTC
+> 🤖 本仓库内容由脚本自动同步自主站，**与网站保持实时同步**（source 数据变更 → GitHub Actions 推送即更新）。最近同步：2026-12-03 03:11:14 UTC
 
 ## 📚 系列展示站（更多精选内容，互相导流）
 
 - [DeepSeek Harness 插件库](https://github.com/soycodetrail/deepseek-harness-plugins) · [主站模块 ↗](https://soycodetrail.top/dsh-plugins) · [在线浏览 ↗](https://soycodetrail.github.io/deepseek-harness-plugins/)
 
-## 📑 内容导航（869 个条目 / 15 个分类）
+## 📑 内容导航（876 个条目 / 15 个分类）
 
 - [📁 Web 应用](#cat-web-应用)
 - [📁 AI 工具](#cat-ai-工具)
@@ -622,6 +622,10 @@
   标签：6.9K 星 / 后台自动 / 人在回路 / 命令行Agent / 开源
 - [Linger - 完全跑在本机的开源个人 Agent](https://github.com/simplexai-labs/linger) — 完全跑在自己电脑上的开源个人 Agent，用模型与框架协同设计把 125B 大模型塞进 12GB 显卡（45.5 tokens/s），邮件、聊天、会议自动沉淀成私有记忆、还能组建 Agent 团队替你干活，本地推理零 token 费用；GitHub 5,571 星（2026-12-01 实测）。  
   标签：5.6K 星 / 本地Agent / 125B模型 / 零token费 / 开源
+- [Goose - Block 开源 AI Agent，5.7 万星](https://goose-docs.ai/) — 可扩展的开源 AI Agent，超越代码建议，能直接安装依赖、执行命令、编排工作流；GitHub 57,253 星（GitHub REST API 2026-12-02 实测），稳居本周 Trending 前排，Block/AAIF 出品。  
+  标签：5.7万星 / Block开源 / 可扩展Agent / GitHub Trending
+- [PraisonAI - 私有化 AI Agent 框架，9841 星](https://praison.ai) — 面向高监管团队与普通用户的私有 AI Agent 框架，数据留在自己的环境里；GitHub 9,841 星（GitHub REST API 2026-12-02 实测），主打隐私合规与多 Agent 协作。  
+  标签：9841星 / 私有化Agent / 隐私合规 / 开源
 
 <a id="cat-效率工具" name="cat-效率工具"></a>
 
@@ -851,6 +855,8 @@
   标签：2.7K 星 / 20 台手机并行 / 移动 QA / Claude Code / 开源
 - [PhoneBox - 把旧安卓手机变成桌面控制台](https://github.com/ersinkoc/phonebox) — 把闲置安卓手机变成 Windows / macOS / Linux 的桌面副屏与触控控制台，124 个小组件、30 套模板覆盖系统监控、AI 编码、媒体与自动化，USB 或 Wi-Fi 连接、无需云端；GitHub 9,409 星（2026-12-01 实测），本周 GitHub 飙升榜热门效率神器。  
   标签：9.4K 星 / 旧手机改造 / 桌面控制台 / 124小组件 / 开源
+- [Twenty - 开源 Salesforce 替代，6.2 万星](https://twenty.com) — 为 AI 时代重新设计的开源 CRM，可自托管、完全可定制；GitHub 61,817 星（GitHub REST API 2026-12-02 实测），是开源销售/客户关系管理赛道的热门标杆。  
+  标签：6.2万星 / 开源CRM / Salesforce替代 / 自托管
 
 <a id="cat-游戏" name="cat-游戏"></a>
 
@@ -1093,6 +1099,10 @@
   标签：PH 日榜#3 / 424 票 / 融资 Agent / AI 模拟面试 / 执行验证
 - [8Raise - AI 帮你找投资人，两个创始人 + Claude Code](https://8raise.com) — 描述你的融资需求，AI Agent 自动全网匹配投资人并给出邮箱、LinkedIn 与可查的背书理由，还能直接装进 Claude / ChatGPT / Gemini；€14,511 MRR、3,800+ 基金经理与创始人使用，两个创始人 + Claude Code 做成的金融垂直爆款。  
   标签：€14.5K MRR / 融资Agent / 3800+用户 / Claude Code / 金融
+- [OpenBB - 开源金融数据平台，7.6 万星](https://openbb.co) — 面向分析师、量化交易员与 AI Agent 的开源金融数据平台，统一接入全球行情与基本面数据；GitHub 75,999 星（GitHub REST API 2026-12-02 实测），是金融财经领域最受欢迎的开源项目之一。  
+  标签：7.6万星 / 开源金融 / 量化数据 / AI Agent
+- [frontrun - AI 创投情报平台，月入 1.2 万美元](https://frontrun.vc) — 通过追踪投资人关注关系，比融资新闻提前数周发现初创公司；MRR $12,446、113 个付费订阅、累计收入 $49,789，Stripe API 验证（TrustMRR 2026-12-01），约 1,500 名 VC 与天使投资人使用。  
+  标签：$12.4K MRR / Stripe验证 / 创投情报 / MCP
 
 <a id="cat-ai办公" name="cat-ai办公"></a>
 
@@ -1204,6 +1214,8 @@
   标签：5.5K 星 / 开源 Office / MCP 服务 / Copilot / 浏览器
 - [Laper - 100% 用 AI 写出来的百万美金 AI 编剧软件](https://laper.ai) — 面向编剧、导演和分镜师的 AI 剧本软件：按行业标准排版、映射故事结构、自动拆解角色/场景/镜头清单，AI 只当帮手不代写；作者赵纯想用 Claude Code + Codex 写出 150 万行代码、每周 200 次提交，Stripe 验证 46,509 美元 MRR、1,433 个订阅（TrustMRR 2026-10），华人独立开发者的 vibe coding 标杆。  
   标签：$46.5K MRR / 150万行AI代码 / 编剧软件 / Stripe验证 / 独立开发
+- [notis.ai - WhatsApp AI 助手，月入 1.32 万美元](https://notis.ai) — 住在 WhatsApp 里的私人 AI 助手，把语音留言自动转成任务与提醒，无需用户养成新习惯；MRR $13,200、Stripe API 验证（TrustMRR 2026-12-02），一人运营的典型 AI 变现爆款。  
+  标签：$13.2K MRR / Stripe验证 / WhatsApp / 语音转任务
 
 <a id="cat-教育学习" name="cat-教育学习"></a>
 
@@ -1831,6 +1843,8 @@
   标签：100.7K 星 / Karpathy 出品 / Hacker News / 自主研究 / 开源
 - [inference-optimisation-skill - 把本地大模型调参写成标准流程的 Agent 技能](https://github.com/sybil-solutions/inference-optimisation-skill) — 把本地大模型推理提速从「玄学调参」变成可复现的标准流程：用爬山法系统搜索解码、投机解码、prefill、KV、启动、TTFT 等最优参数，适配任意硬件和量化方案；GitHub 2,920 星（2026-11-28 实测），11 月中旬建仓即登开源 AI 热榜。  
   标签：2.9K 星 / 推理提速 / Agent 技能 / 本地 LLM / 开源
+- [Obvious - AI 软件工厂，Product Hunt 日榜冠军](https://www.obvious.ai/) — 把软件工程做成「软件工厂」：团队定义标准与计划，Agent 持续 QA，每个改动附带录屏、测试结果与风险矩阵作为证据；上线首日拿下 Product Hunt 日榜 #1（346 票、60 评论），并推出带最高 100 万美元责任险的 Obvious Seal 自主审批 PR。  
+  标签：PH日榜#1 / 346票 / 软件工厂 / $1M责任险
 
 <a id="cat-web应用" name="cat-web应用"></a>
 
