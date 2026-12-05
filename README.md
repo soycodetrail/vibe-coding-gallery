@@ -4,13 +4,13 @@
 >
 > 👈 **返回主站对应模块**：[Vibe Coding 作品展](https://soycodetrail.top/vibe-coding)  ·  🏠 全站：[https://soycodetrail.top](https://soycodetrail.top)
 >
-> 🤖 本仓库内容由脚本自动同步自主站，**与网站保持实时同步**（source 数据变更 → GitHub Actions 推送即更新）。最近同步：2026-12-03 03:11:14 UTC
+> 🤖 本仓库内容由脚本自动同步自主站，**与网站保持实时同步**（source 数据变更 → GitHub Actions 推送即更新）。最近同步：2026-12-05 10:01:00 UTC
 
 ## 📚 系列展示站（更多精选内容，互相导流）
 
 - [DeepSeek Harness 插件库](https://github.com/soycodetrail/deepseek-harness-plugins) · [主站模块 ↗](https://soycodetrail.top/dsh-plugins) · [在线浏览 ↗](https://soycodetrail.github.io/deepseek-harness-plugins/)
 
-## 📑 内容导航（876 个条目 / 15 个分类）
+## 📑 内容导航（883 个条目 / 15 个分类）
 
 - [📁 Web 应用](#cat-web-应用)
 - [📁 AI 工具](#cat-ai-工具)
@@ -102,6 +102,8 @@
   标签：PH 周榜#9 / 303 票 / 共享行程 / 群聊规划 / 费用分摊
 - [exact - Expo 官方 Agent Native 跨端构建框架](https://github.com/expo/exact) — Expo 官方出品的 Agent Native 应用构建框架，基于 Rust、一次编写覆盖 Web / iOS / macOS / Android / Linux，高性能且专为编码 Agent 优化；GitHub 5,403 星（2026-12-01 实测），新建 30 天内冲上 5 千星的新锐基础设施。  
   标签：5.4K 星 / Expo官方 / 跨端框架 / Rust / 开源
+- [unkernel - 浏览器里一秒启动的真实 Linux 内核](https://unkernel.dev/) — 把真正的 Linux 7.x 内核编译成 WebAssembly，配 aarch64 CPU 模拟器与 JIT，让未修改的 Alpine / Debian 程序直接在浏览器或 Node.js 里跑；70ms 到 /init、0.3 秒出提示符、页面仅约 10MB，支持 fork/mmap 真 MMU、WebGL/WebGPU 图形、串口蓝牙 USB；GitHub 约 6.3K Star、三日涨 4,600+，被开发者称为「浏览器里的裸机 Linux」。  
+  标签：6.3K Star / 真Linux内核 / WASM / 浏览器
 
 <a id="cat-ai-工具" name="cat-ai-工具"></a>
 
@@ -385,6 +387,8 @@
   标签：$48K MRR / Stripe 验证 / 748 订阅 / 100+ 模型 / AI 聚合
 - [llm.asm - 12 KB 裸机跑 Qwen3 的极限汇编](https://github.com/alesha-pro/llm.asm) — 把 Qwen3-0.6B 推理压缩进 12 KB，还附带 22 KB 可裸机启动的操作系统，纯汇编手写、直接在 bare-metal 上跑大模型，极致硬核的 AI 推理实验；GitHub 4,139 星（2026-12-01 实测），5 天涨约 4 千星登上 GitHub 增速榜。  
   标签：4.1K 星 / 裸机推理 / 12KB / 汇编 / 开源
+- [nvdriver - 用纯 Rust 重写的 NVIDIA 开源内核驱动](https://github.com/nvdriver/nvdriver) — 用 #![no_std] Rust 从零实现 NVIDIA GPU 的 Linux 内核驱动 nvidia_rs.ko，可直接跑官方 nvidia-smi / CUDA / PyTorch / llama.cpp 用户态，还解除了矿卡算力、P2P、NVENC 会话等人为限制；在 Tesla V100 上 77/77 项 CUDA 一致性通过、超频后带宽提升约 26%，登上 GitHub 趋势榜约 6.7K Star、单日 +6,000+，是本月最硬核的「反闭源驱动」话题项目。  
+  标签：6.7K Star / 单日+6000 / Rust驱动 / CUDA
 
 <a id="cat-agent" name="cat-agent"></a>
 
@@ -1303,6 +1307,8 @@
   标签：60.1K 星 / 109 个实验 / 中文原创 / Agent 教程 / 开源书
 - [AI Agents for Beginners - 微软官方 Agent 入门课](https://github.com/microsoft/ai-agents-for-beginners) — 微软官方开源的 AI Agent 入门教程，从 Agent 基础概念到多 Agent 协作、工具调用、RAG 与 MCP 逐课实战，每章配可运行示例代码；GitHub 81,248 星（2026-11-30 实测），长期位居 GitHub Agent 学习类榜单前列，是入门 Agent 开发最热门的免费教材。  
   标签：81K 星 / 微软官方 / Agent教程 / 免费课程 / 开源
+- [Jane Street Agent Skills - 顶级量化厂的苏格拉底导师技能](https://github.com/janestreet/agent_skills) — 全球顶级量化交易公司 Jane Street 官方开源的 Agent 技能库，首个技能 socratic-tutor 把大模型变成严格的私人导师：先诊断、画出 0-5 级技能地图、一次只问一个问题、间隔复习并终期评估；从内部日常工具导出分享，登上 GitHub 趋势榜约 16K Star（当日 +700+），是「大厂内部 Agent 玩法」的稀缺样本。  
+  标签：16K Star / Jane Street官方 / 苏格拉底导师 / Trending
 
 <a id="cat-设计创意" name="cat-设计创意"></a>
 
@@ -1476,6 +1482,10 @@
   标签：PH 日榜#1 / 400+ 票 / 录屏工具 / 文本剪辑 / ProRes
 - [Lemo-Opuscar - 99 种电影风格，让编码 Agent 用代码拍片](https://lemomo-ai.github.io/lemo-opuscar/) — 给编码 Agent 的 99 种电影/画面风格工具箱：选一种风格、讲一个故事，Claude Code 就用 canvas/WebGL 逐帧写出整部短片（自配乐、旁白、混音），不用视频生成模型也不用素材库；GitHub 22,820 星（2026-11-30 实测），单日涨约 2,935 星，是 code-native 影像创作的新范式。  
   标签：22.8K 星 / 99种电影风格 / 代码拍片 / Claude Code / 开源
+- [Forma - 给 AI Agent 用的 1.2MB 纯 Rust 3D 建模引擎](https://github.com/wrong-nebula/forma) — 用纯 Rust 重写 headless Blender 的 3D B-rep 建模引擎，冷启动导出比 bpy 快 77-89 倍、体积缩小约 530 倍，任务成功率从 79% 提到 95-100%；提供 CLI / WASM / MCP 四种接入方式，被 GitHub 十二月趋势榜列为当日涨星黑马（约 7.4K Star、单日 +3,000+），一句话就能让编码 Agent 造出可打印的实体零件。  
+  标签：7.4K Star / 单日+3000 / Rust 3D引擎 / MCP
+- [Apple Design Skill - 给编码 Agent 的 Apple HIG 设计审查官](https://github.com/dickwu/apple-design-skill) — 把 Apple 人机界面指南（123 个官方页面）做成可被 Claude Code / Cursor / Codex 加载的设计审查技能，覆盖 Flutter、Tauri、Electron、React Native 等跨平台框架，能从截图和源码两个维度检查无障碍、暗色模式、Liquid Glass、Apple Pay 等规范并给出逐条修复建议；GitHub 约 6.1K Star、单日 +800+，是「让 AI 生成界面不再千篇一律」的当红设计技能包。  
+  标签：6.1K Star / Apple HIG / 设计审查 / Trending
 
 <a id="cat-电商营销" name="cat-电商营销"></a>
 
@@ -1577,6 +1587,8 @@
   标签：$48.8K MRR / 收入榜第3 / Shopify / SEO / Stripe验证
 - [LocalRank.so - 本地 SEO 工具，累计收入 75 万美元](https://localrank.so) — 一站式本地 SEO 工具，帮代理商不招人也能让客户 30 天冲上 Google 第一；Stripe 验证 MRR $16,362、累计收入 $756,010（TrustMRR 2026-11-30），Cursor 开发的 B2B 变现标杆。  
   标签：$16K MRR / 本地SEO / $756K累计 / Cursor开发 / B2B
+- [getebook.ai - Claude Code 搓出、月入 3.5 万美元的 AI 电子书工厂](https://getebook.ai) — 输入一句话主题，Booker 自动生成书名、大纲、逐章正文并设计封面，导出可直接上架 Amazon KDP / Apple Books / Etsy 的 PDF、EPUB、DOCX；Claude Code 打造、付费验证近 30 天收入 35,469 美元（Shipped & Paid / TrustMRR Stripe 验证）、12,000+ 创作者在用，是「用 AI 把知识变成睡后收入」的典型变现爆款。  
+  标签：$35K/30天 / Stripe验证 / AI电子书 / 12K+创作者
 
 <a id="cat-音乐音频" name="cat-音乐音频"></a>
 
@@ -1715,6 +1727,8 @@
   标签：105.4K 星 / WiFi 感知 / 生命体征 / 无摄像头 / 开源
 - [AbMaxx - AI 腹肌教练，月入 4.7 万美元](https://abmaxx.app) — 拍照分析你的腹部形态、按体格与目标定制训练计划并追踪进度；RevenueCat 验证近 30 天收入 $47,034、MRR $24,302、6,924 个付费订阅、App Store 4.7 分（2,460 评分）（TrustMRR 2026-11-30），Lovable vibe coding 出来的健身变现爆款。  
   标签：$47K月收入 / AI健身 / 6924订阅 / 4.7分 / Vibe Coding
+- [athletedata MCP - 把 Garmin/WHOOP 塞进 Claude 的健康数据 MCP](https://www.athletedata.health/mcp) — 把 Garmin、WHOOP、Oura、COROS、Apple Health、Zwift 等 40+ 运动健康 App 的数据统一接入 Claude 和 ChatGPT，用自然语言查训练负荷、睡眠、HRV、VO2max，还能把聊好的训练计划直接推送到手表；独立双人团队打造，2026-12-03 上线 Product Hunt 拿下当日榜 #5、238 票、37 评论，是「MCP 连接真实世界数据」的高完成度样本。  
+  标签：PH日榜#5 / 238票 / 40+设备 / MCP
 
 <a id="cat-社交社区" name="cat-社交社区"></a>
 

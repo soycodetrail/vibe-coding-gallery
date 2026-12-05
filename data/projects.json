@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T03:11:14.843Z",
+  "updatedAt": "2026-12-05T10:01:00.157Z",
   "items": [
     {
       "name": "Todo App - Apple 风格",
@@ -13839,6 +13839,118 @@
       "icon": "factory",
       "bg": "linear-gradient(135deg, #1E3A5F 0%, #2E8B9A 100%)",
       "tool": "AI Agent",
+      "hot": 0
+    },
+    {
+      "name": "Forma - 给 AI Agent 用的 1.2MB 纯 Rust 3D 建模引擎",
+      "desc": "用纯 Rust 重写 headless Blender 的 3D B-rep 建模引擎，冷启动导出比 bpy 快 77-89 倍、体积缩小约 530 倍，任务成功率从 79% 提到 95-100%；提供 CLI / WASM / MCP 四种接入方式，被 GitHub 十二月趋势榜列为当日涨星黑马（约 7.4K Star、单日 +3,000+），一句话就能让编码 Agent 造出可打印的实体零件。",
+      "url": "https://github.com/wrong-nebula/forma",
+      "category": "设计创意",
+      "tags": [
+        "7.4K Star",
+        "单日+3000",
+        "Rust 3D引擎",
+        "MCP"
+      ],
+      "icon": "box",
+      "bg": "linear-gradient(135deg, #3a3a3a 0%, #6b6b6b 100%)",
+      "tool": "Claude Code / Codex / Cursor（MCP）",
+      "hot": 0
+    },
+    {
+      "name": "Jane Street Agent Skills - 顶级量化厂的苏格拉底导师技能",
+      "desc": "全球顶级量化交易公司 Jane Street 官方开源的 Agent 技能库，首个技能 socratic-tutor 把大模型变成严格的私人导师：先诊断、画出 0-5 级技能地图、一次只问一个问题、间隔复习并终期评估；从内部日常工具导出分享，登上 GitHub 趋势榜约 16K Star（当日 +700+），是「大厂内部 Agent 玩法」的稀缺样本。",
+      "url": "https://github.com/janestreet/agent_skills",
+      "category": "教育学习",
+      "tags": [
+        "16K Star",
+        "Jane Street官方",
+        "苏格拉底导师",
+        "Trending"
+      ],
+      "icon": "graduation-cap",
+      "bg": "linear-gradient(135deg, #154360 0%, #1a5276 100%)",
+      "tool": "Claude Code / Cursor / 聊天机器人（SKILL.md）",
+      "hot": 0
+    },
+    {
+      "name": "unkernel - 浏览器里一秒启动的真实 Linux 内核",
+      "desc": "把真正的 Linux 7.x 内核编译成 WebAssembly，配 aarch64 CPU 模拟器与 JIT，让未修改的 Alpine / Debian 程序直接在浏览器或 Node.js 里跑；70ms 到 /init、0.3 秒出提示符、页面仅约 10MB，支持 fork/mmap 真 MMU、WebGL/WebGPU 图形、串口蓝牙 USB；GitHub 约 6.3K Star、三日涨 4,600+，被开发者称为「浏览器里的裸机 Linux」。",
+      "url": "https://unkernel.dev/",
+      "category": "Web 应用",
+      "tags": [
+        "6.3K Star",
+        "真Linux内核",
+        "WASM",
+        "浏览器"
+      ],
+      "icon": "terminal",
+      "bg": "linear-gradient(135deg, #2a8a5b 0%, #0d3b2e 100%)",
+      "tool": "WebAssembly / Rust / C（npx unkernel）",
+      "hot": 0
+    },
+    {
+      "name": "Apple Design Skill - 给编码 Agent 的 Apple HIG 设计审查官",
+      "desc": "把 Apple 人机界面指南（123 个官方页面）做成可被 Claude Code / Cursor / Codex 加载的设计审查技能，覆盖 Flutter、Tauri、Electron、React Native 等跨平台框架，能从截图和源码两个维度检查无障碍、暗色模式、Liquid Glass、Apple Pay 等规范并给出逐条修复建议；GitHub 约 6.1K Star、单日 +800+，是「让 AI 生成界面不再千篇一律」的当红设计技能包。",
+      "url": "https://github.com/dickwu/apple-design-skill",
+      "category": "设计创意",
+      "tags": [
+        "6.1K Star",
+        "Apple HIG",
+        "设计审查",
+        "Trending"
+      ],
+      "icon": "pen-tool",
+      "bg": "linear-gradient(135deg, #3b2667 0%, #bc78ec 100%)",
+      "tool": "Claude Code / Cursor / Codex（Agent Skill）",
+      "hot": 0
+    },
+    {
+      "name": "nvdriver - 用纯 Rust 重写的 NVIDIA 开源内核驱动",
+      "desc": "用 #![no_std] Rust 从零实现 NVIDIA GPU 的 Linux 内核驱动 nvidia_rs.ko，可直接跑官方 nvidia-smi / CUDA / PyTorch / llama.cpp 用户态，还解除了矿卡算力、P2P、NVENC 会话等人为限制；在 Tesla V100 上 77/77 项 CUDA 一致性通过、超频后带宽提升约 26%，登上 GitHub 趋势榜约 6.7K Star、单日 +6,000+，是本月最硬核的「反闭源驱动」话题项目。",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "category": "AI 工具",
+      "tags": [
+        "6.7K Star",
+        "单日+6000",
+        "Rust驱动",
+        "CUDA"
+      ],
+      "icon": "circuit-board",
+      "bg": "linear-gradient(135deg, #76b900 0%, #4a7c00 100%)",
+      "tool": "Rust（no_std 内核模块）",
+      "hot": 0
+    },
+    {
+      "name": "getebook.ai - Claude Code 搓出、月入 3.5 万美元的 AI 电子书工厂",
+      "desc": "输入一句话主题，Booker 自动生成书名、大纲、逐章正文并设计封面，导出可直接上架 Amazon KDP / Apple Books / Etsy 的 PDF、EPUB、DOCX；Claude Code 打造、付费验证近 30 天收入 35,469 美元（Shipped & Paid / TrustMRR Stripe 验证）、12,000+ 创作者在用，是「用 AI 把知识变成睡后收入」的典型变现爆款。",
+      "url": "https://getebook.ai",
+      "category": "电商营销",
+      "tags": [
+        "$35K/30天",
+        "Stripe验证",
+        "AI电子书",
+        "12K+创作者"
+      ],
+      "icon": "book-open",
+      "bg": "linear-gradient(135deg, #602808 0%, #964b00 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "athletedata MCP - 把 Garmin/WHOOP 塞进 Claude 的健康数据 MCP",
+      "desc": "把 Garmin、WHOOP、Oura、COROS、Apple Health、Zwift 等 40+ 运动健康 App 的数据统一接入 Claude 和 ChatGPT，用自然语言查训练负荷、睡眠、HRV、VO2max，还能把聊好的训练计划直接推送到手表；独立双人团队打造，2026-12-03 上线 Product Hunt 拿下当日榜 #5、238 票、37 评论，是「MCP 连接真实世界数据」的高完成度样本。",
+      "url": "https://www.athletedata.health/mcp",
+      "category": "医疗健康",
+      "tags": [
+        "PH日榜#5",
+        "238票",
+        "40+设备",
+        "MCP"
+      ],
+      "icon": "heart-pulse",
+      "bg": "linear-gradient(135deg, #0099f7 0%, #f11712 100%)",
+      "tool": "MCP / Claude / ChatGPT",
       "hot": 0
     }
   ],
