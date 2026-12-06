@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T10:01:00.157Z",
+  "updatedAt": "2026-12-06T22:01:52.504Z",
   "items": [
     {
       "name": "Todo App - Apple 风格",
@@ -13951,6 +13951,166 @@
       "icon": "heart-pulse",
       "bg": "linear-gradient(135deg, #0099f7 0%, #f11712 100%)",
       "tool": "MCP / Claude / ChatGPT",
+      "hot": 0
+    },
+    {
+      "name": "rtk - 让编码 Agent 的 Token 消耗直接砍掉 60-90%",
+      "desc": "单个 Rust 二进制、零依赖的 CLI 代理：拦截 Claude Code、Codex 等工具最常见的开发命令输出，压缩后再喂给模型，官方实测可省 60-90% Token。GitHub 8.9 万+ Star（2026-12-06 API 实测 88,967），Apache-2.0 开源，是 Vibe Coding 圈最热门的「省钱基础设施」之一。",
+      "url": "https://www.rtk-ai.app",
+      "category": "效率工具",
+      "tags": [
+        "8.9万 Star",
+        "省 60-90% Token",
+        "Rust 单文件",
+        "Apache-2.0"
+      ],
+      "icon": "zap",
+      "bg": "linear-gradient(135deg, #0A3529 0%, #1B7F5A 100%)",
+      "tool": "Rust / CLI 代理",
+      "hot": 0
+    },
+    {
+      "name": "agent-orchestrator - 从任务一路管到合并 PR 的 Agent 舰队控制台",
+      "desc": "把一群编码 Agent 当舰队来指挥：规划、执行、监督，直到任务合并成 PR；桌面端覆盖 macOS/Windows/Linux，还有 iPhone 与 Android App，支持 Claude Code、Codex 及 35+ 编码 Agent。GitHub 1.55 万+ Star（2026-12-06 API 实测 15,526），Apache-2.0 开源。",
+      "url": "https://orchestrator.inc",
+      "category": "Agent",
+      "tags": [
+        "1.55万 Star",
+        "Agent 舰队",
+        "任务到合并 PR",
+        "跨平台"
+      ],
+      "icon": "network",
+      "bg": "linear-gradient(135deg, #2A1850 0%, #6D4AFF 100%)",
+      "tool": "TypeScript / Claude Code + Codex",
+      "hot": 0
+    },
+    {
+      "name": "ohmygame - 一人游戏工作室，用 AI 把想法直接做成游戏",
+      "desc": "开源的一人游戏工作室：把游戏画布、素材、逻辑与 AI 生成能力收进同一个 App，带自己的模型 Key 就能从零做出可玩的游戏，不用先搭一整套工具链。GitHub 5,619 Star（2026-12-06 API 实测）、Apache-2.0，是 2026 年 12 月 AI 编码新品榜上增长最快的小团队游戏工具之一。",
+      "url": "https://ohmygame.ai/",
+      "category": "游戏",
+      "tags": [
+        "5619 Star",
+        "一人游戏工作室",
+        "游戏画布",
+        "开源"
+      ],
+      "icon": "gamepad-2",
+      "bg": "linear-gradient(135deg, #5B2A86 0%, #E94F8A 100%)",
+      "tool": "TypeScript / AI 游戏工作室",
+      "hot": 0
+    },
+    {
+      "name": "video-shotcraft - 让 Claude Code 拍出可编辑的电影感产品短片",
+      "desc": "给 Claude Code 与 Codex 装的 AI 视频技能：内置 124 张镜头配方卡、150 段动效预览、节拍同步与声音设计，用 Remotion 生成真正可编辑的产品宣传片，还能导出剪映工程。GitHub 2.5 万+ Star（2026-12-06 API 实测 25,354），单日涨约 2,700★，是增长最快的 AI 视频 Agent 技能之一。",
+      "url": "https://github.com/Vincentwei1021/video-shotcraft",
+      "category": "音乐音频",
+      "tags": [
+        "2.5万 Star",
+        "124 镜头模板",
+        "剪映导出",
+        "Apache-2.0"
+      ],
+      "icon": "film",
+      "bg": "linear-gradient(135deg, #18182B 0%, #EF4A6B 100%)",
+      "tool": "Claude Code / Codex + Remotion",
+      "hot": 0
+    },
+    {
+      "name": "SoundBoost.ai - 一句话「混」出母带，月入 3.7 万美元",
+      "desc": "上传音轨后用自然语言描述想要的音色（「像 Billie Eilish」「宽立体声场」），或贴一条 Spotify 链接做参考，几秒拿到专业母带；站内已完成 75 万+ 次母带处理。TrustMRR 经 Stripe + RevenueCat 验证：MRR 3.71 万美元、约 3,100 个付费订阅、近 30 天现金收入 6.05 万美元、累计 42.1 万美元，且零广告投放。",
+      "url": "https://soundboost.ai",
+      "category": "音乐音频",
+      "tags": [
+        "$37.1K MRR",
+        "Stripe 验证",
+        "75万+母带",
+        "零广告"
+      ],
+      "icon": "music",
+      "bg": "linear-gradient(135deg, #2C0A3D 0%, #B14AED 100%)",
+      "tool": "AI 音频模型 / 自研",
+      "hot": 0
+    },
+    {
+      "name": "StoryShort - 无人露脸短视频工厂，月入 2.1 万美元",
+      "desc": "输入文字提示就自动产出适合 TikTok / YouTube 的无人露脸爆款短视频，法国前验光师 Samuel Rondot 一人从零做起来。TrustMRR 经 Stripe 验证：MRR 2.10 万美元、381 个活跃订阅、累计收入 62.5 万美元、约 2.7 万用户，并曾以 120 万美元挂牌求售。",
+      "url": "https://www.storyshort.ai",
+      "category": "电商营销",
+      "tags": [
+        "$21K MRR",
+        "Stripe 验证",
+        "2.7万用户",
+        "无人露脸视频"
+      ],
+      "icon": "video",
+      "bg": "linear-gradient(135deg, #7A1E3C 0%, #FF6F61 100%)",
+      "tool": "AI 视频生成 / 自动化发布",
+      "hot": 0
+    },
+    {
+      "name": "Episode - 把 Figma 设计稿变成能真实 A/B 测试的落地页",
+      "desc": "把 URL、Figma 文件、Claude Design 导出或一句提示变成符合品牌规范的落地页与配套广告，生成的是可编辑页面而非截图，还能用真实访客做 A/B/C 测试，并接通 HubSpot、Salesforce、GA4、Zapier。2026-11-30 登上 Product Hunt 当日榜第 2（285-296 票），是「设计到转化」闭环的新热门。",
+      "url": "https://www.useepisode.com",
+      "category": "设计创意",
+      "tags": [
+        "PH 日榜#2",
+        "约296票",
+        "A/B 测试",
+        "Figma 导入"
+      ],
+      "icon": "palette",
+      "bg": "linear-gradient(135deg, #183153 0%, #4A90D9 100%)",
+      "tool": "Claude Design / Figma / AI 建站",
+      "hot": 0
+    },
+    {
+      "name": "Fere AI 2.0 - 选一个策略 Agent，让它 24 小时替你交易",
+      "desc": "自主交易平台：挑选美股、ETF 或主流加密货币策略 Agent，每个 Agent 都用大白话解释策略、公开完整回测记录，再用 USDC 注资 24/7 自动交易；带自动止盈止损和仅本人可提款的 Coinbase 托管钱包。2026-11-30 拿下 Product Hunt 当日榜第 1（331-347 票）。",
+      "url": "https://fereai.xyz",
+      "category": "金融财经",
+      "tags": [
+        "PH 日榜#1",
+        "约347票",
+        "策略 Agent",
+        "Coinbase 托管"
+      ],
+      "icon": "line-chart",
+      "bg": "linear-gradient(135deg, #002E3B 0%, #00A6A6 100%)",
+      "tool": "AI Trading Agent / Coinbase",
+      "hot": 0
+    },
+    {
+      "name": "Yadaphone - 浏览器里打国际长途，比运营商便宜 50 倍",
+      "desc": "不用装 App、不用实名，打开浏览器就能给 180+ 国家的手机和座机打电话，低至每分钟 0.02 欧元，按分钟付费、首通免费，还带通话录音和团队席位。独立开发者用 Cursor 做出来，Shipped & Paid 记录其近 30 天收入 13,593 美元（支付渠道验证）。",
+      "url": "https://yadaphone.com",
+      "category": "Web 应用",
+      "tags": [
+        "$13.6K/30天",
+        "收入验证",
+        "180+国家",
+        "Cursor 打造"
+      ],
+      "icon": "phone",
+      "bg": "linear-gradient(135deg, #003B5C 0%, #00A8E8 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "One - 给 AI Agent 装上权限与审计的信任层",
+      "desc": "连接一次 Gmail、Stripe、Linear 等工具，账号归你所有；再按「每个 Agent、每个 App、每个动作」发放最小权限，越界调用直接 403，所有操作留有完整审计记录，一键即可撤销。知识库已验证 1,129+ 平台的 166,776+ 工具，SOC 2 Type II；2026-12-03 Product Hunt 周榜第 10（295 票），官方公告完成 400 万美元种子轮。",
+      "url": "https://withone.ai",
+      "category": "AI 工具",
+      "tags": [
+        "PH 周榜#10",
+        "$4M 种子轮",
+        "16.6万工具",
+        "SOC 2"
+      ],
+      "icon": "shield-check",
+      "bg": "linear-gradient(135deg, #1A2940 0%, #3F5E8C 100%)",
+      "tool": "OAuth 2.1 / Agent 权限层",
       "hot": 0
     }
   ],

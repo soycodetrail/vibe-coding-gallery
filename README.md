@@ -4,13 +4,13 @@
 >
 > 👈 **返回主站对应模块**：[Vibe Coding 作品展](https://soycodetrail.top/vibe-coding)  ·  🏠 全站：[https://soycodetrail.top](https://soycodetrail.top)
 >
-> 🤖 本仓库内容由脚本自动同步自主站，**与网站保持实时同步**（source 数据变更 → GitHub Actions 推送即更新）。最近同步：2026-12-05 10:01:00 UTC
+> 🤖 本仓库内容由脚本自动同步自主站，**与网站保持实时同步**（source 数据变更 → GitHub Actions 推送即更新）。最近同步：2026-12-06 22:01:52 UTC
 
 ## 📚 系列展示站（更多精选内容，互相导流）
 
 - [DeepSeek Harness 插件库](https://github.com/soycodetrail/deepseek-harness-plugins) · [主站模块 ↗](https://soycodetrail.top/dsh-plugins) · [在线浏览 ↗](https://soycodetrail.github.io/deepseek-harness-plugins/)
 
-## 📑 内容导航（883 个条目 / 15 个分类）
+## 📑 内容导航（893 个条目 / 15 个分类）
 
 - [📁 Web 应用](#cat-web-应用)
 - [📁 AI 工具](#cat-ai-工具)
@@ -104,6 +104,8 @@
   标签：5.4K 星 / Expo官方 / 跨端框架 / Rust / 开源
 - [unkernel - 浏览器里一秒启动的真实 Linux 内核](https://unkernel.dev/) — 把真正的 Linux 7.x 内核编译成 WebAssembly，配 aarch64 CPU 模拟器与 JIT，让未修改的 Alpine / Debian 程序直接在浏览器或 Node.js 里跑；70ms 到 /init、0.3 秒出提示符、页面仅约 10MB，支持 fork/mmap 真 MMU、WebGL/WebGPU 图形、串口蓝牙 USB；GitHub 约 6.3K Star、三日涨 4,600+，被开发者称为「浏览器里的裸机 Linux」。  
   标签：6.3K Star / 真Linux内核 / WASM / 浏览器
+- [Yadaphone - 浏览器里打国际长途，比运营商便宜 50 倍](https://yadaphone.com) — 不用装 App、不用实名，打开浏览器就能给 180+ 国家的手机和座机打电话，低至每分钟 0.02 欧元，按分钟付费、首通免费，还带通话录音和团队席位。独立开发者用 Cursor 做出来，Shipped & Paid 记录其近 30 天收入 13,593 美元（支付渠道验证）。  
+  标签：$13.6K/30天 / 收入验证 / 180+国家 / Cursor 打造
 
 <a id="cat-ai-工具" name="cat-ai-工具"></a>
 
@@ -389,6 +391,8 @@
   标签：4.1K 星 / 裸机推理 / 12KB / 汇编 / 开源
 - [nvdriver - 用纯 Rust 重写的 NVIDIA 开源内核驱动](https://github.com/nvdriver/nvdriver) — 用 #![no_std] Rust 从零实现 NVIDIA GPU 的 Linux 内核驱动 nvidia_rs.ko，可直接跑官方 nvidia-smi / CUDA / PyTorch / llama.cpp 用户态，还解除了矿卡算力、P2P、NVENC 会话等人为限制；在 Tesla V100 上 77/77 项 CUDA 一致性通过、超频后带宽提升约 26%，登上 GitHub 趋势榜约 6.7K Star、单日 +6,000+，是本月最硬核的「反闭源驱动」话题项目。  
   标签：6.7K Star / 单日+6000 / Rust驱动 / CUDA
+- [One - 给 AI Agent 装上权限与审计的信任层](https://withone.ai) — 连接一次 Gmail、Stripe、Linear 等工具，账号归你所有；再按「每个 Agent、每个 App、每个动作」发放最小权限，越界调用直接 403，所有操作留有完整审计记录，一键即可撤销。知识库已验证 1,129+ 平台的 166,776+ 工具，SOC 2 Type II；2026-12-03 Product Hunt 周榜第 10（295 票），官方公告完成 400 万美元种子轮。  
+  标签：PH 周榜#10 / $4M 种子轮 / 16.6万工具 / SOC 2
 
 <a id="cat-agent" name="cat-agent"></a>
 
@@ -630,6 +634,8 @@
   标签：5.7万星 / Block开源 / 可扩展Agent / GitHub Trending
 - [PraisonAI - 私有化 AI Agent 框架，9841 星](https://praison.ai) — 面向高监管团队与普通用户的私有 AI Agent 框架，数据留在自己的环境里；GitHub 9,841 星（GitHub REST API 2026-12-02 实测），主打隐私合规与多 Agent 协作。  
   标签：9841星 / 私有化Agent / 隐私合规 / 开源
+- [agent-orchestrator - 从任务一路管到合并 PR 的 Agent 舰队控制台](https://orchestrator.inc) — 把一群编码 Agent 当舰队来指挥：规划、执行、监督，直到任务合并成 PR；桌面端覆盖 macOS/Windows/Linux，还有 iPhone 与 Android App，支持 Claude Code、Codex 及 35+ 编码 Agent。GitHub 1.55 万+ Star（2026-12-06 API 实测 15,526），Apache-2.0 开源。  
+  标签：1.55万 Star / Agent 舰队 / 任务到合并 PR / 跨平台
 
 <a id="cat-效率工具" name="cat-效率工具"></a>
 
@@ -861,6 +867,8 @@
   标签：9.4K 星 / 旧手机改造 / 桌面控制台 / 124小组件 / 开源
 - [Twenty - 开源 Salesforce 替代，6.2 万星](https://twenty.com) — 为 AI 时代重新设计的开源 CRM，可自托管、完全可定制；GitHub 61,817 星（GitHub REST API 2026-12-02 实测），是开源销售/客户关系管理赛道的热门标杆。  
   标签：6.2万星 / 开源CRM / Salesforce替代 / 自托管
+- [rtk - 让编码 Agent 的 Token 消耗直接砍掉 60-90%](https://www.rtk-ai.app) — 单个 Rust 二进制、零依赖的 CLI 代理：拦截 Claude Code、Codex 等工具最常见的开发命令输出，压缩后再喂给模型，官方实测可省 60-90% Token。GitHub 8.9 万+ Star（2026-12-06 API 实测 88,967），Apache-2.0 开源，是 Vibe Coding 圈最热门的「省钱基础设施」之一。  
+  标签：8.9万 Star / 省 60-90% Token / Rust 单文件 / Apache-2.0
 
 <a id="cat-游戏" name="cat-游戏"></a>
 
@@ -1046,6 +1054,8 @@
   标签：14.4K 星 / GTA VI / 原生运行 / 逆向工程 / 开源
 - [PortWatch VI - GTA VI 到底能不能在 PC 上跑](https://github.com/4lwayz/portwatch-vi) — 实时追踪「GTA VI 到底能不能在 PC 上跑」的社区移植进展，把全球玩家的逆向、重编译与模拟努力汇总成一个页面，话题性拉满；GitHub 7,907 星（2026-12-01 实测），单周暴涨约 7,450 星、登顶 GitHub 飙升榜第 6。  
   标签：7.9K 星 / GTA VI / 周涨7450 / 硬件追踪 / 开源
+- [ohmygame - 一人游戏工作室，用 AI 把想法直接做成游戏](https://ohmygame.ai/) — 开源的一人游戏工作室：把游戏画布、素材、逻辑与 AI 生成能力收进同一个 App，带自己的模型 Key 就能从零做出可玩的游戏，不用先搭一整套工具链。GitHub 5,619 Star（2026-12-06 API 实测）、Apache-2.0，是 2026 年 12 月 AI 编码新品榜上增长最快的小团队游戏工具之一。  
+  标签：5619 Star / 一人游戏工作室 / 游戏画布 / 开源
 
 <a id="cat-金融财经" name="cat-金融财经"></a>
 
@@ -1107,6 +1117,8 @@
   标签：7.6万星 / 开源金融 / 量化数据 / AI Agent
 - [frontrun - AI 创投情报平台，月入 1.2 万美元](https://frontrun.vc) — 通过追踪投资人关注关系，比融资新闻提前数周发现初创公司；MRR $12,446、113 个付费订阅、累计收入 $49,789，Stripe API 验证（TrustMRR 2026-12-01），约 1,500 名 VC 与天使投资人使用。  
   标签：$12.4K MRR / Stripe验证 / 创投情报 / MCP
+- [Fere AI 2.0 - 选一个策略 Agent，让它 24 小时替你交易](https://fereai.xyz) — 自主交易平台：挑选美股、ETF 或主流加密货币策略 Agent，每个 Agent 都用大白话解释策略、公开完整回测记录，再用 USDC 注资 24/7 自动交易；带自动止盈止损和仅本人可提款的 Coinbase 托管钱包。2026-11-30 拿下 Product Hunt 当日榜第 1（331-347 票）。  
+  标签：PH 日榜#1 / 约347票 / 策略 Agent / Coinbase 托管
 
 <a id="cat-ai办公" name="cat-ai办公"></a>
 
@@ -1486,6 +1498,8 @@
   标签：7.4K Star / 单日+3000 / Rust 3D引擎 / MCP
 - [Apple Design Skill - 给编码 Agent 的 Apple HIG 设计审查官](https://github.com/dickwu/apple-design-skill) — 把 Apple 人机界面指南（123 个官方页面）做成可被 Claude Code / Cursor / Codex 加载的设计审查技能，覆盖 Flutter、Tauri、Electron、React Native 等跨平台框架，能从截图和源码两个维度检查无障碍、暗色模式、Liquid Glass、Apple Pay 等规范并给出逐条修复建议；GitHub 约 6.1K Star、单日 +800+，是「让 AI 生成界面不再千篇一律」的当红设计技能包。  
   标签：6.1K Star / Apple HIG / 设计审查 / Trending
+- [Episode - 把 Figma 设计稿变成能真实 A/B 测试的落地页](https://www.useepisode.com) — 把 URL、Figma 文件、Claude Design 导出或一句提示变成符合品牌规范的落地页与配套广告，生成的是可编辑页面而非截图，还能用真实访客做 A/B/C 测试，并接通 HubSpot、Salesforce、GA4、Zapier。2026-11-30 登上 Product Hunt 当日榜第 2（285-296 票），是「设计到转化」闭环的新热门。  
+  标签：PH 日榜#2 / 约296票 / A/B 测试 / Figma 导入
 
 <a id="cat-电商营销" name="cat-电商营销"></a>
 
@@ -1589,6 +1603,8 @@
   标签：$16K MRR / 本地SEO / $756K累计 / Cursor开发 / B2B
 - [getebook.ai - Claude Code 搓出、月入 3.5 万美元的 AI 电子书工厂](https://getebook.ai) — 输入一句话主题，Booker 自动生成书名、大纲、逐章正文并设计封面，导出可直接上架 Amazon KDP / Apple Books / Etsy 的 PDF、EPUB、DOCX；Claude Code 打造、付费验证近 30 天收入 35,469 美元（Shipped & Paid / TrustMRR Stripe 验证）、12,000+ 创作者在用，是「用 AI 把知识变成睡后收入」的典型变现爆款。  
   标签：$35K/30天 / Stripe验证 / AI电子书 / 12K+创作者
+- [StoryShort - 无人露脸短视频工厂，月入 2.1 万美元](https://www.storyshort.ai) — 输入文字提示就自动产出适合 TikTok / YouTube 的无人露脸爆款短视频，法国前验光师 Samuel Rondot 一人从零做起来。TrustMRR 经 Stripe 验证：MRR 2.10 万美元、381 个活跃订阅、累计收入 62.5 万美元、约 2.7 万用户，并曾以 120 万美元挂牌求售。  
+  标签：$21K MRR / Stripe 验证 / 2.7万用户 / 无人露脸视频
 
 <a id="cat-音乐音频" name="cat-音乐音频"></a>
 
@@ -1648,6 +1664,10 @@
   标签：10K Star / 周增 2998 / 视频剪辑 / 本地处理 / Agent Skill
 - [Backspin - 在浏览器里跟着真实唱盘学打碟的交互课程](https://backspin-dj.web.app) — 把双黑胶唱盘与混音台搬进浏览器，21 节短视频课程手把手教混音、对拍、EQ 与搓盘，点「Show me」先演示再让你上手并精准指出错在哪，内置练习曲目、无需设备与账号；2026-11-21 登上 Product Hunt 当日榜第 7（99 票）。  
   标签：PH 日榜#7 / 99 票 / 浏览器打碟 / 21 节课 / 免费
+- [video-shotcraft - 让 Claude Code 拍出可编辑的电影感产品短片](https://github.com/Vincentwei1021/video-shotcraft) — 给 Claude Code 与 Codex 装的 AI 视频技能：内置 124 张镜头配方卡、150 段动效预览、节拍同步与声音设计，用 Remotion 生成真正可编辑的产品宣传片，还能导出剪映工程。GitHub 2.5 万+ Star（2026-12-06 API 实测 25,354），单日涨约 2,700★，是增长最快的 AI 视频 Agent 技能之一。  
+  标签：2.5万 Star / 124 镜头模板 / 剪映导出 / Apache-2.0
+- [SoundBoost.ai - 一句话「混」出母带，月入 3.7 万美元](https://soundboost.ai) — 上传音轨后用自然语言描述想要的音色（「像 Billie Eilish」「宽立体声场」），或贴一条 Spotify 链接做参考，几秒拿到专业母带；站内已完成 75 万+ 次母带处理。TrustMRR 经 Stripe + RevenueCat 验证：MRR 3.71 万美元、约 3,100 个付费订阅、近 30 天现金收入 6.05 万美元、累计 42.1 万美元，且零广告投放。  
+  标签：$37.1K MRR / Stripe 验证 / 75万+母带 / 零广告
 
 <a id="cat-医疗健康" name="cat-医疗健康"></a>
 
