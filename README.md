@@ -4,13 +4,13 @@
 >
 > 👈 **返回主站对应模块**：[Vibe Coding 作品展](https://soycodetrail.top/vibe-coding)  ·  🏠 全站：[https://soycodetrail.top](https://soycodetrail.top)
 >
-> 🤖 本仓库内容由脚本自动同步自主站，**与网站保持实时同步**（source 数据变更 → GitHub Actions 推送即更新）。最近同步：2026-12-06 22:01:52 UTC
+> 🤖 本仓库内容由脚本自动同步自主站，**与网站保持实时同步**（source 数据变更 → GitHub Actions 推送即更新）。最近同步：2026-12-08 10:01:05 UTC
 
 ## 📚 系列展示站（更多精选内容，互相导流）
 
 - [DeepSeek Harness 插件库](https://github.com/soycodetrail/deepseek-harness-plugins) · [主站模块 ↗](https://soycodetrail.top/dsh-plugins) · [在线浏览 ↗](https://soycodetrail.github.io/deepseek-harness-plugins/)
 
-## 📑 内容导航（893 个条目 / 15 个分类）
+## 📑 内容导航（903 个条目 / 15 个分类）
 
 - [📁 Web 应用](#cat-web-应用)
 - [📁 AI 工具](#cat-ai-工具)
@@ -106,6 +106,8 @@
   标签：6.3K Star / 真Linux内核 / WASM / 浏览器
 - [Yadaphone - 浏览器里打国际长途，比运营商便宜 50 倍](https://yadaphone.com) — 不用装 App、不用实名，打开浏览器就能给 180+ 国家的手机和座机打电话，低至每分钟 0.02 欧元，按分钟付费、首通免费，还带通话录音和团队席位。独立开发者用 Cursor 做出来，Shipped & Paid 记录其近 30 天收入 13,593 美元（支付渠道验证）。  
   标签：$13.6K/30天 / 收入验证 / 180+国家 / Cursor 打造
+- [WSM - 在 Windows 桌面直接跑 macOS 应用](https://github.com/mxhm11cr/WSM) — 让 macOS 应用跑在 Windows 桌面上，带后台运行时与集成入口，打破两大系统的应用墙。GitHub 权威 Star 数 4,992（2026-12-07 实测），单日新增约 714 星，是近期话题度最高的跨平台项目之一。  
+  标签：约5000 Star / macOS on Windows / 跨平台 / 话题爆款
 
 <a id="cat-ai-工具" name="cat-ai-工具"></a>
 
@@ -393,6 +395,8 @@
   标签：6.7K Star / 单日+6000 / Rust驱动 / CUDA
 - [One - 给 AI Agent 装上权限与审计的信任层](https://withone.ai) — 连接一次 Gmail、Stripe、Linear 等工具，账号归你所有；再按「每个 Agent、每个 App、每个动作」发放最小权限，越界调用直接 403，所有操作留有完整审计记录，一键即可撤销。知识库已验证 1,129+ 平台的 166,776+ 工具，SOC 2 Type II；2026-12-03 Product Hunt 周榜第 10（295 票），官方公告完成 400 万美元种子轮。  
   标签：PH 周榜#10 / $4M 种子轮 / 16.6万工具 / SOC 2
+- [Scira - 一人开源 AI 搜索引擎，三天涨 5000 Star](https://scira.ai) — 极简 AI 搜索引擎，网页、X、Reddit、论文、视频一并搜并给出可见来源，且整套代码开源。GitHub 权威 Star 数 11,978（2026-12-07 实测），曾三天涨约 5,000 星；创始人 Zaid Mukaddam 在 2026-12-02 访谈中自述月入约 1 万美元（创始人自报，非独立验证）。  
+  标签：1.2万 Star / 3天+5000 / 开源搜索 / AI 搜索
 
 <a id="cat-agent" name="cat-agent"></a>
 
@@ -636,6 +640,10 @@
   标签：9841星 / 私有化Agent / 隐私合规 / 开源
 - [agent-orchestrator - 从任务一路管到合并 PR 的 Agent 舰队控制台](https://orchestrator.inc) — 把一群编码 Agent 当舰队来指挥：规划、执行、监督，直到任务合并成 PR；桌面端覆盖 macOS/Windows/Linux，还有 iPhone 与 Android App，支持 Claude Code、Codex 及 35+ 编码 Agent。GitHub 1.55 万+ Star（2026-12-06 API 实测 15,526），Apache-2.0 开源。  
   标签：1.55万 Star / Agent 舰队 / 任务到合并 PR / 跨平台
+- [Apify MCP Server - 给 Agent 接上数千个现成爬虫](https://github.com/apify/apify-mcp-server) — 把 Apify Store 上千个现成的 scraper、crawler 与自动化工具通过 MCP 一次性交给 AI Agent，可从社交媒体、搜索引擎、地图、电商站点直接抽取结构化数据。GitHub 权威 Star 数 19,691（2026-12-07 实测），周增约 1,109，是电商与数据采集 Agent 的基础设施热门。  
+  标签：1.9万 Star / MCP / 数千爬虫 / Agent 数据
+- [MCPFS - OpenAI 官方把 MCP 挂成 Linux 文件系统](https://github.com/openai/mcpfs) — OpenAI 官方开源，用 FUSE 与 virtio-fs 把 MCP 服务器直接挂载成 Linux 上的 POSIX 文件系统：Agent 用最擅长的 ls、cat、grep 就能操作工具与资源，免去 JSON-RPC 的上下文与延迟开销。GitHub 权威 Star 数 2,951（2026-12-07 实测），是 agent-native 基础设施的新范式。  
+  标签：OpenAI 官方 / 约3000 Star / MCP 文件系统 / FUSE
 
 <a id="cat-效率工具" name="cat-效率工具"></a>
 
@@ -869,6 +877,10 @@
   标签：6.2万星 / 开源CRM / Salesforce替代 / 自托管
 - [rtk - 让编码 Agent 的 Token 消耗直接砍掉 60-90%](https://www.rtk-ai.app) — 单个 Rust 二进制、零依赖的 CLI 代理：拦截 Claude Code、Codex 等工具最常见的开发命令输出，压缩后再喂给模型，官方实测可省 60-90% Token。GitHub 8.9 万+ Star（2026-12-06 API 实测 88,967），Apache-2.0 开源，是 Vibe Coding 圈最热门的「省钱基础设施」之一。  
   标签：8.9万 Star / 省 60-90% Token / Rust 单文件 / Apache-2.0
+- [Argus - 用 Rust 重写的现代 Windows 任务管理器](https://github.com/Ray-lea/Argus) — 用 Rust + GPUI Kit 从零打造的现代化任务管理器，界面精致、响应迅捷，重新设计进程与资源的呈现方式。GitHub 权威 Star 数 8,119（2026-12-07 实测），单日暴涨约 1,800 星，登上 Git of Anton 当日增长榜首位。  
+  标签：8,100+ Star / 单日+1,800 / Rust / 任务管理器
+- [KeyPaste - 用 KeePass 密钥文件替掉 .env 的本地密钥管家](https://github.com/notinferred/keypaste) — 开源本地密钥管理器：把密钥存进 KeePass（KDBX）文件，运行应用时直接注入，不再到处散落 .env 文件。GitHub 权威 Star 数 1,681（2026-12-07 实测），单日暴涨约 1,500 星，冲上 Git of Anton 安全类隐藏 gems 榜前列。  
+  标签：1,680 Star / 单日+1,500 / 本地密钥 / 替代 .env
 
 <a id="cat-游戏" name="cat-游戏"></a>
 
@@ -1232,6 +1244,8 @@
   标签：$46.5K MRR / 150万行AI代码 / 编剧软件 / Stripe验证 / 独立开发
 - [notis.ai - WhatsApp AI 助手，月入 1.32 万美元](https://notis.ai) — 住在 WhatsApp 里的私人 AI 助手，把语音留言自动转成任务与提醒，无需用户养成新习惯；MRR $13,200、Stripe API 验证（TrustMRR 2026-12-02），一人运营的典型 AI 变现爆款。  
   标签：$13.2K MRR / Stripe验证 / WhatsApp / 语音转任务
+- [Mira - 一次性指挥无限 Agent 的新一代工作区](https://mira.pro) — 定位下一代 Agent 工作区：用 AI 分流与跨会话交接指挥无限个 Agent，一个套餐跑遍所有前沿模型（低至 1 折或 BYOK 免费），内置 35 个平台、128 个 API、60+ MCP，云端与移动端随时审批。2026-12-06 拿下 Product Hunt 当日榜第 1（342 票、33 条评论）。  
+  标签：PH 日榜#1 / 342 票 / 60+ MCP / 多 Agent
 
 <a id="cat-教育学习" name="cat-教育学习"></a>
 
@@ -1321,6 +1335,8 @@
   标签：81K 星 / 微软官方 / Agent教程 / 免费课程 / 开源
 - [Jane Street Agent Skills - 顶级量化厂的苏格拉底导师技能](https://github.com/janestreet/agent_skills) — 全球顶级量化交易公司 Jane Street 官方开源的 Agent 技能库，首个技能 socratic-tutor 把大模型变成严格的私人导师：先诊断、画出 0-5 级技能地图、一次只问一个问题、间隔复习并终期评估；从内部日常工具导出分享，登上 GitHub 趋势榜约 16K Star（当日 +700+），是「大厂内部 Agent 玩法」的稀缺样本。  
   标签：16K Star / Jane Street官方 / 苏格拉底导师 / Trending
+- [HyperResearch - 把 Claude Code 变成深度研究 Agent](https://github.com/jordan-gibbs/hyperresearch) — 一行命令把 Claude Code 或 Codex 改造成 Deep Research Agent：自动收集、检索、综合网络资料，沉淀成可持续扩充、可搜索的本地 wiki，越用越懂你的领域。GitHub 权威 Star 数 5,292（2026-12-07 实测），单日新增约 301 星，位列 Agent Skills 增长榜前列。  
+  标签：5,200+ Star / MCP / 深度研究 / 持久化 Wiki
 
 <a id="cat-设计创意" name="cat-设计创意"></a>
 
@@ -1500,6 +1516,10 @@
   标签：6.1K Star / Apple HIG / 设计审查 / Trending
 - [Episode - 把 Figma 设计稿变成能真实 A/B 测试的落地页](https://www.useepisode.com) — 把 URL、Figma 文件、Claude Design 导出或一句提示变成符合品牌规范的落地页与配套广告，生成的是可编辑页面而非截图，还能用真实访客做 A/B/C 测试，并接通 HubSpot、Salesforce、GA4、Zapier。2026-11-30 登上 Product Hunt 当日榜第 2（285-296 票），是「设计到转化」闭环的新热门。  
   标签：PH 日榜#2 / 约296票 / A/B 测试 / Figma 导入
+- [OpenUI - 用 20K Star 的生成式 UI 标准流式渲染界面](https://github.com/thesysdev/openui) — 开源生成式 UI 标准 OpenUI Lang：用紧凑的流式语言替代冗长 JSON UI schema，LLM 边吐 token 边渲染可交互组件，React、Vue、Svelte、Angular 全支持。GitHub 权威 Star 数 20,450（2026-12-07 实测），是 agent-native 界面层的事实标准候选。  
+  标签：2万+ Star / 生成式 UI / 跨框架 / 流式渲染
+- [Liquid Glass - 用 WebGPU 折射做React玻璃拟态控件](https://github.com/bilalgursen/liquid-glass) — 开源 React 玻璃拟态控件库：每个按钮、开关、滑块都是真实折射的 WebGPU 玻璃材质，把苹果式液态玻璃设计带进 Web。GitHub 权威 Star 数 2,506（2026-12-07 实测），单日新增约 894 星，冲上 Git of Anton 前端设计榜。  
+  标签：2,500+ Star / WebGPU / 玻璃拟态 / React 控件
 
 <a id="cat-电商营销" name="cat-电商营销"></a>
 

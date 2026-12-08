@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T22:01:52.504Z",
+  "updatedAt": "2026-12-08T10:01:05.821Z",
   "items": [
     {
       "name": "Todo App - Apple 风格",
@@ -14111,6 +14111,166 @@
       "icon": "shield-check",
       "bg": "linear-gradient(135deg, #1A2940 0%, #3F5E8C 100%)",
       "tool": "OAuth 2.1 / Agent 权限层",
+      "hot": 0
+    },
+    {
+      "name": "OpenUI - 用 20K Star 的生成式 UI 标准流式渲染界面",
+      "desc": "开源生成式 UI 标准 OpenUI Lang：用紧凑的流式语言替代冗长 JSON UI schema，LLM 边吐 token 边渲染可交互组件，React、Vue、Svelte、Angular 全支持。GitHub 权威 Star 数 20,450（2026-12-07 实测），是 agent-native 界面层的事实标准候选。",
+      "url": "https://github.com/thesysdev/openui",
+      "category": "设计创意",
+      "tags": [
+        "2万+ Star",
+        "生成式 UI",
+        "跨框架",
+        "流式渲染"
+      ],
+      "icon": "palette",
+      "bg": "linear-gradient(135deg, #0F2F33 0%, #34B2DB 100%)",
+      "tool": "OpenUI Lang / 自研",
+      "hot": 0
+    },
+    {
+      "name": "Apify MCP Server - 给 Agent 接上数千个现成爬虫",
+      "desc": "把 Apify Store 上千个现成的 scraper、crawler 与自动化工具通过 MCP 一次性交给 AI Agent，可从社交媒体、搜索引擎、地图、电商站点直接抽取结构化数据。GitHub 权威 Star 数 19,691（2026-12-07 实测），周增约 1,109，是电商与数据采集 Agent 的基础设施热门。",
+      "url": "https://github.com/apify/apify-mcp-server",
+      "category": "Agent",
+      "tags": [
+        "1.9万 Star",
+        "MCP",
+        "数千爬虫",
+        "Agent 数据"
+      ],
+      "icon": "network",
+      "bg": "linear-gradient(135deg, #0E3311 0%, #26E547 100%)",
+      "tool": "Apify Store / MCP",
+      "hot": 0
+    },
+    {
+      "name": "Argus - 用 Rust 重写的现代 Windows 任务管理器",
+      "desc": "用 Rust + GPUI Kit 从零打造的现代化任务管理器，界面精致、响应迅捷，重新设计进程与资源的呈现方式。GitHub 权威 Star 数 8,119（2026-12-07 实测），单日暴涨约 1,800 星，登上 Git of Anton 当日增长榜首位。",
+      "url": "https://github.com/Ray-lea/Argus",
+      "category": "效率工具",
+      "tags": [
+        "8,100+ Star",
+        "单日+1,800",
+        "Rust",
+        "任务管理器"
+      ],
+      "icon": "gauge",
+      "bg": "linear-gradient(135deg, #0B1C29 0%, #2D6EBD 100%)",
+      "tool": "Rust / GPUI Kit",
+      "hot": 0
+    },
+    {
+      "name": "HyperResearch - 把 Claude Code 变成深度研究 Agent",
+      "desc": "一行命令把 Claude Code 或 Codex 改造成 Deep Research Agent：自动收集、检索、综合网络资料，沉淀成可持续扩充、可搜索的本地 wiki，越用越懂你的领域。GitHub 权威 Star 数 5,292（2026-12-07 实测），单日新增约 301 星，位列 Agent Skills 增长榜前列。",
+      "url": "https://github.com/jordan-gibbs/hyperresearch",
+      "category": "教育学习",
+      "tags": [
+        "5,200+ Star",
+        "MCP",
+        "深度研究",
+        "持久化 Wiki"
+      ],
+      "icon": "book-open",
+      "bg": "linear-gradient(135deg, #100720 0%, #6E22EB 100%)",
+      "tool": "Claude Code / Codex / MCP",
+      "hot": 0
+    },
+    {
+      "name": "WSM - 在 Windows 桌面直接跑 macOS 应用",
+      "desc": "让 macOS 应用跑在 Windows 桌面上，带后台运行时与集成入口，打破两大系统的应用墙。GitHub 权威 Star 数 4,992（2026-12-07 实测），单日新增约 714 星，是近期话题度最高的跨平台项目之一。",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "category": "Web 应用",
+      "tags": [
+        "约5000 Star",
+        "macOS on Windows",
+        "跨平台",
+        "话题爆款"
+      ],
+      "icon": "monitor",
+      "bg": "linear-gradient(135deg, #23101A 0%, #EB37DD 100%)",
+      "tool": "自研 / 跨平台运行时",
+      "hot": 0
+    },
+    {
+      "name": "MCPFS - OpenAI 官方把 MCP 挂成 Linux 文件系统",
+      "desc": "OpenAI 官方开源，用 FUSE 与 virtio-fs 把 MCP 服务器直接挂载成 Linux 上的 POSIX 文件系统：Agent 用最擅长的 ls、cat、grep 就能操作工具与资源，免去 JSON-RPC 的上下文与延迟开销。GitHub 权威 Star 数 2,951（2026-12-07 实测），是 agent-native 基础设施的新范式。",
+      "url": "https://github.com/openai/mcpfs",
+      "category": "Agent",
+      "tags": [
+        "OpenAI 官方",
+        "约3000 Star",
+        "MCP 文件系统",
+        "FUSE"
+      ],
+      "icon": "hard-drive",
+      "bg": "linear-gradient(135deg, #0C231B 0%, #21F19A 100%)",
+      "tool": "Rust / FUSE / virtio-fs",
+      "hot": 0
+    },
+    {
+      "name": "Liquid Glass - 用 WebGPU 折射做React玻璃拟态控件",
+      "desc": "开源 React 玻璃拟态控件库：每个按钮、开关、滑块都是真实折射的 WebGPU 玻璃材质，把苹果式液态玻璃设计带进 Web。GitHub 权威 Star 数 2,506（2026-12-07 实测），单日新增约 894 星，冲上 Git of Anton 前端设计榜。",
+      "url": "https://github.com/bilalgursen/liquid-glass",
+      "category": "设计创意",
+      "tags": [
+        "2,500+ Star",
+        "WebGPU",
+        "玻璃拟态",
+        "React 控件"
+      ],
+      "icon": "layers",
+      "bg": "linear-gradient(135deg, #071524 0%, #3FB6DB 100%)",
+      "tool": "React / WebGPU",
+      "hot": 0
+    },
+    {
+      "name": "Mira - 一次性指挥无限 Agent 的新一代工作区",
+      "desc": "定位下一代 Agent 工作区：用 AI 分流与跨会话交接指挥无限个 Agent，一个套餐跑遍所有前沿模型（低至 1 折或 BYOK 免费），内置 35 个平台、128 个 API、60+ MCP，云端与移动端随时审批。2026-12-06 拿下 Product Hunt 当日榜第 1（342 票、33 条评论）。",
+      "url": "https://mira.pro",
+      "category": "AI办公",
+      "tags": [
+        "PH 日榜#1",
+        "342 票",
+        "60+ MCP",
+        "多 Agent"
+      ],
+      "icon": "workflow",
+      "bg": "linear-gradient(135deg, #1C0C21 0%, #8111D4 100%)",
+      "tool": "Agent 工作区 / 多模型",
+      "hot": 0
+    },
+    {
+      "name": "Scira - 一人开源 AI 搜索引擎，三天涨 5000 Star",
+      "desc": "极简 AI 搜索引擎，网页、X、Reddit、论文、视频一并搜并给出可见来源，且整套代码开源。GitHub 权威 Star 数 11,978（2026-12-07 实测），曾三天涨约 5,000 星；创始人 Zaid Mukaddam 在 2026-12-02 访谈中自述月入约 1 万美元（创始人自报，非独立验证）。",
+      "url": "https://scira.ai",
+      "category": "AI 工具",
+      "tags": [
+        "1.2万 Star",
+        "3天+5000",
+        "开源搜索",
+        "AI 搜索"
+      ],
+      "icon": "search",
+      "bg": "linear-gradient(135deg, #121C37 0%, #3590D7 100%)",
+      "tool": "开源 / Next.js / AI 搜索",
+      "hot": 0
+    },
+    {
+      "name": "KeyPaste - 用 KeePass 密钥文件替掉 .env 的本地密钥管家",
+      "desc": "开源本地密钥管理器：把密钥存进 KeePass（KDBX）文件，运行应用时直接注入，不再到处散落 .env 文件。GitHub 权威 Star 数 1,681（2026-12-07 实测），单日暴涨约 1,500 星，冲上 Git of Anton 安全类隐藏 gems 榜前列。",
+      "url": "https://github.com/notinferred/keypaste",
+      "category": "效率工具",
+      "tags": [
+        "1,680 Star",
+        "单日+1,500",
+        "本地密钥",
+        "替代 .env"
+      ],
+      "icon": "key",
+      "bg": "linear-gradient(135deg, #2F230F 0%, #EB7C30 100%)",
+      "tool": "KeePass KDBX / 自研",
       "hot": 0
     }
   ],
