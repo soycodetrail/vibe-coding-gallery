@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T10:01:05.821Z",
+  "updatedAt": "2026-12-08T22:01:43.172Z",
   "items": [
     {
       "name": "Todo App - Apple 风格",
@@ -14271,6 +14271,134 @@
       "icon": "key",
       "bg": "linear-gradient(135deg, #2F230F 0%, #EB7C30 100%)",
       "tool": "KeePass KDBX / 自研",
+      "hot": 0
+    },
+    {
+      "name": "Stateshift - 非程序员用 Claude Code 重构的焦虑自救 App",
+      "desc": "一套 15 天呼吸与身体练习 program，帮用户重建焦虑背后的神经系统模式。创始人 Jonny Miller 自称「这辈子没写过一行代码」，用 Claude Code + Codex 花几周独立重构整个 App，$200/月 Claude Code 占其技术栈约 95%。TrustMRR 经 RevenueCat 验证：近 30 天 $14,726、MRR $7,970、累计 $129,683（2026-12-07 实测），App Store 4.8 星。",
+      "url": "https://stateshift.app",
+      "category": "医疗健康",
+      "tags": [
+        "$14.7K/月",
+        "RevenueCat验证",
+        "非程序员",
+        "心理健康"
+      ],
+      "icon": "heart-pulse",
+      "bg": "linear-gradient(135deg, #0A2E3F 0%, #2E7D6B 100%)",
+      "tool": "Claude Code / Codex",
+      "hot": 0
+    },
+    {
+      "name": "Scanémon - 摄像头扫宝可梦卡牌估值，月入 1.7 万美元",
+      "desc": "iPhone 拍照识别宝可梦及各类集换式卡牌，实时显示市场价与近期成交、追踪卡册总价值。TrustMRR 经 Stripe 验证 MRR $17,165（Shipped & Paid 收录），由独立开发者用 Cursor 从零 vibe code 出来，靠 TikTok 幻灯片短视频获客。",
+      "url": "https://scanemon.com",
+      "category": "游戏",
+      "tags": [
+        "$17,165 MRR",
+        "Stripe验证",
+        "卡牌识别",
+        "AR 收藏"
+      ],
+      "icon": "gamepad-2",
+      "bg": "linear-gradient(135deg, #311B3E 0%, #8E44AD 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "Motn 2.0 - 在 Claude/ChatGPT 里一句话生成可编辑视频广告",
+      "desc": "面向日更视频广告团队的 AI 动态设计师：通过 Motn MCP 在 Claude 或 ChatGPT 里一句话生成整块广告画布（图片、视频、代码驱动动效、音乐、配音、转场），所有元素落地为可编辑节点，改文案/本地化/换尺寸无需重渲染。2026-12-07 拿下 Product Hunt 当日榜第 6（119 票、21 条评论）。",
+      "url": "https://motn.ai",
+      "category": "电商营销",
+      "tags": [
+        "PH 日榜#6",
+        "119 票",
+        "视频广告",
+        "MCP"
+      ],
+      "icon": "clapperboard",
+      "bg": "linear-gradient(135deg, #0D3B3E 0%, #1B9AAA 100%)",
+      "tool": "Motn MCP / Claude / ChatGPT",
+      "hot": 0
+    },
+    {
+      "name": "Otari by Mozilla AI - 一个网关接入所有模型与 Agent 工具",
+      "desc": "Mozilla AI 出品的开源 AI 网关：用单一 API 让 Agent 访问所有模型（开放权重 + 前沿模型），内置联网搜索、代码执行与 MCP，可为每个 Agent 设定可用模型/工具、逐请求跑护栏、记录调用而不存提示词，提供商故障时自动回退。2026-12-04 拿下 Product Hunt 当日榜第 3（327 票），开源仓库 mozilla-ai/otari 权威 Star 数 1,089（2026-12-08 实测）。",
+      "url": "https://otari.ai",
+      "category": "AI 工具",
+      "tags": [
+        "PH 日榜#3",
+        "327 票",
+        "Mozilla 开源",
+        "AI 网关"
+      ],
+      "icon": "network",
+      "bg": "linear-gradient(135deg, #2B1B2E 0%, #6C3483 100%)",
+      "tool": "开源 / Mozilla AI",
+      "hot": 0
+    },
+    {
+      "name": "Pictory - 在 Claude/ChatGPT 里把文章变成完整视频",
+      "desc": "老牌 AI 视频平台的新一代 Agent：把博客、文章、演示稿、录音直接变成带脚本、分镜、素材、旁白和音乐成品视频，支持逐场景修改与多档渲染模式，并通过 MCP 接入 Claude 与 ChatGPT。2026-12-04 登上 Product Hunt 当日榜第 4（289 票）。",
+      "url": "https://pictory.ai",
+      "category": "设计创意",
+      "tags": [
+        "PH 日榜#4",
+        "289 票",
+        "AI 视频",
+        "内容转视频"
+      ],
+      "icon": "video",
+      "bg": "linear-gradient(135deg, #3A2E0F 0%, #B7950B 100%)",
+      "tool": "Pictory MCP / Claude / ChatGPT",
+      "hot": 0
+    },
+    {
+      "name": "bf1942.pieter.com - 把《战地1942》整个搬进浏览器的男人",
+      "desc": "Pieter Levels（levels.io）2026-11 新作：用 Claude Code 把《战地1942》57,000 个 x86 函数反编译成 10 万行 C，编译为 WebAssembly、把 300 个 Windows/Direct3D 调用重写成 WebGL 2，还自建 WebSocket 多人服务器，实现浏览器里直接多人联机。名人作品 + 硬核反编译话题度爆棚，登上其官网项目墙。",
+      "url": "https://bf1942.pieter.com",
+      "category": "游戏",
+      "tags": [
+        "Pieter Levels",
+        "浏览器多人",
+        "反编译",
+        "WASM"
+      ],
+      "icon": "globe",
+      "bg": "linear-gradient(135deg, #0F2438 0%, #2471A3 100%)",
+      "tool": "Claude Code / WebAssembly",
+      "hot": 0
+    },
+    {
+      "name": "FootballGPT - 用 Claude 做的 AI 足球教练，2.1 万人注册",
+      "desc": "面向足球教练的 AI 助手：自动排训练课、画动态战术跑位图、分析比赛与技术视频并给出执教建议，还有球员/家长/足球经理游戏模式。TrustMRR 经 Stripe 验证 MRR $4,296、462 个活跃订阅（2026-12-07），官网自述注册用户超 21,000；创始人 2026-01 起用 Claude Code 从零 vibe code，无团队无融资。",
+      "url": "https://footballgpt.co",
+      "category": "教育学习",
+      "tags": [
+        "$4,296 MRR",
+        "2.1万用户",
+        "Stripe验证",
+        "体育 AI"
+      ],
+      "icon": "graduation-cap",
+      "bg": "linear-gradient(135deg, #1A2E1F 0%, #2E8B57 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "learnharness - 让 Agent 学会「难学的东西」的开源学习框架",
+      "desc": "开源 Agent harness，专注「学习困难事物」：把 Agent 变成可自主钻研、反复练习并沉淀经验的强化学习式导师框架。GitHub 权威 Star 数 16,716、1,992 fork（2026-12-08 实测），是当前 Agent 学习方向增速最快的新项目之一。",
+      "url": "https://github.com/amosblomqvist/learnharness",
+      "category": "Agent",
+      "tags": [
+        "1.67万 Star",
+        "1992 fork",
+        "Agent 学习",
+        "开源"
+      ],
+      "icon": "brain",
+      "bg": "linear-gradient(135deg, #2E1A3A 0%, #7D3C98 100%)",
+      "tool": "开源 / Agent Harness",
       "hot": 0
     }
   ],

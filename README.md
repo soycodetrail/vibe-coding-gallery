@@ -4,13 +4,13 @@
 >
 > 👈 **返回主站对应模块**：[Vibe Coding 作品展](https://soycodetrail.top/vibe-coding)  ·  🏠 全站：[https://soycodetrail.top](https://soycodetrail.top)
 >
-> 🤖 本仓库内容由脚本自动同步自主站，**与网站保持实时同步**（source 数据变更 → GitHub Actions 推送即更新）。最近同步：2026-12-08 10:01:05 UTC
+> 🤖 本仓库内容由脚本自动同步自主站，**与网站保持实时同步**（source 数据变更 → GitHub Actions 推送即更新）。最近同步：2026-12-08 22:01:43 UTC
 
 ## 📚 系列展示站（更多精选内容，互相导流）
 
 - [DeepSeek Harness 插件库](https://github.com/soycodetrail/deepseek-harness-plugins) · [主站模块 ↗](https://soycodetrail.top/dsh-plugins) · [在线浏览 ↗](https://soycodetrail.github.io/deepseek-harness-plugins/)
 
-## 📑 内容导航（903 个条目 / 15 个分类）
+## 📑 内容导航（911 个条目 / 15 个分类）
 
 - [📁 Web 应用](#cat-web-应用)
 - [📁 AI 工具](#cat-ai-工具)
@@ -397,6 +397,8 @@
   标签：PH 周榜#10 / $4M 种子轮 / 16.6万工具 / SOC 2
 - [Scira - 一人开源 AI 搜索引擎，三天涨 5000 Star](https://scira.ai) — 极简 AI 搜索引擎，网页、X、Reddit、论文、视频一并搜并给出可见来源，且整套代码开源。GitHub 权威 Star 数 11,978（2026-12-07 实测），曾三天涨约 5,000 星；创始人 Zaid Mukaddam 在 2026-12-02 访谈中自述月入约 1 万美元（创始人自报，非独立验证）。  
   标签：1.2万 Star / 3天+5000 / 开源搜索 / AI 搜索
+- [Otari by Mozilla AI - 一个网关接入所有模型与 Agent 工具](https://otari.ai) — Mozilla AI 出品的开源 AI 网关：用单一 API 让 Agent 访问所有模型（开放权重 + 前沿模型），内置联网搜索、代码执行与 MCP，可为每个 Agent 设定可用模型/工具、逐请求跑护栏、记录调用而不存提示词，提供商故障时自动回退。2026-12-04 拿下 Product Hunt 当日榜第 3（327 票），开源仓库 mozilla-ai/otari 权威 Star 数 1,089（2026-12-08 实测）。  
+  标签：PH 日榜#3 / 327 票 / Mozilla 开源 / AI 网关
 
 <a id="cat-agent" name="cat-agent"></a>
 
@@ -644,6 +646,8 @@
   标签：1.9万 Star / MCP / 数千爬虫 / Agent 数据
 - [MCPFS - OpenAI 官方把 MCP 挂成 Linux 文件系统](https://github.com/openai/mcpfs) — OpenAI 官方开源，用 FUSE 与 virtio-fs 把 MCP 服务器直接挂载成 Linux 上的 POSIX 文件系统：Agent 用最擅长的 ls、cat、grep 就能操作工具与资源，免去 JSON-RPC 的上下文与延迟开销。GitHub 权威 Star 数 2,951（2026-12-07 实测），是 agent-native 基础设施的新范式。  
   标签：OpenAI 官方 / 约3000 Star / MCP 文件系统 / FUSE
+- [learnharness - 让 Agent 学会「难学的东西」的开源学习框架](https://github.com/amosblomqvist/learnharness) — 开源 Agent harness，专注「学习困难事物」：把 Agent 变成可自主钻研、反复练习并沉淀经验的强化学习式导师框架。GitHub 权威 Star 数 16,716、1,992 fork（2026-12-08 实测），是当前 Agent 学习方向增速最快的新项目之一。  
+  标签：1.67万 Star / 1992 fork / Agent 学习 / 开源
 
 <a id="cat-效率工具" name="cat-效率工具"></a>
 
@@ -1068,6 +1072,10 @@
   标签：7.9K 星 / GTA VI / 周涨7450 / 硬件追踪 / 开源
 - [ohmygame - 一人游戏工作室，用 AI 把想法直接做成游戏](https://ohmygame.ai/) — 开源的一人游戏工作室：把游戏画布、素材、逻辑与 AI 生成能力收进同一个 App，带自己的模型 Key 就能从零做出可玩的游戏，不用先搭一整套工具链。GitHub 5,619 Star（2026-12-06 API 实测）、Apache-2.0，是 2026 年 12 月 AI 编码新品榜上增长最快的小团队游戏工具之一。  
   标签：5619 Star / 一人游戏工作室 / 游戏画布 / 开源
+- [Scanémon - 摄像头扫宝可梦卡牌估值，月入 1.7 万美元](https://scanemon.com) — iPhone 拍照识别宝可梦及各类集换式卡牌，实时显示市场价与近期成交、追踪卡册总价值。TrustMRR 经 Stripe 验证 MRR $17,165（Shipped & Paid 收录），由独立开发者用 Cursor 从零 vibe code 出来，靠 TikTok 幻灯片短视频获客。  
+  标签：$17,165 MRR / Stripe验证 / 卡牌识别 / AR 收藏
+- [bf1942.pieter.com - 把《战地1942》整个搬进浏览器的男人](https://bf1942.pieter.com) — Pieter Levels（levels.io）2026-11 新作：用 Claude Code 把《战地1942》57,000 个 x86 函数反编译成 10 万行 C，编译为 WebAssembly、把 300 个 Windows/Direct3D 调用重写成 WebGL 2，还自建 WebSocket 多人服务器，实现浏览器里直接多人联机。名人作品 + 硬核反编译话题度爆棚，登上其官网项目墙。  
+  标签：Pieter Levels / 浏览器多人 / 反编译 / WASM
 
 <a id="cat-金融财经" name="cat-金融财经"></a>
 
@@ -1337,6 +1345,8 @@
   标签：16K Star / Jane Street官方 / 苏格拉底导师 / Trending
 - [HyperResearch - 把 Claude Code 变成深度研究 Agent](https://github.com/jordan-gibbs/hyperresearch) — 一行命令把 Claude Code 或 Codex 改造成 Deep Research Agent：自动收集、检索、综合网络资料，沉淀成可持续扩充、可搜索的本地 wiki，越用越懂你的领域。GitHub 权威 Star 数 5,292（2026-12-07 实测），单日新增约 301 星，位列 Agent Skills 增长榜前列。  
   标签：5,200+ Star / MCP / 深度研究 / 持久化 Wiki
+- [FootballGPT - 用 Claude 做的 AI 足球教练，2.1 万人注册](https://footballgpt.co) — 面向足球教练的 AI 助手：自动排训练课、画动态战术跑位图、分析比赛与技术视频并给出执教建议，还有球员/家长/足球经理游戏模式。TrustMRR 经 Stripe 验证 MRR $4,296、462 个活跃订阅（2026-12-07），官网自述注册用户超 21,000；创始人 2026-01 起用 Claude Code 从零 vibe code，无团队无融资。  
+  标签：$4,296 MRR / 2.1万用户 / Stripe验证 / 体育 AI
 
 <a id="cat-设计创意" name="cat-设计创意"></a>
 
@@ -1520,6 +1530,8 @@
   标签：2万+ Star / 生成式 UI / 跨框架 / 流式渲染
 - [Liquid Glass - 用 WebGPU 折射做React玻璃拟态控件](https://github.com/bilalgursen/liquid-glass) — 开源 React 玻璃拟态控件库：每个按钮、开关、滑块都是真实折射的 WebGPU 玻璃材质，把苹果式液态玻璃设计带进 Web。GitHub 权威 Star 数 2,506（2026-12-07 实测），单日新增约 894 星，冲上 Git of Anton 前端设计榜。  
   标签：2,500+ Star / WebGPU / 玻璃拟态 / React 控件
+- [Pictory - 在 Claude/ChatGPT 里把文章变成完整视频](https://pictory.ai) — 老牌 AI 视频平台的新一代 Agent：把博客、文章、演示稿、录音直接变成带脚本、分镜、素材、旁白和音乐成品视频，支持逐场景修改与多档渲染模式，并通过 MCP 接入 Claude 与 ChatGPT。2026-12-04 登上 Product Hunt 当日榜第 4（289 票）。  
+  标签：PH 日榜#4 / 289 票 / AI 视频 / 内容转视频
 
 <a id="cat-电商营销" name="cat-电商营销"></a>
 
@@ -1625,6 +1637,8 @@
   标签：$35K/30天 / Stripe验证 / AI电子书 / 12K+创作者
 - [StoryShort - 无人露脸短视频工厂，月入 2.1 万美元](https://www.storyshort.ai) — 输入文字提示就自动产出适合 TikTok / YouTube 的无人露脸爆款短视频，法国前验光师 Samuel Rondot 一人从零做起来。TrustMRR 经 Stripe 验证：MRR 2.10 万美元、381 个活跃订阅、累计收入 62.5 万美元、约 2.7 万用户，并曾以 120 万美元挂牌求售。  
   标签：$21K MRR / Stripe 验证 / 2.7万用户 / 无人露脸视频
+- [Motn 2.0 - 在 Claude/ChatGPT 里一句话生成可编辑视频广告](https://motn.ai) — 面向日更视频广告团队的 AI 动态设计师：通过 Motn MCP 在 Claude 或 ChatGPT 里一句话生成整块广告画布（图片、视频、代码驱动动效、音乐、配音、转场），所有元素落地为可编辑节点，改文案/本地化/换尺寸无需重渲染。2026-12-07 拿下 Product Hunt 当日榜第 6（119 票、21 条评论）。  
+  标签：PH 日榜#6 / 119 票 / 视频广告 / MCP
 
 <a id="cat-音乐音频" name="cat-音乐音频"></a>
 
@@ -1769,6 +1783,8 @@
   标签：$47K月收入 / AI健身 / 6924订阅 / 4.7分 / Vibe Coding
 - [athletedata MCP - 把 Garmin/WHOOP 塞进 Claude 的健康数据 MCP](https://www.athletedata.health/mcp) — 把 Garmin、WHOOP、Oura、COROS、Apple Health、Zwift 等 40+ 运动健康 App 的数据统一接入 Claude 和 ChatGPT，用自然语言查训练负荷、睡眠、HRV、VO2max，还能把聊好的训练计划直接推送到手表；独立双人团队打造，2026-12-03 上线 Product Hunt 拿下当日榜 #5、238 票、37 评论，是「MCP 连接真实世界数据」的高完成度样本。  
   标签：PH日榜#5 / 238票 / 40+设备 / MCP
+- [Stateshift - 非程序员用 Claude Code 重构的焦虑自救 App](https://stateshift.app) — 一套 15 天呼吸与身体练习 program，帮用户重建焦虑背后的神经系统模式。创始人 Jonny Miller 自称「这辈子没写过一行代码」，用 Claude Code + Codex 花几周独立重构整个 App，$200/月 Claude Code 占其技术栈约 95%。TrustMRR 经 RevenueCat 验证：近 30 天 $14,726、MRR $7,970、累计 $129,683（2026-12-07 实测），App Store 4.8 星。  
+  标签：$14.7K/月 / RevenueCat验证 / 非程序员 / 心理健康
 
 <a id="cat-社交社区" name="cat-社交社区"></a>
 
