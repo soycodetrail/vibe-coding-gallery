@@ -4,13 +4,13 @@
 >
 > 👈 **返回主站对应模块**：[Vibe Coding 作品展](https://soycodetrail.top/vibe-coding)  ·  🏠 全站：[https://soycodetrail.top](https://soycodetrail.top)
 >
-> 🤖 本仓库内容由脚本自动同步自主站，**与网站保持实时同步**（source 数据变更 → GitHub Actions 推送即更新）。最近同步：2026-12-08 22:01:43 UTC
+> 🤖 本仓库内容由脚本自动同步自主站，**与网站保持实时同步**（source 数据变更 → GitHub Actions 推送即更新）。最近同步：2026-12-11 10:01:19 UTC
 
 ## 📚 系列展示站（更多精选内容，互相导流）
 
 - [DeepSeek Harness 插件库](https://github.com/soycodetrail/deepseek-harness-plugins) · [主站模块 ↗](https://soycodetrail.top/dsh-plugins) · [在线浏览 ↗](https://soycodetrail.github.io/deepseek-harness-plugins/)
 
-## 📑 内容导航（911 个条目 / 15 个分类）
+## 📑 内容导航（919 个条目 / 15 个分类）
 
 - [📁 Web 应用](#cat-web-应用)
 - [📁 AI 工具](#cat-ai-工具)
@@ -108,6 +108,8 @@
   标签：$13.6K/30天 / 收入验证 / 180+国家 / Cursor 打造
 - [WSM - 在 Windows 桌面直接跑 macOS 应用](https://github.com/mxhm11cr/WSM) — 让 macOS 应用跑在 Windows 桌面上，带后台运行时与集成入口，打破两大系统的应用墙。GitHub 权威 Star 数 4,992（2026-12-07 实测），单日新增约 714 星，是近期话题度最高的跨平台项目之一。  
   标签：约5000 Star / macOS on Windows / 跨平台 / 话题爆款
+- [UI SDK - Vercel 给 Agent 驱动的下一代界面做的行为库](https://ui-sdk.dev) — Vercel Labs 开源的行为组件库，让 Agent 直接构建并驱动下一代用户界面，把交互行为从页面里抽成可复用原语，主打无障碍与可组合。GitHub 权威 Star 数 8,892、324 fork（2026-12-10 实测），单日涨约 2,300 Star，位列 GitHub 增速榜前 11。  
+  标签：8892 Star / Vercel开源 / Agent UI / 行为库
 
 <a id="cat-ai-工具" name="cat-ai-工具"></a>
 
@@ -648,6 +650,8 @@
   标签：OpenAI 官方 / 约3000 Star / MCP 文件系统 / FUSE
 - [learnharness - 让 Agent 学会「难学的东西」的开源学习框架](https://github.com/amosblomqvist/learnharness) — 开源 Agent harness，专注「学习困难事物」：把 Agent 变成可自主钻研、反复练习并沉淀经验的强化学习式导师框架。GitHub 权威 Star 数 16,716、1,992 fork（2026-12-08 实测），是当前 Agent 学习方向增速最快的新项目之一。  
   标签：1.67万 Star / 1992 fork / Agent 学习 / 开源
+- [Rook for Agent Assurance - 验证 Agent 到底改了什么而不是说了什么的测试 CLI](https://www.testmuai.com/agent-assurance) — TestMu AI 出品的 Agent 测试 CLI：读代码或 PRD 自动生成功能与对抗场景（提示注入、工具滥用，映射 OWASP 与 MITRE ATLAS），跑真实 Agent 后按文件、API 与工具调用的实际副作用判定通过与否，无法验证的结果单独列出而非算作通过。Product Hunt 2026-12-03 日榜 #2（429 票）。  
+  标签：PH日榜#2 / 429票 / Agent测试 / OWASP
 
 <a id="cat-效率工具" name="cat-效率工具"></a>
 
@@ -1139,6 +1143,8 @@
   标签：$12.4K MRR / Stripe验证 / 创投情报 / MCP
 - [Fere AI 2.0 - 选一个策略 Agent，让它 24 小时替你交易](https://fereai.xyz) — 自主交易平台：挑选美股、ETF 或主流加密货币策略 Agent，每个 Agent 都用大白话解释策略、公开完整回测记录，再用 USDC 注资 24/7 自动交易；带自动止盈止损和仅本人可提款的 Coinbase 托管钱包。2026-11-30 拿下 Product Hunt 当日榜第 1（331-347 票）。  
   标签：PH 日榜#1 / 约347票 / 策略 Agent / Coinbase 托管
+- [finerd split - 直接在群聊里算清谁欠谁钱的 AI 记账员](https://finerd.ai/split) — 加进 WhatsApp / Telegram / iMessage 群组的 AI Agent：发一句「我付了 300 美元房费」或甩张小票，它自动识别费用、按人头拆分并算出谁该还谁，朋友不用再装 Splitwise 或 Tricount。Product Hunt 2026-12-04 日榜 #2（378 票），被 hunted.space 等多家榜单交叉收录。  
+  标签：PH日榜#2 / 378票 / 群聊记账 / 免App
 
 <a id="cat-ai办公" name="cat-ai办公"></a>
 
@@ -1532,6 +1538,8 @@
   标签：2,500+ Star / WebGPU / 玻璃拟态 / React 控件
 - [Pictory - 在 Claude/ChatGPT 里把文章变成完整视频](https://pictory.ai) — 老牌 AI 视频平台的新一代 Agent：把博客、文章、演示稿、录音直接变成带脚本、分镜、素材、旁白和音乐成品视频，支持逐场景修改与多档渲染模式，并通过 MCP 接入 Claude 与 ChatGPT。2026-12-04 登上 Product Hunt 当日榜第 4（289 票）。  
   标签：PH 日榜#4 / 289 票 / AI 视频 / 内容转视频
+- [Concat - 开源版 CapCut，用 MCP 让 AI 剪视频](https://github.com/jub0t/Concat) — Rust 编写的开源视频剪辑器，被称作「开源 CapCut」，支持多轨时间线与社区特效滤镜 Hub，并内置 MCP 让 Agent 直接驱动剪辑流程。GitHub 权威 Star 数 26,182、3,253 fork（2026-12-10 实测），常年位居 GitHub 增速榜前列，是开源视频工具里完成度最高的一档。  
+  标签：2.6万 Star / 开源CapCut / MCP剪辑 / 视频编辑
 
 <a id="cat-电商营销" name="cat-电商营销"></a>
 
@@ -1639,6 +1647,8 @@
   标签：$21K MRR / Stripe 验证 / 2.7万用户 / 无人露脸视频
 - [Motn 2.0 - 在 Claude/ChatGPT 里一句话生成可编辑视频广告](https://motn.ai) — 面向日更视频广告团队的 AI 动态设计师：通过 Motn MCP 在 Claude 或 ChatGPT 里一句话生成整块广告画布（图片、视频、代码驱动动效、音乐、配音、转场），所有元素落地为可编辑节点，改文案/本地化/换尺寸无需重渲染。2026-12-07 拿下 Product Hunt 当日榜第 6（119 票、21 条评论）。  
   标签：PH 日榜#6 / 119 票 / 视频广告 / MCP
+- [hiCreator - 一个产品链接跑完整场网红营销活动](https://hicreator.ai) — AI 网红营销执行平台：丢一个产品链接，Agent 从 6,000 万创作者库中按匹配度找人、批量个性化触达、跨时区跟进、按预算谈价，签约付款也在一个工作台完成，还能作为 Skill 装进 Claude Code / Codex / Cursor。Product Hunt 2026-12-03 日榜 #1（538 票 / 375 评论）、12 月月榜 #1，官网自述 2,400+ 机构用户。  
+  标签：PH月榜#1 / 538票 / 6000万创作者 / 营销Agent
 
 <a id="cat-音乐音频" name="cat-音乐音频"></a>
 
@@ -1702,6 +1712,8 @@
   标签：2.5万 Star / 124 镜头模板 / 剪映导出 / Apache-2.0
 - [SoundBoost.ai - 一句话「混」出母带，月入 3.7 万美元](https://soundboost.ai) — 上传音轨后用自然语言描述想要的音色（「像 Billie Eilish」「宽立体声场」），或贴一条 Spotify 链接做参考，几秒拿到专业母带；站内已完成 75 万+ 次母带处理。TrustMRR 经 Stripe + RevenueCat 验证：MRR 3.71 万美元、约 3,100 个付费订阅、近 30 天现金收入 6.05 万美元、累计 42.1 万美元，且零广告投放。  
   标签：$37.1K MRR / Stripe 验证 / 75万+母带 / 零广告
+- [claude-animated-shorts - 一条提示词生成病毒式动画短片的免费技能](https://github.com/mromidev/claude-animated-shorts) — 免费 Claude Skill：用 three.js + Remotion 把故事做成 2D 角色置身 3D 世界的动画短片，专为社交平台的病毒式传播设计。GitHub 权威 Star 数 6,728、1,328 fork（2026-12-10 实测），单周涨约 1,700 Star 进入 GitHub 增速榜，是近期最火的短视频生成技能包。  
+  标签：6728 Star / 免费Skill / 动画短片 / Remotion
 
 <a id="cat-医疗健康" name="cat-医疗健康"></a>
 
@@ -1844,6 +1856,8 @@
   标签：47.6K 星 / 多平台 IM / 1000+ 插件 / Agent 沙箱 / 开源
 - [Instagram Agent Skill - 13 个技能包揽账号内容运营](https://github.com/Jakeschincariol/instagram-agent-skill) — 为 Claude Code 打造的 13 个 /ig-* 技能，覆盖 Reels 脚本、爆款研究、caption 优化、去 AI 味、主页评分、一周排期与数据复盘，本地 Python 工具零依赖、按账号自身基线判断什么是真爆款；GitHub 10,391 星（2026-11-30 实测），11 月单月新增 6,511 星登上 GitHub 月榜。  
   标签：10.4K 星 / 13个IG技能 / 内容运营 / Agent Skill / 开源
+- [Ritmo - 零基础设计师用 AI 做的运动社交约会 App](https://ritmodating.com) — 面向爱运动单身人群的约会 App：以运动偏好匹配，并组织线下 Run Club 让线上匹配真正见面。产品设计师 Adel Benzehda 自称此前不会写代码，用 Codex + Rork 从零做出来；RevenueCat 经 TrustMRR 验证近 30 天 $16,240、MRR $14,763、1,849 个活跃订阅（2026-12-06）。  
+  标签：$16K/30天 / RevenueCat验证 / 1849订阅 / 运动社交
 
 <a id="cat-ai工具" name="cat-ai工具"></a>
 
@@ -1915,6 +1929,8 @@
   标签：2.9K 星 / 推理提速 / Agent 技能 / 本地 LLM / 开源
 - [Obvious - AI 软件工厂，Product Hunt 日榜冠军](https://www.obvious.ai/) — 把软件工程做成「软件工厂」：团队定义标准与计划，Agent 持续 QA，每个改动附带录屏、测试结果与风险矩阵作为证据；上线首日拿下 Product Hunt 日榜 #1（346 票、60 评论），并推出带最高 100 万美元责任险的 Obvious Seal 自主审批 PR。  
   标签：PH日榜#1 / 346票 / 软件工厂 / $1M责任险
+- [Magnitude - 把大模型铺进显存、内存和硬盘的开源推理引擎](https://magnitude.dev) — 开源推理引擎，把模型权重自动分布到 GPU、RAM 与 SSD，让普通 Mac / PC 也能跑原本需要大显存的大模型，兼容 Apple Silicon、NVIDIA、AMD、Intel 乃至纯 CPU。GitHub 权威 Star 数 16,266、1,366 fork（2026-12-10 实测），单周涨约 5,000 Star 登上 GitHub 增速榜。  
+  标签：1.6万 Star / 周涨5000 / 本地大模型 / 开源
 
 <a id="cat-web应用" name="cat-web应用"></a>
 
