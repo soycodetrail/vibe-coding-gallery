@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T10:34:10.322Z",
+  "updatedAt": "2026-12-12T14:40:17.458Z",
   "items": [
     {
       "name": "Todo App - Apple 风格",
@@ -2341,7 +2341,7 @@
       "name": "Replay QA 自动找 Bug",
       "desc": "给 GitHub 仓库或网址即可持续测试：自主探索应用、录制每次会话、定位真实 bug，并把根因与修复建议直接喂给你的编码 Agent。Product Hunt 当日 #4（405 upvotes），由 Replay.io 团队推出。",
       "url": "https://qa.replay.io",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "自动 QA",
         "PH #4",
@@ -3011,7 +3011,7 @@
       "name": "Coldtea - Agentic IDE 自动驾驶交付",
       "desc": "面向编码智能体的 agentic IDE：把「构建 → 可视化 QA → 生产监控」串成闭环，让团队以 agent 速度交付同时保持生产稳定。Product Hunt 周榜第一（521 票），登上 2026-08 周榜头条。",
       "url": "https://coldtea.ai",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "PH 周榜 #1",
         "521 票",
@@ -3027,7 +3027,7 @@
       "name": "Taku - 顶尖 AI 配置一键变应用",
       "desc": "把全球顶尖 AI 玩家的技能、智能体与工作流，一键变成普通人点开即用的桌面应用：可运行、可重组、可定制，跳过 GitHub 与繁琐配置。Product Hunt 当日精选（约 400 票）。",
       "url": "https://taku.ai",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "PH 精选",
         "约 400 票",
@@ -7305,7 +7305,7 @@
       "name": "grok-build - xAI 开源编程 Agent",
       "desc": "xAI 开源的 Coding Agent CLI + TUI，完整暴露上下文处理、工具执行、插件、Skills 与 MCP 集成；GitHub 2.6 万+ Star，Apache-2.0。",
       "url": "https://grok.com/build",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "编程 Agent",
         "开源",
@@ -7673,7 +7673,7 @@
       "name": "Cluely - 隐形 AI 会议助手",
       "desc": "隐形 AI 会议助手：实时听写会议、生成笔记与答案，且完全不出现在共享屏幕与录制里（不加入会议、无机器人）。由 Roy Lee 打造，首周 70K 注册，真实 ARR 约 $5.2M，获 a16z $15M A 轮。",
       "url": "https://cluely.com/",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "$5.2M ARR",
         "a16z $15M",
@@ -7801,7 +7801,7 @@
       "name": "Enter Pro - 一句话构建并扩展真实业务的 AI 原生平台",
       "desc": "从想法到可运营产品的 AI 原生平台：在同一工作区完成规划、构建、预览、发布与扩展，数据库、身份认证、托管、支付、分析、本地化全内置，还能用 Agent Builder 把重复工作封装成可发布 Agent。Product Hunt 2026 年 8 月 27 日榜眼（384 票），由 Converge AI 出品。",
       "url": "https://enter.converge.ai/",
-      "category": "Web应用",
+      "category": "Web 应用",
       "tags": [
         "PH #2",
         "384 票",
@@ -8169,7 +8169,7 @@
       "name": "OpenGame",
       "desc": "香港中文大学 MMLab 出品的开源项目：用一句话（文本/草图）直接生成可玩的完整游戏，从贪吃蛇到平台跳跃一键落地。GitHub 2,900+ Star，配套论文与在线 Demo，是「AI 生成游戏」方向的高星代表。",
       "url": "https://yelonhu.github.io/OpenGame-landing-page/#demo",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "AI 生成游戏",
         "CUHK MMLab",
@@ -8185,7 +8185,7 @@
       "name": "The Git City",
       "desc": "把 GitHub 贡献历史渲染成一座可漫游的 3D 城市——每次 commit 都是一栋建筑。2026 年在巴西病毒式传播，24 小时 96K 观看、首日即靠广告产生收入，是 vibe coding 出圈的代表作。",
       "url": "https://thegitcity.com",
-      "category": "Web应用",
+      "category": "Web 应用",
       "tags": [
         "3D 城市",
         "GitHub 可视化",
@@ -8249,7 +8249,7 @@
       "name": "Blueprint - 用一句话设计真实硬件",
       "desc": "a16z Speedrun 加持的「硬件版 Lovable」：用自然语言描述创意，AI 直接生成 3D 模型、接线图、物料清单与组装指南。上线 3 个月吸引 17.5 万用户、生成 20 万+ 设计方案，并完成超 100 万美元（约 140 万加元）pre-seed 融资。",
       "url": "https://www.blueprint.io",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "Lovable for hardware",
         "a16z Speedrun",
@@ -8297,7 +8297,7 @@
       "name": "colibri - 本地跑前沿 MoE 模型的轻量引擎",
       "desc": "用纯 C 写的轻量级推理引擎，无需任何外部依赖即可在本机直接跑前沿 MoE 大模型（语言 / 视觉），模型权重按需从磁盘流式加载。开源后迅速冲上 GitHub Trending，收获 3.1 万+ Star，是「把大模型搬回本地」方向的明星项目。",
       "url": "https://github.com/JustVugg/colibri",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "31K Star",
         "本地推理",
@@ -8377,7 +8377,7 @@
       "name": "llmfit - 一句话告诉你硬件能跑什么模型",
       "desc": "一条命令测出你的 GPU / 内存 / 带宽能跑哪些大模型，并给出量化与推理建议的开源工具。把「我的机器能不能跑量化版 Llama？」这种灵魂拷问变成秒级报告，登 GitHub 趋势榜收获 3.6 万+ Star，是本地推理时代的标配小工具。",
       "url": "https://github.com/AlexsJones/llmfit",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "36K Star",
         "本地推理",
@@ -9196,7 +9196,7 @@
       "name": "Ami AI - AiSDR 出品的 AI GTM 获客智能体",
       "desc": "Product Hunt 2026-09-18 AI Sales 赛道 #1（655+ 票、213 条评论）；基于 AiSDR 三年 17,150+ 场营销活动、已促成 19,500+ 场会议、YC S23 团队、$3M 种子轮，20 分钟从官网生成外联 campaign。",
       "url": "https://aisdr.com/ai-gtm-agent-ami/",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "AI 获客",
         "GTM Agent",
@@ -9437,7 +9437,7 @@
       "name": "caveman - 让 Agent 像山顶洞人一样说话",
       "desc": "爆火开源「山顶洞人」提示词代理：让编程 Agent 用极简原始人句式沟通，省下约 65% token 上下文开销，2026 年最出圈的 AI 编码梗项目之一，GitHub 11.1 万 Star。",
       "url": "https://docs.caveman.so/caveman",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "提示词工程",
         "Token 优化",
@@ -9485,7 +9485,7 @@
       "name": "Codewhale - 开源 Rust 智能体引擎",
       "desc": "开源 Rust 智能体引擎与终端客户端：支持自选模型供应商、工具调用、人工审批与执行回执，为 Codewhale 平台提供底层 Agent 能力，GitHub 4.1 万 Star。",
       "url": "https://codewhale.net/",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "Rust",
         "终端 Agent",
@@ -9763,7 +9763,7 @@
       "name": "PollyReach - 给 AI Agent 配真实手机号打电话",
       "desc": "给 AI Agent 配专属手机号与语音，自动打电话订餐、售后客服、外呼。Product Hunt 热榜（848 分），支持 50+ 国家、无需信用卡，企业级端到端加密。",
       "url": "https://pollyreach.com/",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "Product Hunt 848",
         "语音 Agent",
@@ -9823,7 +9823,7 @@
       "name": "Context.dev - 给 AI Agent 的网页上下文 API",
       "desc": "一个 API 搞定网页抓取、品牌数据提取与截图，为 AI Agent 和 App 提供实时结构化网页上下文。Y Combinator 2026 夏季 batch，Product Hunt 当日榜 #1（217 票），已服务 5000+ 企业（Klarna、Similarweb 等），前身为 Brand.dev。",
       "url": "https://www.context.dev/",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "YC 2026",
         "Product Hunt #1",
@@ -10026,7 +10026,7 @@
       "name": "ai-memory - 给编码 Agent 装长期记忆",
       "desc": "开源项目：为 Claude Code / Codex 等编码 Agent 提供长期记忆与跨厂商交接方案，让 AI 助手「记得」上下文、换工具不丢进度。GitHub 1.2 万，Agent 工作流效率利器。",
       "url": "https://github.com/akitaonrails/ai-memory",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "1.2万",
         "开源",
@@ -10154,7 +10154,7 @@
       "name": "Articos - 用合成买家 persona 做用户调研",
       "desc": "通过 MCP 标准把「合成买家 persona」接入你的 AI 助手：在真实访谈前用匹配 ICP 的模拟用户测试文案、定位与落地页，经同行评审与真实用户研究吻合度达 86%（对标 Baymard / Nielsen Norman）。Product Hunt 当日热榜（358 票）。",
       "url": "https://www.articos.com",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "PH 热榜",
         "358票",
@@ -10650,7 +10650,7 @@
       "name": "Stella - 用 AI 显化你想要的任意事物",
       "desc": "非程序员 Sarah Pearl 用 Claude Code + Google AI Studio 独立打造的正念显化 App，上线即达约 $340K MRR、12,000 名付费用户、200K+ 下载，登顶多国生活方式榜。把\"想要的事物\"拆成可执行的每日显化练习，AI 陪你可视化、写肯定语、追踪情绪与进度。",
       "url": "https://apps.apple.com/cn/app/stella-manifest-anything/id6757347283",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "$340K MRR",
         "12K 付费",
@@ -10810,7 +10810,7 @@
       "name": "Empacer - 面向小企业主的语音 AI 助手",
       "desc": "Product Hunt 2026-10-29 当日榜 #1（447 票）：语音优先的 AI 助手，专为小企业主打造，用对话完成建站、客户跟进与日常经营；无技术门槛即可把想法变成可上线的业务。",
       "url": "https://www.empacer.com/",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "PH #1",
         "447 票",
@@ -10842,7 +10842,7 @@
       "name": "Vaani - 无代码语音 AI 平台",
       "desc": "Product Hunt 2026-10-30 当日榜 #1（356 票）：用自然语言构建可打电话、能听懂并回应真实对话的语音 Agent，无需写代码即可上线语音交互场景。",
       "url": "https://vaanivoice.ai/",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "PH #1",
         "356 票",
@@ -10858,7 +10858,7 @@
       "name": "Specsight - 从代码库读懂产品的可观察性平台",
       "desc": "Product Hunt 2026-10-31 当日榜 #1（314 票）：产品可观察性工具，直接从代码库生成产品规格与运行洞察，让团队对齐「究竟在构建什么」；面向 AI 工程化场景。",
       "url": "https://specsight.app/",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "PH #1",
         "314 票",
@@ -10874,7 +10874,7 @@
       "name": "Clears - 自主软件交付平台",
       "desc": "Product Hunt 2026-08-17 当日榜 #3（367 票）：自主软件交付平台，用多 Agent 编排把需求一路推进到可部署交付物，减少人工交接与状态同步成本。",
       "url": "https://www.clears.ai/",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "PH #3",
         "367 票",
@@ -10890,7 +10890,7 @@
       "name": "NVIDIA SkillSpector - AI Agent 技能安全扫描器",
       "desc": "NVIDIA 开源的 AI Agent 技能安全扫描工具，检测 Prompt 注入、权限越权与敏感信息泄露等风险，守护技能供应链安全；GitHub 24.2K。",
       "url": "https://github.com/NVIDIA/SkillSpector",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "24.2K",
         "NVIDIA 开源",
@@ -11050,7 +11050,7 @@
       "name": "Claude Code 官方插件目录",
       "desc": "Anthropic 官方维护的高质量 Claude Code 插件目录，统一分发经过审核的插件。GitHub 4.6 万+ Star，是 Agent 生态的「应用商店」入口。",
       "url": "https://github.com/anthropics/claude-plugins-official",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "4.6万",
         "Anthropic 官方",
@@ -11082,7 +11082,7 @@
       "name": "Vercel Skills - 开源 Agent 技能工具",
       "desc": "Vercel 实验室开源的 Agent 技能工具，一条 `npx skills` 即可发现、安装、管理给编码 Agent 用的技能。GitHub 3.8 万+ Star，是 Vercel 押注「技能即服务」的核心拼图。",
       "url": "https://github.com/vercel-labs/skills",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "3.8万",
         "Vercel",
@@ -11098,7 +11098,7 @@
       "name": "Claude SEO - 通用 SEO 技能",
       "desc": "AgriciDaniel 开源的通用 SEO 技能：26 个子技能 + 19 个子 Agent，覆盖技术 SEO、E-E-A-T、schema、GEO/AEO、反向链接等。GitHub 2.5 万+ Star，是给 Claude Code 接上的「增长外脑」。",
       "url": "https://github.com/AgriciDaniel/claude-seo",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "2.5万",
         "SEO 技能",
@@ -11114,7 +11114,7 @@
       "name": "Marketing Skills - 营销技能包",
       "desc": "Corey Haines（B2B SaaS 增长老将）开源的营销技能包，覆盖 CRO、文案、SEO、分析与增长工程，直接喂给 Claude Code 和 AI Agent。GitHub 5.9 万+ Star。",
       "url": "https://github.com/coreyhaines31/marketingskills",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "5.9万",
         "营销技能",
@@ -11130,7 +11130,7 @@
       "name": "Voicy - AI 语音输入工具",
       "desc": "独立开发者为父亲打造的语音转文字应用，全局快捷键 anywhere 语音输入、99% 准确率、隐私优先（不上传录音训练 AI）；Stripe 验证 MRR ~$12K、1,495 位付费用户、累计收入 $19 万、10,000+ 用户。",
       "url": "https://usevoicy.com/",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "语音输入",
         "$12K MRR",
@@ -11194,7 +11194,7 @@
       "name": "Unslop - 反 AI 审美降级技能",
       "desc": "Claude Code 技能，自动检测「AI 味」UI（紫渐变、发光、emoji 标签、喊话式文案）并逐屏重设计为更有设计感的界面；GitHub 9.8K，是 vibe coding 时代反「AI slop」的利器。",
       "url": "https://github.com/heydamir/unslop",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "9.8K",
         "Claude Code",
@@ -11226,7 +11226,7 @@
       "name": "JustVibe - 生成式 UI 搜索引擎",
       "desc": "面向开发者与设计者的生成式 UI 搜索引擎，输入想法即时返回可交互界面灵感；Product Hunt 2026-07-12 当日榜第 2 名（568 票），是 vibe coding 找灵感的高人气工具。",
       "url": "https://justvibe.com/",
-      "category": "Web应用",
+      "category": "Web 应用",
       "tags": [
         "PH #2",
         "568 票",
@@ -13104,7 +13104,7 @@
       "name": "AI Context Flow 2.0 - 跨所有 AI Agent 共享的可回滚记忆层",
       "desc": "通过 MCP 让 Claude、ChatGPT、Grok、Cursor 共享同一份上下文，按项目或客户分桶、记录完整版本历史并支持一键回滚，避免 AI 记忆散落各处；官方称已有 5,000+ 人使用，2026-11-21 登上 Product Hunt 当日榜第 2（241 票、45 条评论）。",
       "url": "https://plurality.network/ai-context-flow/",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "PH 日榜#2",
         "241 票",
@@ -13121,7 +13121,7 @@
       "name": "CodeGraph - 给 AI 编程助手装上的代码知识图谱",
       "desc": "把整个代码库预索引成知识图谱，代码改动自动同步，让 Claude Code、Cursor、Codex、Gemini 查询时精确定位而非整文件读取，100% 本地运行大幅省 token；GitHub 78,780 星，连续登上 GitHub Trending TypeScript 日榜（最高第 10 名）。",
       "url": "https://github.com/colbymchenry/codegraph",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "78.8K 星",
         "GitHub Trending",
@@ -13223,7 +13223,7 @@
       "name": "autoresearch - Karpathy 让 AI 自己搞科研的实验场",
       "desc": "Andrej Karpathy 出品：让编码 Agent 在单 GPU 的 nanochat 训练环境里自主改代码、每 5 分钟跑一轮实验、按 val_bpb 指标自动保留或回滚改进，630 行代码把「AI 做科研」变成可复现循环；GitHub 100,708 星、13.8K fork，登上 Hacker News 热榜（208 分），是自主研究 Agent 的现象级项目。",
       "url": "https://github.com/karpathy/autoresearch",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "100.7K 星",
         "Karpathy 出品",
@@ -13427,7 +13427,7 @@
       "name": "inference-optimisation-skill - 把本地大模型调参写成标准流程的 Agent 技能",
       "desc": "把本地大模型推理提速从「玄学调参」变成可复现的标准流程：用爬山法系统搜索解码、投机解码、prefill、KV、启动、TTFT 等最优参数，适配任意硬件和量化方案；GitHub 2,920 星（2026-11-28 实测），11 月中旬建仓即登开源 AI 热榜。",
       "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "2.9K 星",
         "推理提速",
@@ -13829,7 +13829,7 @@
       "name": "Obvious - AI 软件工厂，Product Hunt 日榜冠军",
       "desc": "把软件工程做成「软件工厂」：团队定义标准与计划，Agent 持续 QA，每个改动附带录屏、测试结果与风险矩阵作为证据；上线首日拿下 Product Hunt 日榜 #1（346 票、60 评论），并推出带最高 100 万美元责任险的 Obvious Seal 自主审批 PR。",
       "url": "https://www.obvious.ai/",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "PH日榜#1",
         "346票",
@@ -14421,7 +14421,7 @@
       "name": "Magnitude - 把大模型铺进显存、内存和硬盘的开源推理引擎",
       "desc": "开源推理引擎，把模型权重自动分布到 GPU、RAM 与 SSD，让普通 Mac / PC 也能跑原本需要大显存的大模型，兼容 Apple Silicon、NVIDIA、AMD、Intel 乃至纯 CPU。GitHub 权威 Star 数 16,266、1,366 fork（2026-12-10 实测），单周涨约 5,000 Star 登上 GitHub 增速榜。",
       "url": "https://magnitude.dev",
-      "category": "AI工具",
+      "category": "AI 工具",
       "tags": [
         "1.6万 Star",
         "周涨5000",
@@ -14656,6 +14656,502 @@
       "bg": "linear-gradient(135deg, #3B1414 0%, #E07B6A 100%)",
       "tool": "AI Agent / Magic Patterns",
       "hot": 0
+    },
+    {
+      "name": "claude-code-best-practice",
+      "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "category": "AI 工具",
+      "tags": [
+        "HTML",
+        "agentic-ai",
+        "agentic-coding",
+        "agentic-engineering"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "GDevelop",
+      "desc": "Open-source, cross-platform 2D/3D/multiplayer game engine designed for everyone.",
+      "url": "https://github.com/4ian/GDevelop",
+      "category": "AI 工具",
+      "tags": [
+        "JavaScript",
+        "2d-game",
+        "2d-game-engine",
+        "3d"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "nocobase",
+      "desc": "NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase pro",
+      "url": "https://github.com/nocobase/nocobase",
+      "category": "AI 工具",
+      "tags": [
+        "TypeScript",
+        "admin-dashboard",
+        "agent-harness",
+        "agent-orchestration"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "khazix-skills",
+      "desc": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "category": "AI 工具",
+      "tags": [
+        "Python",
+        "agent-skills",
+        "ai-agents",
+        "claude"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "easy-vibe",
+      "desc": "Vibe Coding 101｜Your First Course For AI Product Builders.",
+      "url": "https://github.com/datawhalechina/easy-vibe",
+      "category": "AI 工具",
+      "tags": [
+        "JavaScript",
+        "agent",
+        "ai",
+        "coding"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "learn-claude-code",
+      "desc": "Bash is all you need - A nano claude code–like 「agent harness」, built from 0 to 1",
+      "url": "https://github.com/shareAI-lab/learn-claude-code",
+      "category": "Agent",
+      "tags": [
+        "Python",
+        "agent",
+        "agent-development",
+        "ai-agent"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "Front-End-Checklist",
+      "desc": "The essential checklist for modern web development, for humans and AI agents",
+      "url": "https://github.com/thedaviddias/Front-End-Checklist",
+      "category": "Agent",
+      "tags": [
+        "MDX",
+        "ai-agent",
+        "ai-agents",
+        "checklist"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "nanobot",
+      "desc": "Your lightweight open-source personal agent.",
+      "url": "https://github.com/HKUDS/nanobot",
+      "category": "Agent",
+      "tags": [
+        "Python",
+        "agent-framework",
+        "ai-agent",
+        "ai-agents"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "dsh-Go",
+      "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "category": "Agent",
+      "tags": [
+        "Dart",
+        "ai-agent",
+        "android",
+        "android-app"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "CowAgent",
+      "desc": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-mode",
+      "url": "https://github.com/zhayujie/CowAgent",
+      "category": "Agent",
+      "tags": [
+        "Python",
+        "ai",
+        "ai-agent",
+        "ai-agents"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "siyuan",
+      "desc": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",
+      "url": "https://github.com/siyuan-note/siyuan",
+      "category": "Agent",
+      "tags": [
+        "TypeScript",
+        "agentic-ai",
+        "ai-agent",
+        "knowledge-base"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "Codewhale",
+      "desc": "Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.",
+      "url": "https://github.com/codewhale-hq/Codewhale",
+      "category": "Agent",
+      "tags": [
+        "Rust",
+        "agent-client-protocol",
+        "agent-orchestration",
+        "ai-agent"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "oh-my-pi",
+      "desc": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
+      "url": "https://github.com/can1357/oh-my-pi",
+      "category": "Agent",
+      "tags": [
+        "TypeScript",
+        "ai-agent",
+        "ai-coding-agent",
+        "anthropic"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "waveterm",
+      "desc": "An open-source, AI-integrated, cross-platform terminal for seamless workflows",
+      "url": "https://github.com/wavetermdev/waveterm",
+      "category": "AI办公",
+      "tags": [
+        "Go",
+        "command-line",
+        "developer-tools",
+        "linux"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "rowboat",
+      "desc": "Your agent team, in one group chat.",
+      "url": "https://github.com/rowboatlabs/rowboat",
+      "category": "AI办公",
+      "tags": [
+        "TypeScript",
+        "agents",
+        "agents-sdk",
+        "ai"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "Dayflow",
+      "desc": "The automatic work journal/time tracker. Privately turns your screen into a timeline of what you actually accomplished. Open-source and local-first.",
+      "url": "https://github.com/JerryZLiu/Dayflow",
+      "category": "AI办公",
+      "tags": [
+        "Swift",
+        "ai",
+        "chatgpt",
+        "claude"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "Jantt",
+      "desc": "Free, open-source Gantt charts and roadmaps with built-in AI. No code, no paywalls: plan timelines, Kanban, dependencies, and budgets offline or in fr",
+      "url": "https://github.com/AhmadHassan-BTed/Jantt",
+      "category": "AI办公",
+      "tags": [
+        "TypeScript",
+        "ai-gantt-chart",
+        "ai-tools",
+        "critical-path"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "magic",
+      "desc": "Magicrew. The first open-source all-in-one AI productivity platform (Generalist AI Agent + Workflow Engine + IM + Online collaborative office system)",
+      "url": "https://github.com/dtyq/magic",
+      "category": "AI办公",
+      "tags": [
+        "TypeScript",
+        "agent",
+        "agi",
+        "ai"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "basic-memory",
+      "desc": "AI conversations that actually remember. Never re-explain your project to your AI again. Join our Discord: https://discord.gg/tyvKNccgqN",
+      "url": "https://github.com/basicmachines-co/basic-memory",
+      "category": "AI办公",
+      "tags": [
+        "Python",
+        "ai",
+        "claude",
+        "knowledge-management"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "surf",
+      "desc": "Personal AI Notebooks. Organize files & webpages and generate notes from them. Open source, local & open data, open model choice (incl. local).",
+      "url": "https://github.com/deta/surf",
+      "category": "AI办公",
+      "tags": [
+        "TypeScript",
+        "claude",
+        "deepseek",
+        "gemma"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "Siftly",
+      "desc": "Local Twitter/X bookmark organizer with AI categorization and mindmap visualization",
+      "url": "https://github.com/viperrcrypto/Siftly",
+      "category": "AI办公",
+      "tags": [
+        "TypeScript",
+        "ai",
+        "bookmarks",
+        "categorization"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "openrecall",
+      "desc": "OpenRecall is a fully open-source, privacy-first alternative to proprietary solutions like Microsoft's Windows Recall. With OpenRecall, you can easily",
+      "url": "https://github.com/openrecall/openrecall",
+      "category": "AI办公",
+      "tags": [
+        "Python",
+        "ai",
+        "alternative",
+        "history"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "academic-ai-prompt",
+      "desc": "一套为研究生和学术研究者设计的完整AI Prompt库 包含内容： 40+ 精心设计的AI Prompt 论文选题系统方法（生成、评估、论证） 论文查找快速方案（8个不同方案） 文献综述框架和工具 Excel自动评估表格 3个完整的论证模板 核心优势： 节省时间 50-70%（选题3-5天而不是2-",
+      "url": "https://github.com/bohyy/academic-ai-prompt",
+      "category": "AI办公",
+      "tags": [
+        "academic-research",
+        "ai",
+        "ai-prompts",
+        "2.5k Stars"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "Girru",
+      "desc": "Open-source AI desktop assistant — run local or remote LLMs with privacy-first design and zero setup required.",
+      "url": "https://github.com/Dpro-at/Girru",
+      "category": "AI办公",
+      "tags": [
+        "TypeScript",
+        "ai-agent",
+        "ai-agents",
+        "ai-assistant"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "amazon-q-developer-cli",
+      "desc": "Agentic chat experience in your terminal. Build applications using natural language.",
+      "url": "https://github.com/aws/amazon-q-developer-cli",
+      "category": "AI办公",
+      "tags": [
+        "Rust",
+        "agent",
+        "ai",
+        "amazon-q"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "learnhouse",
+      "desc": "The Next-gen Open Source learning platform for everyone",
+      "url": "https://github.com/learnhouse/learnhouse",
+      "category": "教育学习",
+      "tags": [
+        "Python",
+        "ai",
+        "ai-powered",
+        "api"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "webgradients",
+      "desc": "180 free CSS3, Figma, Sketch & PSD gradients — plus a JSON dataset for design tools, generators, and AI agents.",
+      "url": "https://github.com/itmeo/webgradients",
+      "category": "设计创意",
+      "tags": [
+        "CSS",
+        "ai-agents",
+        "background",
+        "colors"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "kestra",
+      "desc": "Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declara",
+      "url": "https://github.com/kestra-io/kestra",
+      "category": "效率工具",
+      "tags": [
+        "Java",
+        "ai-agents",
+        "automation",
+        "control-plane"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "awesome-n8n-templates",
+      "desc": "280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more. AI",
+      "url": "https://github.com/enescingoz/awesome-n8n-templates",
+      "category": "效率工具",
+      "tags": [
+        "ai-agents",
+        "ai-automation",
+        "automation",
+        "26.8k Stars"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "mobilerun",
+      "desc": "Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and emulators or automate cloud phon",
+      "url": "https://github.com/droidrun/mobilerun",
+      "category": "效率工具",
+      "tags": [
+        "Python",
+        "ai-agent",
+        "ai-agents",
+        "android"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "CodeMachine-CLI",
+      "desc": "CodeMachine is an open-source tool that orchestrates AI coding agents into repeatable, long-running workflows.",
+      "url": "https://github.com/moazbuilds/CodeMachine-CLI",
+      "category": "效率工具",
+      "tags": [
+        "TypeScript",
+        "ai",
+        "automation",
+        "cli"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
     }
   ],
   "categories": [
@@ -14722,16 +15218,6 @@
     {
       "key": "社交社区",
       "label": "社交社区",
-      "icon": ""
-    },
-    {
-      "key": "AI工具",
-      "label": "AI工具",
-      "icon": ""
-    },
-    {
-      "key": "Web应用",
-      "label": "Web应用",
       "icon": ""
     }
   ]
