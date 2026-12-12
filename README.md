@@ -4,7 +4,7 @@
 >
 > **返回主站对应模块**：[Vibe Coding 作品展](https://soycodetrail.top/vibe-coding) · **全站**：[https://soycodetrail.top](https://soycodetrail.top)
 >
-> 本仓库内容由脚本自动同步自 **豆码涌现学习站（BeanCode Emergence）**，与主站保持实时同步。最近同步：2026-12-12 03:32:59 UTC
+> 本仓库内容由脚本自动同步自 **豆码涌现学习站（BeanCode Emergence）**，与主站保持实时同步。最近同步：2026-12-12 10:34:10 UTC
 
 ## 系列展示站（豆码涌现学习站（BeanCode Emergence） · 更多精选内容）
 
@@ -12,7 +12,7 @@
 - [AI 技能工坊](https://github.com/soycodetrail/ai-skills-workshop) · [主站模块](https://soycodetrail.top/skills) · [在线浏览](https://soycodetrail.github.io/ai-skills-workshop/)
 - [开源书籍宝库](https://github.com/soycodetrail/ai-books-treasury) · [主站模块](https://soycodetrail.top/books) · [在线浏览](https://soycodetrail.github.io/ai-books-treasury/)
 
-## 内容导航（919 个条目 / 15 个分类）
+## 内容导航（927 个条目 / 15 个分类）
 
 - [Web 应用](#cat-web-应用)
 - [AI 工具](#cat-ai-工具)
@@ -403,6 +403,10 @@
   标签：1.2万 Star / 3天+5000 / 开源搜索 / AI 搜索
 - [Otari by Mozilla AI - 一个网关接入所有模型与 Agent 工具](https://otari.ai) — Mozilla AI 出品的开源 AI 网关：用单一 API 让 Agent 访问所有模型（开放权重 + 前沿模型），内置联网搜索、代码执行与 MCP，可为每个 Agent 设定可用模型/工具、逐请求跑护栏、记录调用而不存提示词，提供商故障时自动回退。2026-12-04 拿下 Product Hunt 当日榜第 3（327 票），开源仓库 mozilla-ai/otari 权威 Star 数 1,089（2026-12-08 实测）。  
   标签：PH 日榜#3 / 327 票 / Mozilla 开源 / AI 网关
+- [omlx - 用 macOS 菜单栏管理的 Apple Silicon LLM 推理服务器](https://github.com/jundot/omlx) — 专为 Apple Silicon 打造的本地 LLM 推理服务器：支持连续批处理（continuous batching）与 SSD 缓存，直接从 macOS 菜单栏管理，把 Mac 变成高吞吐的私有推理节点。GitHub 权威 Star 数 25,496（2026-12-12 实测），是端侧推理新锐明星项目。  
+  标签：25496 Star / Apple Silicon / 本地推理 / 开源
+- [basalt - 为 NVIDIA Blackwell 架构深度优化的本地推理引擎](https://github.com/jesdga95/basalt) — 面向 NVIDIA Blackwell 新一代架构优化的本地大模型推理引擎，吃透硬件代际红利做出差异化路线，是本地跑最新模型的性能之选。GitHub 权威 Star 数 6,166（2026-12-12 实测），近期单日涨星 500+ 登上 AI 开源趋势日报。  
+  标签：6166 Star / Blackwell / 本地推理引擎 / 开源
 
 <a id="cat-agent" name="cat-agent"></a>
 
@@ -654,6 +658,10 @@
   标签：1.67万 Star / 1992 fork / Agent 学习 / 开源
 - [Rook for Agent Assurance - 验证 Agent 到底改了什么而不是说了什么的测试 CLI](https://www.testmuai.com/agent-assurance) — TestMu AI 出品的 Agent 测试 CLI：读代码或 PRD 自动生成功能与对抗场景（提示注入、工具滥用，映射 OWASP 与 MITRE ATLAS），跑真实 Agent 后按文件、API 与工具调用的实际副作用判定通过与否，无法验证的结果单独列出而非算作通过。Product Hunt 2026-12-03 日榜 #2（429 票）。  
   标签：PH日榜#2 / 429票 / Agent测试 / OWASP
+- [OpenAI Agents SDK - 官方轻量级多 Agent 工作流框架](https://github.com/openai/openai-agents-python) — OpenAI 官方开源的多 Agent 工作流框架：用极少的原语（Agent、Handoff、Guardrail）编排可协作、可交接、可管控的智能体，是构建真实 Agent 应用的首选骨架。GitHub 权威 Star 数 31,159（2026-12-12 实测），稳居 GitHub 高星 Agent 框架第一梯队。  
+  标签：31159 Star / OpenAI官方 / 多Agent框架 / 开源
+- [Microsoft FreeHand - 把决策权交还给模型的极简 Agent Harness](https://github.com/microsoft/FreeHand) — 微软开源的反直觉 Agent Harness：只留一个 bash 工具、约 200 词提示词、一份由模型自己管理的上下文，再加一个context/成本/时间计量器，把其余判断全交给前沿模型——践行「The Bitter Lesson」。GitHub 权威 Star 数 10,537（2026-12-12 实测），本周稳居 GitHub 增速榜前列。  
+  标签：10537 Star / 微软开源 / 极简Harness / Bitter Lesson
 
 <a id="cat-效率工具" name="cat-效率工具"></a>
 
@@ -1147,6 +1155,8 @@
   标签：PH 日榜#1 / 约347票 / 策略 Agent / Coinbase 托管
 - [finerd split - 直接在群聊里算清谁欠谁钱的 AI 记账员](https://finerd.ai/split) — 加进 WhatsApp / Telegram / iMessage 群组的 AI Agent：发一句「我付了 300 美元房费」或甩张小票，它自动识别费用、按人头拆分并算出谁该还谁，朋友不用再装 Splitwise 或 Tricount。Product Hunt 2026-12-04 日榜 #2（378 票），被 hunted.space 等多家榜单交叉收录。  
   标签：PH日榜#2 / 378票 / 群聊记账 / 免App
+- [Concourse - 用大白话搭建财务 AI Agent 的 YC 平台](https://www.concourse.ai) — 面向财务团队的 Agent 平台：用自然语言搭建会主动盯数据的财务 Agent——现金跌破阈值、发票超期 60 天自动预警并起草下一步，每个数字都可溯源到原始行，计算走代码而非 LLM 调用。已在多家财富 500 强部署 1,000+ Agent。Product Hunt 2026-12-10 日榜 #3 / 周榜 #8（332 票），YC 孵化。  
+  标签：PH周榜#8 / 332票 / 财务Agent / YC孵化
 
 <a id="cat-ai办公" name="cat-ai办公"></a>
 
@@ -1262,6 +1272,8 @@
   标签：$13.2K MRR / Stripe验证 / WhatsApp / 语音转任务
 - [Mira - 一次性指挥无限 Agent 的新一代工作区](https://mira.pro) — 定位下一代 Agent 工作区：用 AI 分流与跨会话交接指挥无限个 Agent，一个套餐跑遍所有前沿模型（低至 1 折或 BYOK 免费），内置 35 个平台、128 个 API、60+ MCP，云端与移动端随时审批。2026-12-06 拿下 Product Hunt 当日榜第 1（342 票、33 条评论）。  
   标签：PH 日榜#1 / 342 票 / 60+ MCP / 多 Agent
+- [Altertable.ai - 让 Agent 直接读懂并调用企业数据的平台](https://altertable.ai) — Agentic 数据平台：把公司分散的业务数据接成一个语义层，让 AI Agent 能直接查询、理解并调用真实业务数据，附带 MCP 与 SDK。Product Hunt 2026-12-11 日榜 #1（318 票）、周榜 #10（314 票），官网实测可访问。  
+  标签：PH日榜#1 / 318票 / 企业数据 / MCP
 
 <a id="cat-教育学习" name="cat-教育学习"></a>
 
@@ -1542,6 +1554,10 @@
   标签：PH 日榜#4 / 289 票 / AI 视频 / 内容转视频
 - [Concat - 开源版 CapCut，用 MCP 让 AI 剪视频](https://github.com/jub0t/Concat) — Rust 编写的开源视频剪辑器，被称作「开源 CapCut」，支持多轨时间线与社区特效滤镜 Hub，并内置 MCP 让 Agent 直接驱动剪辑流程。GitHub 权威 Star 数 26,182、3,253 fork（2026-12-10 实测），常年位居 GitHub 增速榜前列，是开源视频工具里完成度最高的一档。  
   标签：2.6万 Star / 开源CapCut / MCP剪辑 / 视频编辑
+- [Awesome Opus 5.5 Videos - Claude 爆款视频与提示词开源合集](https://github.com/yihui-dev/awesome-opus5-5-videos) — 持续收录用 Claude Opus 5.5 制作的病毒式传播视频，每条原片旁都附一条现场重制版和背后的提示词，边看边学怎么复刻爆款，被 AI 视频圈奉为「提示词宝库」。GitHub 权威 Star 数 17,590（2026-12-12 实测），近期单日涨星 4,000+ 冲上 GitHub 增速榜前列。  
+  标签：17590 Star / Claude视频 / 提示词合集 / 开源
+- [MagicOS by Magic Patterns - 无限画布上的 AI 设计协作工作台](https://magicpatterns.com) — Magic Patterns 团队新作，被称为「Claude Design 替代品」：高质量设计 Agent + 无限画布，可并排探索多方案、接 Claude Code/Cursor/Codex 在设计与代码间来回切换，团队已完成 Series A 融资（Standard Capital 领投、YC 背景）。Product Hunt 2026 第 50 周周榜 #13（278 票）。  
+  标签：PH周榜#13 / 278票 / Series A / AI设计
 
 <a id="cat-电商营销" name="cat-电商营销"></a>
 

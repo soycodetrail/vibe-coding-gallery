@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T03:32:59.955Z",
+  "updatedAt": "2026-12-12T10:34:10.322Z",
   "items": [
     {
       "name": "Todo App - Apple 风格",
@@ -14527,6 +14527,134 @@
       "icon": "",
       "bg": "linear-gradient(135deg, #2D4263 0%, #6C8EBF 100%)",
       "tool": "TypeScript / TestMu AI",
+      "hot": 0
+    },
+    {
+      "name": "OpenAI Agents SDK - 官方轻量级多 Agent 工作流框架",
+      "desc": "OpenAI 官方开源的多 Agent 工作流框架：用极少的原语（Agent、Handoff、Guardrail）编排可协作、可交接、可管控的智能体，是构建真实 Agent 应用的首选骨架。GitHub 权威 Star 数 31,159（2026-12-12 实测），稳居 GitHub 高星 Agent 框架第一梯队。",
+      "url": "https://github.com/openai/openai-agents-python",
+      "category": "Agent",
+      "tags": [
+        "31159 Star",
+        "OpenAI官方",
+        "多Agent框架",
+        "开源"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #3D1B6B 0%, #9D6BE0 100%)",
+      "tool": "Python / OpenAI",
+      "hot": 0
+    },
+    {
+      "name": "Microsoft FreeHand - 把决策权交还给模型的极简 Agent Harness",
+      "desc": "微软开源的反直觉 Agent Harness：只留一个 bash 工具、约 200 词提示词、一份由模型自己管理的上下文，再加一个context/成本/时间计量器，把其余判断全交给前沿模型——践行「The Bitter Lesson」。GitHub 权威 Star 数 10,537（2026-12-12 实测），本周稳居 GitHub 增速榜前列。",
+      "url": "https://github.com/microsoft/FreeHand",
+      "category": "Agent",
+      "tags": [
+        "10537 Star",
+        "微软开源",
+        "极简Harness",
+        "Bitter Lesson"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #08403A 0%, #2E86AB 100%)",
+      "tool": "Python / Microsoft",
+      "hot": 0
+    },
+    {
+      "name": "omlx - 用 macOS 菜单栏管理的 Apple Silicon LLM 推理服务器",
+      "desc": "专为 Apple Silicon 打造的本地 LLM 推理服务器：支持连续批处理（continuous batching）与 SSD 缓存，直接从 macOS 菜单栏管理，把 Mac 变成高吞吐的私有推理节点。GitHub 权威 Star 数 25,496（2026-12-12 实测），是端侧推理新锐明星项目。",
+      "url": "https://github.com/jundot/omlx",
+      "category": "AI 工具",
+      "tags": [
+        "25496 Star",
+        "Apple Silicon",
+        "本地推理",
+        "开源"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #7A2E0E 0%, #E76F51 100%)",
+      "tool": "Rust / Apple Silicon",
+      "hot": 0
+    },
+    {
+      "name": "basalt - 为 NVIDIA Blackwell 架构深度优化的本地推理引擎",
+      "desc": "面向 NVIDIA Blackwell 新一代架构优化的本地大模型推理引擎，吃透硬件代际红利做出差异化路线，是本地跑最新模型的性能之选。GitHub 权威 Star 数 6,166（2026-12-12 实测），近期单日涨星 500+ 登上 AI 开源趋势日报。",
+      "url": "https://github.com/jesdga95/basalt",
+      "category": "AI 工具",
+      "tags": [
+        "6166 Star",
+        "Blackwell",
+        "本地推理引擎",
+        "开源"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1A2A3A 0%, #457B9D 100%)",
+      "tool": "C++ / CUDA",
+      "hot": 0
+    },
+    {
+      "name": "Awesome Opus 5.5 Videos - Claude 爆款视频与提示词开源合集",
+      "desc": "持续收录用 Claude Opus 5.5 制作的病毒式传播视频，每条原片旁都附一条现场重制版和背后的提示词，边看边学怎么复刻爆款，被 AI 视频圈奉为「提示词宝库」。GitHub 权威 Star 数 17,590（2026-12-12 实测），近期单日涨星 4,000+ 冲上 GitHub 增速榜前列。",
+      "url": "https://github.com/yihui-dev/awesome-opus5-5-videos",
+      "category": "设计创意",
+      "tags": [
+        "17590 Star",
+        "Claude视频",
+        "提示词合集",
+        "开源"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #5C1A4F 0%, #C77DBA 100%)",
+      "tool": "Claude Opus 5.5",
+      "hot": 0
+    },
+    {
+      "name": "Altertable.ai - 让 Agent 直接读懂并调用企业数据的平台",
+      "desc": "Agentic 数据平台：把公司分散的业务数据接成一个语义层，让 AI Agent 能直接查询、理解并调用真实业务数据，附带 MCP 与 SDK。Product Hunt 2026-12-11 日榜 #1（318 票）、周榜 #10（314 票），官网实测可访问。",
+      "url": "https://altertable.ai",
+      "category": "AI办公",
+      "tags": [
+        "PH日榜#1",
+        "318票",
+        "企业数据",
+        "MCP"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0E3B2E 0%, #5BC0A8 100%)",
+      "tool": "AI Agent / MCP",
+      "hot": 0
+    },
+    {
+      "name": "Concourse - 用大白话搭建财务 AI Agent 的 YC 平台",
+      "desc": "面向财务团队的 Agent 平台：用自然语言搭建会主动盯数据的财务 Agent——现金跌破阈值、发票超期 60 天自动预警并起草下一步，每个数字都可溯源到原始行，计算走代码而非 LLM 调用。已在多家财富 500 强部署 1,000+ Agent。Product Hunt 2026-12-10 日榜 #3 / 周榜 #8（332 票），YC 孵化。",
+      "url": "https://www.concourse.ai",
+      "category": "金融财经",
+      "tags": [
+        "PH周榜#8",
+        "332票",
+        "财务Agent",
+        "YC孵化"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #2B1B4D 0%, #7B5EA7 100%)",
+      "tool": "AI Agent / YC",
+      "hot": 0
+    },
+    {
+      "name": "MagicOS by Magic Patterns - 无限画布上的 AI 设计协作工作台",
+      "desc": "Magic Patterns 团队新作，被称为「Claude Design 替代品」：高质量设计 Agent + 无限画布，可并排探索多方案、接 Claude Code/Cursor/Codex 在设计与代码间来回切换，团队已完成 Series A 融资（Standard Capital 领投、YC 背景）。Product Hunt 2026 第 50 周周榜 #13（278 票）。",
+      "url": "https://magicpatterns.com",
+      "category": "设计创意",
+      "tags": [
+        "PH周榜#13",
+        "278票",
+        "Series A",
+        "AI设计"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #3B1414 0%, #E07B6A 100%)",
+      "tool": "AI Agent / Magic Patterns",
       "hot": 0
     }
   ],
