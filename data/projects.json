@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:53:58.537Z",
+  "updatedAt": "2026-12-12T15:02:03.676Z",
   "items": [
     {
       "name": "Todo App - Apple 风格",
@@ -15,102 +15,6 @@
       "icon": "",
       "bg": "var(--gradient-primary)",
       "tool": "Cursor",
-      "hot": 0
-    },
-    {
-      "name": "AI 旅行规划助手",
-      "desc": "AI 驱动的智能旅行规划工具。从灵感发现到行程生成，一站式规划完美旅程，支持高德地图集成。",
-      "url": "https://xiaolanghua-ai.cn/",
-      "category": "AI 工具",
-      "tags": [
-        "Next.js",
-        "LLM",
-        "高德地图",
-        "Prisma"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
-      "tool": "Claude Code",
-      "hot": 0
-    },
-    {
-      "name": "AI 小说世界",
-      "desc": "沉浸式 AI 小说网站，AI 自动生成小说内容，支持多世界线、角色互动和分支剧情。",
-      "url": "https://app.yuanzexiang.com/",
-      "category": "AI 工具",
-      "tags": [
-        "React",
-        "AI",
-        "Node.js",
-        "MongoDB"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)",
-      "tool": "Cursor",
-      "hot": 0
-    },
-    {
-      "name": "Personal Tech Blog",
-      "desc": "10 分钟搭建的个人技术博客，支持 Markdown、暗色主题、文章分类和 RSS 订阅。",
-      "url": "https://vibecoding.app/",
-      "category": "Web 应用",
-      "tags": [
-        "Next.js",
-        "MDX",
-        "Tailwind",
-        "Vercel"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)",
-      "tool": "Cursor",
-      "hot": 0
-    },
-    {
-      "name": "AI 客服助手",
-      "desc": "基于 RAG 的智能客服系统，支持知识库问答、多轮对话和人工转接。",
-      "url": "https://xiaolanghua-ai.cn/",
-      "category": "Agent",
-      "tags": [
-        "LangChain",
-        "RAG",
-        "FastAPI",
-        "WebSocket"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #fa709a 0%, #fee140 100%)",
-      "tool": "Claude Code",
-      "hot": 0
-    },
-    {
-      "name": "SaaS Landing Page 生成器",
-      "desc": "输入产品描述，AI 自动生成精美 Landing Page，支持 A/B 测试和多模板切换。",
-      "url": "https://lovable.dev/",
-      "category": "AI 工具",
-      "tags": [
-        "React",
-        "AI",
-        "Supabase",
-        "Stripe"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%)",
-      "tool": "Lovable",
-      "hot": 0
-    },
-    {
-      "name": "Pomodoro Timer - 番茄时钟",
-      "desc": "极简番茄工作法计时器，支持自定义时长、白噪音背景和统计报告。",
-      "url": "https://bolt.new/",
-      "category": "效率工具",
-      "tags": [
-        "Vue 3",
-        "Pinia",
-        "Web Audio API",
-        "PWA"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%)",
-      "tool": "Bolt.new",
       "hot": 0
     },
     {
@@ -159,38 +63,6 @@
       "icon": "",
       "bg": "linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%)",
       "tool": "Claude Code",
-      "hot": 0
-    },
-    {
-      "name": "Markdown 在线编辑器",
-      "desc": "所见即所得的 Markdown 编辑器，支持实时预览、导出 PDF 和代码高亮。",
-      "url": "https://v0.dev/",
-      "category": "效率工具",
-      "tags": [
-        "React",
-        "CodeMirror",
-        "marked",
-        "PWA"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #d4fc79 0%, #96e6a1 100%)",
-      "tool": "v0",
-      "hot": 0
-    },
-    {
-      "name": "AI 图片生成画廊",
-      "desc": "基于 Stable Diffusion 的 AI 图片生成与展示平台，支持 prompt 优化和风格迁移。",
-      "url": "https://replit.com/",
-      "category": "AI 工具",
-      "tags": [
-        "Python",
-        "FastAPI",
-        "Stable Diffusion",
-        "Redis"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
-      "tool": "Replit",
       "hot": 0
     },
     {
@@ -271,22 +143,6 @@
       "icon": "",
       "bg": "linear-gradient(135deg, #c79081 0%, #dfa579 100%)",
       "tool": "Replit",
-      "hot": 0
-    },
-    {
-      "name": "AI Built Games 游戏目录",
-      "desc": "收录全球 AI 生成浏览器游戏的在线目录，Fly Pieter 爆火后涌现，每天都有新作品，是找灵感和刷 Vibe 游戏的神器。",
-      "url": "https://aibuiltgames.com",
-      "category": "Web 应用",
-      "tags": [
-        "游戏目录",
-        "灵感",
-        "社区",
-        "浏览器游戏"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #0ba360 0%, #3cba92 100%)",
-      "tool": "社区",
       "hot": 0
     },
     {
@@ -511,22 +367,6 @@
       "icon": "",
       "bg": "linear-gradient(135deg, #654ea3 0%, #eaafc8 100%)",
       "tool": "社区",
-      "hot": 0
-    },
-    {
-      "name": "Plinq 女性安全背景查询",
-      "desc": "零编程背景的巴西营销人 Sabrine 用 Lovable 45 天做出，查询约会对象犯罪记录保护女性，3 个月破 1 万用户、约 $456K ARR，Lovable 官方头号案例。",
-      "url": "https://lovable.dev/blog/how-sabrine-matos-built-plinq",
-      "category": "AI 工具",
-      "tags": [
-        "女性安全",
-        "背景查询",
-        "无代码",
-        "$456K ARR"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #ee0979 0%, #ff6a00 100%)",
-      "tool": "Lovable",
       "hot": 0
     },
     {
@@ -3298,21 +3138,6 @@
       "hot": 0
     },
     {
-      "name": "Stories of Life",
-      "desc": "根据孩子当下情绪生成个性化睡前故事的 Web 应用。",
-      "url": "https://stories-of-life.vercel.app",
-      "category": "教育学习",
-      "tags": [
-        "儿童故事",
-        "AIGC",
-        "LLM"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-      "tool": "Lovable",
-      "hot": 0
-    },
-    {
       "name": "DrawCraft",
       "desc": "按难度分级的绘画生成练习应用，辅助用户进行绘画创作训练。",
       "url": "https://drawcraft.io",
@@ -5504,21 +5329,6 @@
       "hot": 0
     },
     {
-      "name": "Maybe Finance",
-      "desc": "原商业个人财务「操作系统」整体开源，多账户管理、投资追踪界面精美，可 Docker 自部署。",
-      "url": "https://github.com/maybe-finance/maybe",
-      "category": "金融财经",
-      "tags": [
-        "理财",
-        "多账户",
-        "Rails"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #fccb90 0%, #d57eeb 100%)",
-      "tool": "Cursor",
-      "hot": 0
-    },
-    {
       "name": "Sure 理财分支",
       "desc": "Maybe Finance 的活跃维护分支，浏览器、macOS 与移动端均可使用，持续更新理财功能。",
       "url": "https://github.com/we-promise/sure",
@@ -5936,21 +5746,6 @@
       "icon": "",
       "bg": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
       "tool": "Claude Code",
-      "hot": 0
-    },
-    {
-      "name": "Qwen Code",
-      "desc": "阿里 Qwen 团队开源的命令行编码智能体，针对 Qwen3 系列模型优化，支持仓库级理解与终端内的自然语言开发。",
-      "url": "https://github.com/QwenLM/qwen-code",
-      "category": "Agent",
-      "tags": [
-        "TypeScript",
-        "CLI",
-        "Qwen"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-      "tool": "Codex",
       "hot": 0
     },
     {
@@ -7238,38 +7033,6 @@
       "hot": 0
     },
     {
-      "name": "WenWare - 时空穿越版 GeoGuessr",
-      "desc": "AI 生成 360° 历史全景，60 秒内在世界地图定位并拖动时间轴猜年份；Vibe Jam 2026 铜奖，累计 90 万+ 次游玩。",
-      "url": "https://wen-ware.com",
-      "category": "游戏",
-      "tags": [
-        "浏览器游戏",
-        "历史",
-        "GeoGuessr",
-        "Vibe Jam 2026"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #360033 0%, #0b8793 100%)",
-      "tool": "OpenAI Codex + GPT-Image",
-      "hot": 0
-    },
-    {
-      "name": "Capybara Delivery - 水豚送餐（Vibe Jam 金奖）",
-      "desc": "多人合作送餐游戏，AI 生成 3D 水豚模型、Suno 自动配乐，零人工建模；Vibe Jam 2026 金奖，病毒式传播。",
-      "url": "https://capybara-vibejam26.leocoout.dev",
-      "category": "游戏",
-      "tags": [
-        "多人游戏",
-        "合作",
-        "3D",
-        "Vibe Jam 2026"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #fceabb 0%, #f8b500 100%)",
-      "tool": "Claude Code + Three.js + Tripo3d",
-      "hot": 0
-    },
-    {
       "name": "meetily - 本地隐私优先的 AI 会议助手",
       "desc": "100% 本地实时转录 + 说话人分离 + AI 摘要，会议数据不出本机；GitHub 3.0 万+ Star，macOS/Windows 排名第一的自托管会议记录工具。",
       "url": "https://github.com/Zackriya-Solutions/meetily",
@@ -8454,22 +8217,6 @@
       "hot": 0
     },
     {
-      "name": "Agent-Reach - 给 AI Agent 装上眼睛",
-      "desc": "GitHub 8.6 万+ Star 的开源 CLI：让 AI Agent 直接浏览 Twitter、Reddit、YouTube、GitHub 等公开网络，零 API 费用扩展 Agent 的实时信息触达。登上 GitHub Trending，是构建自主联网 Agent 最热门的基础设施之一。",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "category": "Agent",
-      "tags": [
-        "86K Star",
-        "Agent 联网",
-        "CLI",
-        "开源"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #5F0A87 0%, #A4508B 100%)",
-      "tool": "GitHub 开源",
-      "hot": 0
-    },
-    {
       "name": "ppt-master - 文档一键生成专业 PPT",
       "desc": "GitHub 5.7 万+ Star 的开源神器：把文档或主题秒变带动画、图表、配音的原生 PowerPoint 演示文稿，彻底降低做汇报的门槛。长期霸榜 GitHub Trending，是 AI 生成演示内容领域人气最高的项目之一。",
       "url": "https://github.com/hugohe3/ppt-master",
@@ -9346,23 +9093,6 @@
       "icon": "",
       "bg": "linear-gradient(135deg, #26a0fc 0%, #2b5876 100%)",
       "tool": "Text to CAD",
-      "hot": 0
-    },
-    {
-      "name": "Rill Browser - 让 Claude Code 与 Codex 陪你浏览",
-      "desc": "基于 WebKit 的 macOS AI 原生浏览器，按下 ⌘E 即可把任意网页变成 Claude Code 或 Codex 的任务；自动按主题整理标签页、把浏览历史变成可按天检索的时间线，托盘实时显示各 Agent 运行状态。免费，直接复用你已有的 Claude Code / Codex 订阅，无需额外 API Key。Product Hunt 当日榜第一（450+ 票），maker William Gao 出品。",
-      "url": "https://rill.love",
-      "category": "AI 工具",
-      "tags": [
-        "PH 当日榜首",
-        "450+ 票",
-        "Claude Code",
-        "Codex",
-        "macOS"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #2980b9 0%, #2c3e50 100%)",
-      "tool": "Rill Browser",
       "hot": 0
     },
     {
@@ -11143,22 +10873,6 @@
       "hot": 0
     },
     {
-      "name": "ToneAdapt - 吉他音色匹配",
-      "desc": "21 岁大学生用 Cursor + Claude Code 一周 vibe coding 出的吉他/贝斯音色匹配工具，输入任意歌曲即可按你的器材给出精准音色设置；月收入 $25K、用户 10 万+、1,400 网页订阅 + 397 移动订阅。",
-      "url": "https://toneadapt.com/",
-      "category": "音乐音频",
-      "tags": [
-        "吉他音色",
-        "$25K/月",
-        "10万+用户",
-        "vibe coding"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #ed213a 0%, #93291c 100%)",
-      "tool": "Cursor / Claude Code",
-      "hot": 0
-    },
-    {
       "name": "AI Designer - AI UI 设计平台",
       "desc": "单人创始人用 Cursor + Claude Code vibe coding 的 AI 设计平台，一句话生成高品质 UI / logo / 品牌套件 / 营销素材；Stripe 验证 MRR $8,338、283 个活跃订阅、约 15,000 用户。",
       "url": "https://aidesigner.ai/",
@@ -11500,23 +11214,6 @@
       "icon": "",
       "bg": "linear-gradient(135deg, #DC2626 0%, #EF4444 100%)",
       "tool": "Grok / 开源",
-      "hot": 0
-    },
-    {
-      "name": "Claude-Code-Game-Studios - 把 Claude Code 变成游戏工作室",
-      "desc": "Donchitos 开源（MIT）的游戏开发模板：49 个专职 agent + 72 个工作流技能，完整复刻真实游戏工作室的三层指挥链（总监/部门主管/一线专家），支持 Godot/Unity/Unreal。GitHub 37K+ Star。",
-      "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
-      "category": "游戏",
-      "tags": [
-        "游戏开发",
-        "多智能体",
-        "MIT 开源",
-        "GitHub 37K",
-        "Godot/Unity"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #9333EA 0%, #D946EF 100%)",
-      "tool": "Claude Code",
       "hot": 0
     },
     {
@@ -12370,23 +12067,6 @@
       "hot": 0
     },
     {
-      "name": "Floot - 在 Claude 与 ChatGPT 里对话式建站",
-      "desc": "Y Combinator 孵化的对话式全栈建站平台：把 Floot 作为 connector 接入 Claude、ChatGPT、Cursor，一句话描述即自动生成带数据库、登录、邮件、Stripe 支付与 SEO 的真实应用，一键发布到 Web 与应用商店，无需 git、终端或构建额度。2026-11-04 上线即登 Product Hunt 当日榜 #2（324 票、88 评论，Garry Tan 精选）。",
-      "url": "https://floot.com",
-      "category": "Web 应用",
-      "tags": [
-        "PH 日榜#2",
-        "324 票",
-        "YC 孵化",
-        "对话式建站",
-        "Vibe Coding"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #4527a0 0%, #00695c 100%)",
-      "tool": "Claude / ChatGPT / Cursor",
-      "hot": 0
-    },
-    {
       "name": "Wanaka Studio - 用一句话做可发布 3D 游戏的 AI 原生引擎",
       "desc": "首个 AI 原生 3D 游戏引擎：自然语言生成场景后可在同步可视化编辑器里拖动素材、改地形与多人玩法，AI Agent 自带 30+ 原子引擎工具与自玩自测回滚闭环，一键链接发布。创始人 Yang Zhang 曾把字节 Helo 做到 5000 万 DAU、联合创办 AnswerAI（北美 Top3 教育 App、600 万用户），CTO 来自字节 Seed，团队兼具字节与米哈游背景。2026-11-04 上线即登 Product Hunt 当日榜 #1（约 500 票、118 评论）。",
       "url": "https://studio.wanaka.app",
@@ -12945,23 +12625,6 @@
       "icon": "",
       "bg": "linear-gradient(135deg, #2D1B4E 0%, #6A3FA0 100%)",
       "tool": "Lovable + Cursor + Claude Code",
-      "hot": 0
-    },
-    {
-      "name": "Brawler - 用 AI 给拳击动作打分的手机私教",
-      "desc": "上传空击、沙袋或对练视频，AI 自动评分站架、防守、步伐、组合拳与头部移动；据创始人自述由 Rork 一口气生成 10 万行代码，RevenueCat 验证近 30 天收入 55,118 美元、超 10 万次下载、App Store 4.8 星，是无技术背景创作者 vibe coding 的代表作。",
-      "url": "https://wrestleai.app",
-      "category": "医疗健康",
-      "tags": [
-        "$55K/30天",
-        "RevenueCat 验证",
-        "10万+下载",
-        "4.8 星",
-        "AI 健身"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #3B0D0D 0%, #A32D2D 100%)",
-      "tool": "Rork",
       "hot": 0
     },
     {
@@ -20950,13 +20613,8 @@
       "icon": ""
     },
     {
-      "key": "AI 工具",
-      "label": "AI 工具",
-      "icon": ""
-    },
-    {
-      "key": "Agent",
-      "label": "Agent",
+      "key": "游戏",
+      "label": "游戏",
       "icon": ""
     },
     {
@@ -20965,8 +20623,13 @@
       "icon": ""
     },
     {
-      "key": "游戏",
-      "label": "游戏",
+      "key": "Agent",
+      "label": "Agent",
+      "icon": ""
+    },
+    {
+      "key": "AI 工具",
+      "label": "AI 工具",
       "icon": ""
     },
     {
