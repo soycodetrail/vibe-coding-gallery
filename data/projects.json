@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T16:30:03.909Z",
+  "updatedAt": "2026-12-12T16:39:15.249Z",
   "items": [
     {
       "name": "Todo App - Apple 风格",
@@ -16861,22 +16861,6 @@
       ],
       "icon": "",
       "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
-      "tool": "Next.js",
-      "hot": 0
-    },
-    {
-      "name": "blinko",
-      "desc": "An open-source, self-hosted personal AI note tool prioritizing privacy, built using TypeScript .",
-      "url": "https://github.com/blinkospace/blinko",
-      "category": "Web 应用",
-      "tags": [
-        "TypeScript",
-        "markdown",
-        "memos",
-        "nextjs"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
       "tool": "Next.js",
       "hot": 0
     },

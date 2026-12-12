@@ -1,7 +1,7 @@
 # Vibe Coding 作品展
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Items](https://img.shields.io/badge/items-1297-2563eb)](https://soycodetrail.github.io/vibe-coding-gallery/)
+[![Items](https://img.shields.io/badge/items-1296-2563eb)](https://soycodetrail.github.io/vibe-coding-gallery/)
 [![Categories](https://img.shields.io/badge/categories-13-059669)](#内容导航)
 [![Live Showcase](https://img.shields.io/badge/Live-GitHub%20Pages-0ea5e9)](https://soycodetrail.github.io/vibe-coding-gallery/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-16a34a)](CONTRIBUTING.md)
@@ -14,7 +14,7 @@
 >
 > **关注我们**：小红书「豆奶与程序猫」 · 微信 `beancode2665` · [B站](https://search.bilibili.com/upuser?keyword=%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB) · [抖音](https://www.douyin.com/search/%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB?type=user) · [GitHub @soycodetrail](https://github.com/soycodetrail)
 >
-> 最近同步：`2026-12-12 16:30:03 UTC`（由脚本自动同步自 豆码涌现学习站（BeanCode Emergence））
+> 最近同步：`2026-12-12 16:39:15 UTC`（由脚本自动同步自 豆码涌现学习站（BeanCode Emergence））
 
 ## 系列展示站（豆码涌现学习站（BeanCode Emergence） · 更多精选内容）
 
@@ -24,11 +24,11 @@
 
 <a id="内容导航" name="内容导航"></a>
 
-## 内容导航（1297 个精选条目 / 13 个分类）
+## 内容导航（1296 个精选条目 / 13 个分类）
 
 > 各分类内部按热度优先、同热度按名称排序；点击任意分类即可跳转，也可在[在线卡片站](https://soycodetrail.github.io/vibe-coding-gallery/)中按关键字与标签即时筛选。
 
-- [Web 应用](#cat-web-应用)（73）
+- [Web 应用](#cat-web-应用)（72）
 - [游戏](#cat-游戏)（90）
 - [效率工具](#cat-效率工具)（164）
 - [Agent](#cat-agent)（175）
@@ -46,7 +46,7 @@
 
 <a id="cat-web-应用" name="cat-web-应用"></a>
 
-### Web 应用（73）
+### Web 应用（72）
 
 - [1001 Albums Generator](https://1001albumsgenerator.com) — 每天随机推荐《1001 Albums You Must Hear Before You Die》专辑并打分记录的音乐打卡工具。  
   标签：音乐 / 每日推荐 / 收藏打卡
@@ -62,8 +62,6 @@
   标签：Go / ai / ai-agents / artex
 - [awesome-opensource-boilerplates](https://github.com/EinGuterWaran/awesome-opensource-boilerplates) — A curated list of production-ready and free SaaS boilerplates and starter templates. Build your next software-as-a-service project with battle-tested  
   标签：awesome / awesome-list / boilerplate / 2.0k Stars
-- [blinko](https://github.com/blinkospace/blinko) — An open-source, self-hosted personal AI note tool prioritizing privacy, built using TypeScript .  
-  标签：TypeScript / markdown / memos / nextjs
 - [bolt.diy](https://github.com/stackblitz-labs/bolt.diy) — 社区维护的开源 Bolt.new 替代品，可在浏览器里用提示词生成完整全栈应用，支持 19+ AI 提供商与本地模型。  
   标签：WebContainer / Full-stack / Ollama
 - [chatbot](https://github.com/vercel/chatbot) — A full-featured, hackable Next.js AI chatbot built by Vercel  
