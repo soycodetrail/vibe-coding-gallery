@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T15:02:03.676Z",
+  "updatedAt": "2026-12-12T16:30:03.909Z",
   "items": [
     {
       "name": "Todo App - Apple 风格",
@@ -1227,22 +1227,6 @@
       "icon": "",
       "bg": "linear-gradient(135deg, #eb3349 0%, #f45c43 100%)",
       "tool": "TRAE",
-      "hot": 0
-    },
-    {
-      "name": "Neko Master",
-      "desc": "开发者罗磊 4 小时 Vibe Coding 出的开源网络流量分析面板，支持 OpenClash/Surge 多后端，GitHub 3000+ star、Docker 下载破万。",
-      "url": "https://github.com/foru17/neko-master",
-      "category": "效率工具",
-      "tags": [
-        "开源",
-        "Homelab",
-        "流量分析",
-        "自部署"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #2c3e50 0%, #4ca1af 100%)",
-      "tool": "Kimi + Claude",
       "hot": 0
     },
     {
@@ -19930,22 +19914,6 @@
       ],
       "icon": "",
       "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
-      "tool": "Claude Code",
-      "hot": 0
-    },
-    {
-      "name": "lamda",
-      "desc": "Android Full-Stack Device Control Platform: WebRTC/H.264 remote desktop, UI/OCR/image-matching automation, one-click MITM, built-in Frida, proxy/VPN/f",
-      "url": "https://github.com/firerpa/lamda",
-      "category": "效率工具",
-      "tags": [
-        "Python",
-        "adb",
-        "agents",
-        "ai"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
       "tool": "Claude Code",
       "hot": 0
     },

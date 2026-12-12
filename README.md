@@ -1,7 +1,7 @@
 # Vibe Coding 作品展
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Items](https://img.shields.io/badge/items-1299-2563eb)](https://soycodetrail.github.io/vibe-coding-gallery/)
+[![Items](https://img.shields.io/badge/items-1297-2563eb)](https://soycodetrail.github.io/vibe-coding-gallery/)
 [![Categories](https://img.shields.io/badge/categories-13-059669)](#内容导航)
 [![Live Showcase](https://img.shields.io/badge/Live-GitHub%20Pages-0ea5e9)](https://soycodetrail.github.io/vibe-coding-gallery/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-16a34a)](CONTRIBUTING.md)
@@ -14,7 +14,7 @@
 >
 > **关注我们**：小红书「豆奶与程序猫」 · 微信 `beancode2665` · [B站](https://search.bilibili.com/upuser?keyword=%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB) · [抖音](https://www.douyin.com/search/%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB?type=user) · [GitHub @soycodetrail](https://github.com/soycodetrail)
 >
-> 最近同步：`2026-12-12 15:02:03 UTC`（由脚本自动同步自 豆码涌现学习站（BeanCode Emergence））
+> 最近同步：`2026-12-12 16:30:03 UTC`（由脚本自动同步自 豆码涌现学习站（BeanCode Emergence））
 
 ## 系列展示站（豆码涌现学习站（BeanCode Emergence） · 更多精选内容）
 
@@ -24,13 +24,13 @@
 
 <a id="内容导航" name="内容导航"></a>
 
-## 内容导航（1299 个精选条目 / 13 个分类）
+## 内容导航（1297 个精选条目 / 13 个分类）
 
 > 各分类内部按热度优先、同热度按名称排序；点击任意分类即可跳转，也可在[在线卡片站](https://soycodetrail.github.io/vibe-coding-gallery/)中按关键字与标签即时筛选。
 
 - [Web 应用](#cat-web-应用)（73）
 - [游戏](#cat-游戏)（90）
-- [效率工具](#cat-效率工具)（166）
+- [效率工具](#cat-效率工具)（164）
 - [Agent](#cat-agent)（175）
 - [AI 工具](#cat-ai-工具)（267）
 - [金融财经](#cat-金融财经)（42）
@@ -382,7 +382,7 @@
 
 <a id="cat-效率工具" name="cat-效率工具"></a>
 
-### 效率工具（166）
+### 效率工具（164）
 
 - [个人财务仪表盘](https://github.com/maybe-finance/maybe) — 开源个人收支与净资产管理工具，支持多账户、预算设置、投资组合与图表分析。  
   标签：React / Chart.js / Supabase / PWA
@@ -562,8 +562,6 @@
   标签：1,680 Star / 单日+1,500 / 本地密钥 / 替代 .env
 - [Kun](https://github.com/KunAgent/Kun) — Local-first AI agent workspace for coding, writing, design, research, and automation — one runtime for desktop GUI and TUI.  
   标签：TypeScript / agentic-workflow / ai-agent / ai-assistant
-- [lamda](https://github.com/firerpa/lamda) — Android Full-Stack Device Control Platform: WebRTC/H.264 remote desktop, UI/OCR/image-matching automation, one-click MITM, built-in Frida, proxy/VPN/f  
-  标签：Python / adb / agents / ai
 - [Lash Tracker](https://lash-map-tracker.replit.app) — 用拍照方式记录美睫款式变化的应用，方便顾客与技师管理睫毛档案。  
   标签：图像记录 / 美业 / Replit
 - [leon](https://github.com/leon-ai/leon) — Leon is your open-source personal assistant.  
@@ -596,8 +594,6 @@
   标签：Shell / ai-agents / n8n / workflow-automation
 - [Navige - 砍掉 AI Agent 的超额算力开销](https://navige.ai) — 用「足够性智能（Sufficiency Intelligence）」控制 AI Agent 的失控支出：把合适的请求路由到更小的模型、缓存重复读取、精简庞大工具结果，设置预算、捕获失控循环、敏感操作需审批，按任务清晰标注成本与节省。Product Hunt 当日榜 #2（251 票）。  
   标签：PH #2 / 251票 / Agent 成本 / 足够性智能
-- [Neko Master](https://github.com/foru17/neko-master) — 开发者罗磊 4 小时 Vibe Coding 出的开源网络流量分析面板，支持 OpenClash/Surge 多后端，GitHub 3000+ star、Docker 下载破万。  
-  标签：开源 / Homelab / 流量分析 / 自部署
 - [notch-so-good](https://github.com/deepshal99/notch-so-good) — 住在 MacBook 刘海里的像素螃蟹，实时观察你的 AI 编码会话状态并用动画反馈当前进展。  
   标签：macOS / Pixel Art / Status
 - [ODS](https://github.com/Osmantic/ODS) — Local AI on your own hardware: models, chat, agents, and workflows for Linux, Apple Silicon macOS, and Windows  
