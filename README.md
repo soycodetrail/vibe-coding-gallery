@@ -1,7 +1,7 @@
 # Vibe Coding 作品展
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Items](https://img.shields.io/badge/items-958-2563eb)](https://soycodetrail.github.io/vibe-coding-gallery/)
+[![Items](https://img.shields.io/badge/items-1148-2563eb)](https://soycodetrail.github.io/vibe-coding-gallery/)
 [![Categories](https://img.shields.io/badge/categories-13-059669)](#内容导航)
 [![Live Showcase](https://img.shields.io/badge/Live-GitHub%20Pages-0ea5e9)](https://soycodetrail.github.io/vibe-coding-gallery/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-16a34a)](CONTRIBUTING.md)
@@ -14,7 +14,7 @@
 >
 > **关注我们**：小红书「豆奶与程序猫」 · 微信 `beancode2665` · [B站](https://search.bilibili.com/upuser?keyword=%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB) · [抖音](https://www.douyin.com/search/%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB?type=user) · [GitHub @soycodetrail](https://github.com/soycodetrail)
 >
-> 最近同步：`2026-12-12 14:40:17 UTC`（由脚本自动同步自 豆码涌现学习站（BeanCode Emergence））
+> 最近同步：`2026-12-12 14:47:08 UTC`（由脚本自动同步自 豆码涌现学习站（BeanCode Emergence））
 
 ## 系列展示站（豆码涌现学习站（BeanCode Emergence） · 更多精选内容）
 
@@ -24,19 +24,19 @@
 
 <a id="内容导航" name="内容导航"></a>
 
-## 内容导航（958 个精选条目 / 13 个分类）
+## 内容导航（1148 个精选条目 / 13 个分类）
 
 > 各分类内部按热度优先、同热度按名称排序；点击任意分类即可跳转，也可在[在线卡片站](https://soycodetrail.github.io/vibe-coding-gallery/)中按关键字与标签即时筛选。
 
-- [Web 应用](#cat-web-应用)（41）
-- [AI 工具](#cat-ai-工具)（184）
-- [Agent](#cat-agent)（133）
-- [效率工具](#cat-效率工具)（120）
+- [Web 应用](#cat-web-应用)（65）
+- [AI 工具](#cat-ai-工具)（211）
+- [Agent](#cat-agent)（166）
+- [效率工具](#cat-效率工具)（144）
 - [游戏](#cat-游戏)（93）
-- [金融财经](#cat-金融财经)（31）
-- [AI办公](#cat-ai办公)（68）
-- [教育学习](#cat-教育学习)（45）
-- [设计创意](#cat-设计创意)（94）
+- [金融财经](#cat-金融财经)（43）
+- [AI办公](#cat-ai办公)（91）
+- [教育学习](#cat-教育学习)（79）
+- [设计创意](#cat-设计创意)（107）
 - [电商营销](#cat-电商营销)（52）
 - [音乐音频](#cat-音乐音频)（30）
 - [医疗健康](#cat-医疗健康)（39）
@@ -46,7 +46,7 @@
 
 <a id="cat-web-应用" name="cat-web-应用"></a>
 
-### Web 应用（41）
+### Web 应用（65）
 
 - [1001 Albums Generator](https://1001albumsgenerator.com) — 每天随机推荐《1001 Albums You Must Hear Before You Die》专辑并打分记录的音乐打卡工具。  
   标签：音乐 / 每日推荐 / 收藏打卡
@@ -56,10 +56,18 @@
   标签：3D 地球 / 神话 / 文化 / 趣味
 - [彦火](https://www.newrank.cn/article/detail/34492) — 歌手胡彦斌录《歌手 2026》间隙用 TRAE 手搓的粉丝社区 App，上线总下载超 2.7 万，冲到社交榜免费第 55 名。  
   标签：明星开发者 / 粉丝社区 / 手搓 App
+- [ai](https://github.com/vercel/ai) — The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents  
+  标签：TypeScript / anthropic / artificial-intelligence / gemini
 - [AI Built Games 游戏目录](https://aibuiltgames.com) — 收录全球 AI 生成浏览器游戏的在线目录，Fly Pieter 爆火后涌现，每天都有新作品，是找灵感和刷 Vibe 游戏的神器。  
   标签：游戏目录 / 灵感 / 社区 / 浏览器游戏
+- [ARTEX](https://github.com/BaaRai/ARTEX) — ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGP  
+  标签：Go / ai / ai-agents / artex
+- [blinko](https://github.com/blinkospace/blinko) — An open-source, self-hosted personal AI note tool prioritizing privacy, built using TypeScript .  
+  标签：TypeScript / markdown / memos / nextjs
 - [bolt.diy](https://github.com/stackblitz-labs/bolt.diy) — 社区维护的开源 Bolt.new 替代品，可在浏览器里用提示词生成完整全栈应用，支持 19+ AI 提供商与本地模型。  
   标签：WebContainer / Full-stack / Ollama
+- [chatbot](https://github.com/vercel/chatbot) — A full-featured, hackable Next.js AI chatbot built by Vercel  
+  标签：TypeScript / ai / chatgpt / nextjs
 - [Cloudflare Vibesdk](https://github.com/cloudflare/vibesdk) — Cloudflare 开源的 vibe coding 平台 SDK，让开发者快速搭建自己的「AI 生成全栈应用」体验并一键部署到边缘。  
   标签：Workers / SDK / App Builder
 - [CodeFlying 码上飞 - 一句话做应用](https://www.codeflying.net) — 面向中文用户的零代码 AI 应用生成平台，说中文即可一键生成小程序 / 网站 / 工具应用，平台已汇聚 50 万+ 创作者，覆盖生活、办公、电商等全场景。  
@@ -68,8 +76,16 @@
   标签：开源 / 数据工作台 / Notebook
 - [DataFast - 收入优先的网站分析工具](https://datafa.st/) — Marc Lou 打造的「收入优先」分析工具，把流量归因到真实付费用户。公开 MRR 约 $27K/月、服务 17,000+ 用户、追踪超 10 亿次页面浏览，Product Hunt 2026 第 5 周榜首（700+ 票）。  
   标签：Marc Lou / $27K MRR / 17k+ 用户 / PH 周榜 #1
+- [dify](https://github.com/langgenius/dify) — Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so t  
+  标签：Python / agent / agentic-ai / agentic-framework
+- [dokploy](https://github.com/Dokploy/dokploy) — Open Source Alternative to Vercel, Netlify and Heroku.  
+  标签：TypeScript / agents / ai / backend
 - [dooo0t 波点拼贴](https://doooot.pages.dev/) — 小红书博主的波点拼贴工具，小红书相关帖 1.8 万赞、网站首月访问近 20 万次，上架 iOS/安卓后全网下载超百万。  
   标签：小红书爆款 / 波点拼贴 / 百万下载
+- [dyad](https://github.com/dyad-sh/dyad) — Local, open-source AI app builder for power users v0 / Lovable / Replit / Bolt alternative Star if you like it!  
+  标签：TypeScript / ai-app-builder / anthropic / artificial-intelligence
+- [E2B](https://github.com/e2b-dev/E2B) — Open-source, secure environment with real-world tools for enterprise-grade agents.  
+  标签：Python / agent / ai / ai-agent
 - [Enter Pro - 一句话构建并扩展真实业务的 AI 原生平台](https://enter.converge.ai/) — 从想法到可运营产品的 AI 原生平台：在同一工作区完成规划、构建、预览、发布与扩展，数据库、身份认证、托管、支付、分析、本地化全内置，还能用 Agent Builder 把重复工作封装成可发布 Agent。Product Hunt 2026 年 8 月 27 日榜眼（384 票），由 Converge AI 出品。  
   标签：PH #2 / 384 票 / AI 原生 / Agent Builder
 - [exact - Expo 官方 Agent Native 跨端构建框架](https://github.com/expo/exact) — Expo 官方出品的 Agent Native 应用构建框架，基于 Rust、一次编写覆盖 Web / iOS / macOS / Android / Linux，高性能且专为编码 Agent 优化；GitHub 5,403 星（2026-12-01 实测），新建 30 天内冲上 5 千星的新锐基础设施。  
@@ -84,12 +100,20 @@
   标签：PH 日榜#2 / 324 票 / YC 孵化 / 对话式建站 / Vibe Coding
 - [Floot MCP - 在 Claude/ChatGPT 里一句话造出全栈 App](https://floot.com) — Y Combinator 投资的 vibe coding 工具：把 Floot 接进 Claude/ChatGPT/Cursor，对话即可生成带数据库、登录与托管的全栈应用，一键发布到 Web / iOS / Android。Product Hunt 2026-09-24 当日榜 #2（376 票）。  
   标签：YC 投资 / PH #2 376票 / 全栈 App / 一键发布
+- [get_jobs](https://github.com/loks666/get_jobs) — 【AI找工作助手】全平台自动投简历脚本：(boss、前程无忧、猎聘、智联招聘)  
+  标签：Java / ai / ai-agent / ai-agents
+- [gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram) — Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace 'hub' with 'diagram' in any GitHub URL.  
+  标签：TypeScript / ai / architecture-diagram / code
 - [God's Eye View - 浏览器里的真实卫星监控地球](https://github.com/bilawalsidhu/gods-eye-view) — 前 Google 地图产品经理用 Gemini 3.1 + Claude 4.6 搓出的浏览器三维地球，叠加真实卫星 / 航班 / 船舶实时数据，被称「Google Earth 与 Palantir 的孩子」；GitHub 1.4 万+ Star、原帖 190 万次浏览、a16z 盛赞。  
   标签：3D 地球 / 卫星追踪 / OSINT / 开源
 - [Hotelist - Pieter Levels 用 AI 重做酒店评分](https://hotelist.com) — vibe coding 标杆人物 Pieter Levels（@levelsio）出品：用 AI 抓取真实旅客评价与实拍照片，重新给全球酒店打分，对抗 Airbnb 的 4.5-5.0 评分通胀与付费排名；覆盖 250+ 国家、数百连锁品牌，纯 AI 聚合、无人能买榜。  
   标签：Pieter Levels / AI 评分 / 酒店搜索 / 去通胀
+- [InsForge](https://github.com/InsForge/InsForge) — The all-in-one, open-source backend platform for agentic coding. InsForge gives your coding agent database, auth, storage, compute, hosting, and AI ga  
+  标签：TypeScript / ai / ai-agents / coding
 - [JustVibe - 生成式 UI 搜索引擎](https://justvibe.com/) — 面向开发者与设计者的生成式 UI 搜索引擎，输入想法即时返回可交互界面灵感；Product Hunt 2026-07-12 当日榜第 2 名（568 票），是 vibe coding 找灵感的高人气工具。  
   标签：PH #2 / 568 票 / 生成式 UI / 灵感搜索
+- [karakeep](https://github.com/karakeep-app/karakeep) — A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging and full text search  
+  标签：TypeScript / bookmark-manager / bookmarks / bookmarks-manager
 - [LibreChat](https://github.com/danny-avila/librechat) — 自托管多模型 AI 聊天平台，在一个隐私友好的界面中统一接入 OpenAI、Anthropic 等主流服务商，支持多用户与插件扩展。  
   标签：TypeScript / Self-hosted / Chat
 - [MenuGen](https://menugen.app) — Karpathy 亲测的拍照生成菜品图片应用，注册送 $5 额度导致他「每个月都在亏钱」，是「代码容易、上线难」的经典样本。  
@@ -100,26 +124,50 @@
   标签：API 层 / Product Hunt #1 / 442 票 / 数据治理
 - [MPLS Coffee](https://mplscoffee.com) — 明尼苏达州咖啡店目录网站，收录本地咖啡店信息，全程用 Claude Code 完成开发。  
   标签：目录站 / 本地生活 / Next.js
+- [NextChat](https://github.com/ChatGPTNextWeb/NextChat) — Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models. Pay-as-you  
+  标签：TypeScript / calclaude / claude / cross-platform
+- [note-gen](https://github.com/codexu/note-gen) — Capture first. Organize later. A local-first Markdown app that turns scattered records into clear notes with AI.  
+  标签：TypeScript / agent / ai-notes / knowledge-base
+- [novel](https://github.com/steven-tey/novel) — Notion-style WYSIWYG editor with AI-powered autocompletion.  
+  标签：TypeScript / ai-sdk / chatgpt / nextjs
+- [nx](https://github.com/nrwl/nx) — The Monorepo Platform that amplifies both developers and AI agents. Nx optimizes your builds, scales your CI, and fixes failed PRs automatically. Ship  
+  标签：TypeScript / angular / build / build-system
+- [omi](https://github.com/BasedHardware/omi) — AI that sees your screen, listens to your conversations and tells you what to do  
+  标签：Python / ai / app / bci
 - [Open WebUI](https://github.com/open-webui/open-webui) — 功能丰富的自托管 AI 平台，支持 Ollama 及各类 OpenAI 兼容接口，可完全离线运行，界面体验接近 ChatGPT。  
   标签：Svelte / Ollama / Self-hosted
+- [Open-Assistant](https://github.com/LAION-AI/Open-Assistant) — OpenAssistant is a chat-based assistant that understands tasks, can interact with third-party systems, and retrieve information dynamically to do so.  
+  标签：Python / ai / assistant / chatgpt
 - [Personal Tech Blog](https://vibecoding.app/) — 10 分钟搭建的个人技术博客，支持 Markdown、暗色主题、文章分类和 RSS 订阅。  
   标签：Next.js / MDX / Tailwind / Vercel
+- [prompts.chat](https://github.com/f/prompts.chat) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with c  
+  标签：MDX / ai / artificial-intelligence / awesome-list
 - [Qconcursos](https://qconcursos.com) — 巴西最大考试备考平台（50 万+ 付费学生）用 Lovable 让 2 名开发者 14 天上线全新产品，上线 48 小时内创收约 $3M。  
   标签：EdTech / Lovable / 企业级 / 快速上线
 - [RAGFlow](https://github.com/infiniflow/ragflow) — 领先的开源 RAG 引擎，结合深度文档理解与 Agent 能力，可处理 Word、PDF 等复杂格式构建企业级检索问答系统。  
   标签：Python / RAG / Enterprise
 - [Refetch](https://refetch.io/) — 100% Vibe Coded 的开源 Hacker News 替代品，作者看 Netflix 边看边写，净耗时 15 小时上线，社区讨论氛围极好。  
   标签：开源 / 社区 / Appwrite / 快上线
+- [Resume-Matcher](https://github.com/srbhr/Resume-Matcher) — The #1 AI Harness for Building Resumes, PDFs, Cover Letters & more, locally with 100+ LLMs support.  
+  标签：Python / applicant-tracking-system / ats / hacktoberfest
 - [ShiftNex](https://shiftnex.com) — 创始人用 Lovable 构建的医疗护理人员智能排班匹配平台，从第一行提示词到 $1M ARR 仅 5 个月，5000+ 医疗从业者使用。  
   标签：医疗 SaaS / Lovable / 排班 / 独立开发
+- [signoz](https://github.com/SigNoz/signoz) — SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces in one tool wit  
+  标签：TypeScript / apm / application-monitoring / distributed-tracing
 - [Siteline - AI Agent 流量分析层](https://siteline.ai) — 专为「智能体上网」时代打造的网站分析平台：追踪 OpenAI / Claude / Perplexity / Gemini 等 AI Agent 如何爬取你的站点、卡在哪里、引用了什么，并给出可执行的优化建议。Product Hunt 当日榜 #1（547 票），已被 1000+ 公司用于抢占 AI 搜索可见度。  
   标签：PH #1 / 547 票 / AI Agent 分析 / 1000+ 公司
+- [supabase](https://github.com/supabase/supabase) — The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.  
+  标签：TypeScript / ai / alternative / auth
+- [SuperAGI](https://github.com/TransformerOptimus/SuperAGI) — <> SuperAGI - A dev-first open source autonomous AI agent framework. Enabling developers to build, manage & run useful autonomous agents quickly and r  
+  标签：Python / agents / agi / ai
 - [The Git City](https://thegitcity.com) — 把 GitHub 贡献历史渲染成一座可漫游的 3D 城市——每次 commit 都是一栋建筑。2026 年在巴西病毒式传播，24 小时 96K 观看、首日即靠广告产生收入，是 vibe coding 出圈的代表作。  
   标签：3D 城市 / GitHub 可视化 / 病毒传播 / Vibe Coding
 - [Todo App - Apple 风格](https://github.com/sujjeee/nextjs-dnd) — 用 Next.js + Tailwind + shadcn/ui 构建的现代待办应用，支持拖拽排序、深色模式与本地持久化。  
   标签：Next.js / Tailwind / shadcn/ui / TypeScript
 - [Tripmojo - 让同游伙伴都在看同一份计划的旅行 Agent](https://tripmojo.ai/) — 把散落在预订邮件里的机票、酒店信息收进共享行程，再在群聊里投票、查地点、跟踪航班变化与分摊费用——解决「旅程已经开始了，大家还没看同一份计划」的真实痛点；2026-11 周 Product Hunt 榜第 9（303 票）。  
   标签：PH 周榜#9 / 303 票 / 共享行程 / 群聊规划 / 费用分摊
+- [ui](https://github.com/shadcn-ui/ui) — Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.  
+  标签：TypeScript / ai / base-ui / components
 - [UI SDK - Vercel 给 Agent 驱动的下一代界面做的行为库](https://ui-sdk.dev) — Vercel Labs 开源的行为组件库，让 Agent 直接构建并驱动下一代用户界面，把交互行为从页面里抽成可复用原语，主打无障碍与可组合。GitHub 权威 Star 数 8,892、324 fork（2026-12-10 实测），单日涨约 2,300 Star，位列 GitHub 增速榜前 11。  
   标签：8892 Star / Vercel开源 / Agent UI / 行为库
 - [unkernel - 浏览器里一秒启动的真实 Linux 内核](https://unkernel.dev/) — 把真正的 Linux 7.x 内核编译成 WebAssembly，配 aarch64 CPU 模拟器与 JIT，让未修改的 Alpine / Debian 程序直接在浏览器或 Node.js 里跑；70ms 到 /init、0.3 秒出提示符、页面仅约 10MB，支持 fork/mmap 真 MMU、WebGL/WebGPU 图形、串口蓝牙 USB；GitHub 约 6.3K Star、三日涨 4,600+，被开发者称为「浏览器里的裸机 Linux」。  
@@ -133,7 +181,7 @@
 
 <a id="cat-ai-工具" name="cat-ai-工具"></a>
 
-### AI 工具（184）
+### AI 工具（211）
 
 - [9router - 开源免费 AI 编码路由网关](https://9router.com) — 越南开发者 decolua 开源的免费 AI 编码路由网关，把 Claude Code、Cursor、Codex 等工具接到 40+ 免费模型提供商，三层自动降级永不掉线、RTK 压缩省 20-40% Token，GitHub 8K+ Star、MIT 协议，Vibe 编程圈热门基础设施。  
   标签：开源 / AI 网关 / 免费编码 / 8K Star
@@ -171,6 +219,8 @@
   标签：Next.js / SaaS / Stripe
 - [ai-memory - 给编码 Agent 装长期记忆](https://github.com/akitaonrails/ai-memory) — 开源项目：为 Claude Code / Codex 等编码 Agent 提供长期记忆与跨厂商交接方案，让 AI 助手「记得」上下文、换工具不丢进度。GitHub 1.2 万，Agent 工作流效率利器。  
   标签：1.2万 / 开源 / Agent 记忆 / 上下文
+- [ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) — Clone any website with one command using AI coding agents  
+  标签：TypeScript / ai / ai-agents / ai-tools
 - [AIYOU](https://github.com/lay950822/AIYOU) — 单人 36 天 vibe coding 完成的 AI 漫剧创作平台，12 个智能节点覆盖剧本→分镜→成片全流程，生成视频成本低至 2-3 元/分钟。  
   标签：AI 视频 / 开源 / 短剧 / AIGC
 - [Ami AI - AiSDR 出品的 AI GTM 获客智能体](https://aisdr.com/ai-gtm-agent-ami/) — Product Hunt 2026-09-18 AI Sales 赛道 #1（655+ 票、213 条评论）；基于 AiSDR 三年 17,150+ 场营销活动、已促成 19,500+ 场会议、YC S23 团队、$3M 种子轮，20 分钟从官网生成外联 campaign。  
@@ -181,6 +231,8 @@
   标签：无代码 / 全栈 App / 融资热 / App Store
 - [AnythingLLM](https://github.com/mintplex-labs/anything-llm) — 一体化 AI 应用：与文档对话、使用 AI Agent、多用户协作，支持完全离线运行，MIT 协议。  
   标签：RAG / 向量检索 / Docker
+- [API-mega-list](https://github.com/cporter202/API-mega-list) — This GitHub repo is a powerhouse collection of APIs you can start using immediately to build everything from simple automations to full-scale applicat  
+  标签：JavaScript / ai-tools / api / api-collection
 - [ArtCraft - 开源 AI 图像与视频创作引擎](https://github.com/storytold/artcraft) — 同一作者用 AI 打造的「创作引擎」：2D 构图加 3D 布景后调用数十个 AI 模型生成图像与视频；GitHub 3.6 万，并衍生出整套 Adobe 开源替代品（PhotoCraft / VectorCraft 等）。  
   标签：3.6万 / 开源 / AI 创作 / 图像视频
 - [Articos - 用合成买家 persona 做用户调研](https://www.articos.com) — 通过 MCP 标准把「合成买家 persona」接入你的 AI 助手：在真实访谈前用匹配 ICP 的模拟用户测试文案、定位与落地页，经同行评审与真实用户研究吻合度达 86%（对标 Baymard / Nielsen Norman）。Product Hunt 当日热榜（358 票）。  
@@ -189,10 +241,20 @@
   标签：App Store 付费榜第一 / 7 天 $300K / Apple Watch / AI 录音 / 独立开发
 - [Auriko - 把大模型调用当交易台套利的控制平面](https://www.auriko.ai/) — 前量化交易员打造的 LLM 网关：把各家模型供应商当交易所，按代币价、缓存、延迟、可靠性实时套利路由，官方基准平均省 30% 推理成本。Product Hunt 2026-07-09 当日榜 #1（567 票）。  
   标签：PH #1 567票 / 30% 省成本 / LLM 网关 / 推理路由
+- [Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) — ARIS (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment  
+  标签：Python / ai-research / ai-tools / aris
 - [autoresearch - Karpathy 让 AI 自己搞科研的实验场](https://github.com/karpathy/autoresearch) — Andrej Karpathy 出品：让编码 Agent 在单 GPU 的 nanochat 训练环境里自主改代码、每 5 分钟跑一轮实验、按 val_bpb 指标自动保留或回滚改进，630 行代码把「AI 做科研」变成可复现循环；GitHub 100,708 星、13.8K fork，登上 Hacker News 热榜（208 分），是自主研究 Agent 的现象级项目。  
   标签：100.7K 星 / Karpathy 出品 / Hacker News / 自主研究 / 开源
 - [Awesome Vibe Coding 资源库](https://github.com/filipecalegario/awesome-vibe-coding) — GitHub 高星精选合集，收录全球顶尖的 Vibe Coding 教程、工具、Prompt 和作品案例，入门必看。  
   标签：教程 / 资源库 / 开源 / 入门
+- [awesome-ai-engineering](https://github.com/dipakkr/awesome-ai-engineering) — A curated collection of AI engineering resources, roadmaps, tools, and projects covering LLMs, RAG, AI Agents, MCP, fine-tuning, evaluations, and prod  
+  标签：agentic-ai / ai-agents / ai-engineering / 22.7k Stars
+- [awesome-ai-tools](https://github.com/mahseema/awesome-ai-tools) — A curated list of Artificial Intelligence Top Tools  
+  标签：ai / ai-agent / ai-agents / 6.7k Stars
+- [Awesome-AITools](https://github.com/ikaijua/Awesome-AITools) — This repo collects awesome AI tools. Welcome everyone to recommend more awesome AI tools together!  
+  标签：Python / agent-skills / agents / ai
+- [awesome-hermes-agent](https://github.com/0xNyk/awesome-hermes-agent) — Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides for Nous Research's open-source Hermes Agent.  
+  标签：agent-skills / ai-agents / ai-tools / 6.2k Stars
 - [basalt - 为 NVIDIA Blackwell 架构深度优化的本地推理引擎](https://github.com/jesdga95/basalt) — 面向 NVIDIA Blackwell 新一代架构优化的本地大模型推理引擎，吃透硬件代际红利做出差异化路线，是本地跑最新模型的性能之选。GitHub 权威 Star 数 6,166（2026-12-12 实测），近期单日涨星 500+ 登上 AI 开源趋势日报。  
   标签：6166 Star / Blackwell / 本地推理引擎 / 开源
 - [Base44 自然语言建应用](https://base44.com/) — 以色列独立开发者 Maor Shlomo 单人 6 个月打造，用一句话生成全栈应用，25 万用户、月盈利 $189K，被 Wix 以 $80M 收购，Vibe Coding 最高光退出案例。  
@@ -211,6 +273,12 @@
   标签：提示词工程 / Token 优化 / 开源爆款 / AI 编码梗
 - [CC Switch - 一站式桌面 AI 编码助手](https://ccswitch.io) — 跨平台桌面 All-in-One 助手，把 Claude Code、Codex、OpenCode、OpenClaw、Grok Build、Hermes Agent 等多个编码智能体收进同一工作台统一调度。GitHub 14 万+ Star（2026-10，API 实测），是「一个面板管所有 Agent」的高人气开源方案。  
   标签：GitHub 14万 / 多 Agent 面板 / 桌面端 / Rust
+- [cc-switch](https://github.com/farion1231/cc-switch) — A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io  
+  标签：Rust / ai-tools / claude-code / codex
+- [ccstatusline](https://github.com/sirmalloc/ccstatusline) — Beautiful highly customizable statusline for Claude Code CLI with powerline support, themes, and more.  
+  标签：TypeScript / ai-tools / claude-code / cli
+- [ChatGPT-Shortcut](https://github.com/rockbenben/ChatGPT-Shortcut) — Stop writing prompts from scratch — a searchable prompt library for ChatGPT, Claude, Gemini and Cursor · Русский 한국어 العربية हिन्दी ไทย ｜ 别再从头写提示词：现成的  
+  标签：TypeScript / ai-prompt / ai-prompts / ai-tools
 - [Cherry Studio - 开源多模型桌面 AI 客户端](https://github.com/CherryHQ/cherry-studio) — 聚合 50+ 大模型（OpenAI/Claude/Gemini/本地 Ollama）与 300+ 智能体、知识库、MCP 工具的统一桌面工作台，GitHub 5 万+ Star、AGPL-3.0 开源，被全球开发者评为「最值得下载的免费 AI 客户端」。  
   标签：5万+ Star / AGPL 开源 / 多模型聚合 / 300+ 助手
 - [Claude BugHunter - 让 Claude Code 变身漏洞猎手](https://github.com/elementalsouls/Claude-BugHunter) — 面向 Claude Code 的 bug 猎杀与外部红队技能包：82 个技能、15 条 slash 命令，沉淀 24 类核心漏洞的 681 个已披露报告模式，外加企业身份与基础设施攻击矩阵，把 AI 编码助手变成专业安全审计员。GitHub 近 9,000（API 实测 8,996），2026-11 GitHub Trending 安全类新秀。  
@@ -275,10 +343,14 @@
   标签：GitHub 19万 / AI 数据管线 / 网页抓取 / Mendable 出品
 - [freellmapi - 免费 LLM API 聚合](https://github.com/tashfeenahmed/freellmapi) — 将 34 家免费 LLM 供应商、635 个模型端点统一到单一 OpenAI 兼容接口，带智能路由与自动故障转移。GitHub 2.2 万+ Star。  
   标签：免费 API / LLM / 网关 / 开源
+- [FunClip](https://github.com/modelscope/FunClip) — FunASR-powered video transcription, subtitle generation, and LLM-assisted clipping tool with a local Gradio UI.  
+  标签：Python / ai-tools / ai-video-editing / asr
 - [gate4agent](https://github.com/ZENG3LD/gate4agent) — Rust 编写的智能体传输层，支持管道、NDJSON、PTY 与 ACP 多种协议，为 CLI 智能体提供稳定的进程通信底座。  
   标签：Rust / Transport / ACP
 - [GDevelop](https://github.com/4ian/GDevelop) — Open-source, cross-platform 2D/3D/multiplayer game engine designed for everyone.  
   标签：JavaScript / 2d-game / 2d-game-engine / 3d
+- [go-stock](https://github.com/ArvinLovegood/go-stock) — AI赋能股票分析：AI加持的股票分析/选股工具。股票行情获取，AI热点资讯分析，AI资金/财务分析，涨跌报警推送。支持A股，港股，美股。支持市场整体/个股情绪分析，AI辅助选股等。数据全部保留在本地。支持DeepSeek，OpenAI， Ollama，LMStudio，AnythingLLM，硅基流  
+  标签：Go / ai-tools / deepseek / golang
 - [Google Skills - 谷歌官方 Agent Skills 标准库](https://github.com/google/skills) — Google 官方为 Claude Code、Cursor、Codex 等 40+ 编码 Agent 打造的 Agent Skills 集合，覆盖 Google 搜索、地图、Gemini、Workspace 等产品能力，一行 npx skills add 即可安装。GitHub 24,451（REST API 2026-11-20 实测），是继 Anthropic Skills 之后又一官方技能标准，把大厂工具链直接装进你的 Agent。  
   标签：2.4万 Star / Google 官方 / Agent Skills / 编码 Agent / 开源
 - [GPT Engineer - 用一句话生成整个代码库](https://github.com/AntonOsika/gpt-engineer) — Anton Osika 出品的开源 AI 编码 CLI：你写一段需求、AI 直接写出并运行代码，是 Lovable 的前身；GitHub 5.5 万，常年位居 vibe coding 类目榜首，奠定「对话即开发」范式。  
@@ -343,6 +415,8 @@
   标签：27.7万 Star / 工程技能包 / Claude Code
 - [Mealmuse 智能餐食](https://mealmuse.ai/) — 拍一张冰箱或小票照片，AI 立刻识别食材并生成个性化食谱、购物清单，照着做就行，懒人做饭神器。  
   标签：图像识别 / 食谱 / AI / 生活
+- [medusa](https://github.com/medusajs/medusa) — The world's most flexible commerce platform for agents and developers  
+  标签：TypeScript / ai-coding / ai-tools / commerce
 - [Mem0 - AI Agent 记忆层](https://mem0.ai) — 为 AI Agent 与应用提供可持久化的记忆基础设施（Memory Layer），即插即用、面向生产；GitHub 6.47 万+ Star，Python 开源。  
   标签：记忆层 / Agent 基建 / 持久化 / 开源
 - [MemPalace 记忆宫殿](https://github.com/milla-jovovich/mempalace) — 《生化危机》女主米拉·乔沃维奇与工程师用 Claude Code 数月开发的开源 AI 记忆系统，LongMemEval 斩获史上首个满分，GitHub 19.5K+ star。  
@@ -351,6 +425,12 @@
   标签：PH 当日榜二 / 258+ 票 / iMessage / 直连航司 / 免装 App
 - [Mockey](https://mockey.ai) — AI 样机生成器，从免费副业做到 $12K MRR、10 万月访客，靠「免费用户每天限 3 次下载」把付费转化率拉高三倍。  
   标签：电商设计 / SEO / freemium / 单人团队
+- [modly](https://github.com/lightningpixel/modly) — Desktop app to generate 3D models from images or prompt using local AI — runs entirely on your GPU  
+  标签：TypeScript / 3d / ai-local / ai-tools
+- [moli](https://github.com/lexmount/moli) — Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust  
+  标签：Rust / ai-agents / ai-tools / browser
+- [munder-difflin](https://github.com/HarnessMD/munder-difflin) — Coolest app to use agents. A local, multi provider and open source grok bot alternative. Build custom worlds for your claude code and codex like agent  
+  标签：JavaScript / agent-harness / agent-orchestration / agent-team
 - [Nano-Banana-Desktop](https://github.com/danielrosehill/Nano-Banana-Desktop) — 桌面端 AI 图像编辑小工具，调用图像模型完成快速修图操作。  
   标签：图像编辑 / 桌面工具 / AI 绘图
 - [NanoBananaEditor](https://github.com/markfulton/NanoBananaEditor) — 基于 Gemini 2.5 Flash 图像模型的 AI 图片生成与编辑器，开源实现。  
@@ -371,6 +451,8 @@
   标签：自托管 / AI 工作台 / PewDiePie / 7.7万 Star
 - [oh-my-claudecode - Claude Code 多智能体编排](https://github.com/Yeachan-Heo/oh-my-claudecode) — 面向团队的多智能体编排框架，让 Claude Code 跨项目并行协作，支持会话自动发现、Git 工作流与任务看板。GitHub 3.8 万+ Star。  
   标签：Claude Code / 多智能体 / 编排 / 自动化
+- [oh-my-hermes](https://github.com/rlaope/oh-my-hermes) — The agentic coding framework built for hermes agent  
+  标签：Python / agent / ai / ai-agent
 - [oh-my-openagent - 一句话调度多模型 AI 智能体](https://github.com/code-yeongyu/oh-my-openagent) — code-yeongyu 出品的开源命令行 AI 智能体：敲一句 omo 加任务，它会自主调研、规划、写代码并验证结果，混用多模型按需切换；GitHub 7 万，是全球 vibe-coding 类目人气最高的智能体仓库之一。  
   标签：7万 / 开源 / AI 智能体 / CLI
 - [omlx - 用 macOS 菜单栏管理的 Apple Silicon LLM 推理服务器](https://github.com/jundot/omlx) — 专为 Apple Silicon 打造的本地 LLM 推理服务器：支持连续批处理（continuous batching）与 SSD 缓存，直接从 macOS 菜单栏管理，把 Mac 变成高吞吐的私有推理节点。GitHub 权威 Star 数 25,496（2026-12-12 实测），是端侧推理新锐明星项目。  
@@ -383,8 +465,14 @@
   标签：Stable Diffusion / Flux / 视频生成
 - [OpenAI Codex - 官方终端编码智能体](https://github.com/openai/codex) — OpenAI 官方开源的终端编码智能体，本地运行、一句话驱动 Coding Agent，覆盖 CLI / IDE 插件 / 桌面端 / 云端四种形态。GitHub 11.7 万+ Star、Apache-2.0，空降 GitHub Trending 第一，是「官方出品 + 订阅制」赛道最强流量入口。  
   标签：GitHub 11.7万 / 终端 Agent / OpenAI 官方 / Apache-2.0
+- [openclaude](https://github.com/Twigpine/openclaude) — runs anywhere. uses anything  
+  标签：TypeScript / ai / ai-agent / ai-tools
+- [OpenCLI](https://github.com/jackwener/OpenCLI) — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser pri  
+  标签：JavaScript / agent-browser / ai-agent / ai-agents
 - [OpenCode - 开源 AI 编码智能体](https://github.com/sst/opencode) — SST 团队开源的终端 AI 编码智能体，GitHub 180K+ Star、MIT 协议，支持 75+ LLM 提供商、7.5M+ 月活开发者，可完全本地化与自托管。  
   标签：开源 / 终端 Agent / 180K Star / MIT
+- [opencodex](https://github.com/lidge-jun/opencodex) — Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude C  
+  标签：TypeScript / ai-gateway / ai-tools / anthropic
 - [OpenGame](https://yelonhu.github.io/OpenGame-landing-page/#demo) — 香港中文大学 MMLab 出品的开源项目：用一句话（文本/草图）直接生成可玩的完整游戏，从贪吃蛇到平台跳跃一键落地。GitHub 2,900+ Star，配套论文与在线 Demo，是「AI 生成游戏」方向的高星代表。  
   标签：AI 生成游戏 / CUHK MMLab / 开源 / 一句话生成
 - [OpenShip - 14.4K Star 的开源自托管部署平台](https://openship.io) — Oblien 开源的零配置 PaaS：git push 即部署，内置数据库 / 邮件 / 对象存储 / 备份，并开放 MCP 让 Claude、Cursor 等 Agent 直接部署与回滚；Apache-2.0，可自托管无锁定。GitHub 14.4K+ Star。  
@@ -393,6 +481,8 @@
   标签：视频剪辑 / AI 检测 / 字幕生成
 - [Otari by Mozilla AI - 一个网关接入所有模型与 Agent 工具](https://otari.ai) — Mozilla AI 出品的开源 AI 网关：用单一 API 让 Agent 访问所有模型（开放权重 + 前沿模型），内置联网搜索、代码执行与 MCP，可为每个 Agent 设定可用模型/工具、逐请求跑护栏、记录调用而不存提示词，提供商故障时自动回退。2026-12-04 拿下 Product Hunt 当日榜第 3（327 票），开源仓库 mozilla-ai/otari 权威 Star 数 1,089（2026-12-08 实测）。  
   标签：PH 日榜#3 / 327 票 / Mozilla 开源 / AI 网关
+- [paperclip](https://github.com/paperclipai/paperclip) — The open-source app everyone uses to manage agents at work  
+  标签：TypeScript / acpx / agent-orchestration / agent-skills
 - [Payout 集体诉讼索赔助手](https://trypayout.app) — 23 岁 Connor Burd 用 Claude/Cursor 14 天 vibe coding 出的法律科技 App，自动匹配你可申领的集体诉讼赔偿、5 分钟代填表格，下载 50 万+、累计帮用户找到 $80M+ 赔偿，曾登 RevenueCat Shipaton 总冠军。  
   标签：法律科技 / 集体诉讼 / 50万下载 / $80M 已申领
 - [Photo AI 个人写真工厂](https://photoai.com/) — Pieter Levels 的旗舰产品，上传自拍训练个人模型，一键生成写真级照片和视频，月入超 10 万美元。  
@@ -409,12 +499,20 @@
   标签：Python / LLM / TTS / RAG
 - [PollyReach - 给 AI Agent 配真实手机号打电话](https://pollyreach.com/) — 给 AI Agent 配专属手机号与语音，自动打电话订餐、售后客服、外呼。Product Hunt 热榜（848 分），支持 50+ 国家、无需信用卡，企业级端到端加密。  
   标签：Product Hunt 848 / 语音 Agent / 50+ 国家
+- [poster-design](https://github.com/palxiao/poster-design) — 迅排设计 - 图片编辑器、AI 在线海报设计，仿稿定设计，适用于多种场景：海报生成、电商产品图、文章长图、视频/公众号封面等。A beautiful online image designer, suitable for various scenarios like generate posters  
+  标签：Vue / ai / ai-tools / canvas
 - [Prime Agent - 自进化 RLM 编码智能体](https://github.com/PrimeIntellect-ai/prime-agent) — Prime Intellect 开源的自进化强化学习（RLM）编码智能体，专注长程自主任务与安全迭代。GitHub 1.8 万+ Star，单周暴涨 1.2 万 Star 登顶 GitHub 全球趋势榜，回答「Agent 能否安全跑完长任务」这一核心命题。  
   标签：GitHub 1.8万 / RLM 自进化 / 长程自主 / Trending #1
+- [private-gpt](https://github.com/zylon-ai/private-gpt) — Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible infer  
+  标签：Python / ai / ai-tools / on-premise
+- [prompt-optimizer](https://github.com/linshenkx/prompt-optimizer) — An AI prompt optimizer for writing better prompts and getting better AI results.  
+  标签：TypeScript / ai-prompts / ai-tools / llm
 - [Qwen-Code - 阿里通义千问开源终端 AI 编码智能体](https://github.com/QwenLM/Qwen-Code) — 阿里通义千问团队开源的终端 AI 编码智能体，与 Qwen3-Coder 模型同源共生、Apache-2.0 协议；内置 Auto-Memory / SubAgents / Agent Teams / MCP，支持 OpenAI·Anthropic·Gemini·Qwen 多模型运行时切换，并延伸至 IDE、桌面端与 Telegram/钉钉/飞书机器人。GitHub 2.7 万+ Star，是国产开源编码 Agent 的标杆之作。  
   标签：开源 / 2.7万+ Star / Apache-2.0 / 终端 Agent
 - [rea - 用 Agent 逆向任何东西](https://rea.tools) — 用 AI 智能体把任意应用行为一路逆向到原生二进制：自动分析 API、协议与代码结构。GitHub 4.3 万+ Star（2026-10，API 实测），单日暴涨近 3000 Star 登顶 GitHub Trending，是「Agent 做逆向工程」的现象级工具。  
   标签：GitHub 4.3万 / 逆向工程 / Agent 驱动 / Trending
+- [react-email-editor](https://github.com/unlayer/react-email-editor) — Drag-n-Drop Email Editor Component for React.js  
+  标签：TypeScript / ai-assistant / ai-email / ai-email-assistant
 - [RecipeNinja](https://recipeninja.ai) — 前创业者在 2-3 周内写出 3.5 万行代码的 AI 食谱语音助手，Rails 8 + React + OpenAI 实时语音 API，「软件只需适合自己」的代表。  
   标签：语音助手 / OpenAI / 个人软件 / 效率
 - [Replay QA 自动找 Bug](https://qa.replay.io) — 给 GitHub 仓库或网址即可持续测试：自主探索应用、录制每次会话、定位真实 bug，并把根因与修复建议直接喂给你的编码 Agent。Product Hunt 当日 #4（405 upvotes），由 Replay.io 团队推出。  
@@ -449,10 +547,14 @@
   标签：客服机器人 / B2B / 周末项目 / bootstrapped
 - [SKI - 终身免费的语音编程助手](https://heyski.io) — Pattern AI Labs 出品、全本地运行的语音编程工具：让 Claude Code / Cursor / Codex 等编码 Agent 开口对话、出声回复，全链路本地、隐私零上传；Product Hunt 当日榜 #1（472 票），Mac / Win / Linux 终身免费。  
   标签：PH #1 / 472 票 / 本地运行 / 终身免费
+- [Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) — Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection  
+  标签：Python / ai-tools / ast-parser / automation
 - [SoduWork - 把执行、审查与人工审批串成一条链的 Agent 工作流](https://github.com/mdiri-ai/SoduWork) — 面向真实团队协作的 Agent 工作台：Agent 负责执行、另一层负责审查、关键节点回到需求方批准，全程可追溯；上线 3 天暴涨 3,003 星、累计 7,049 星，登上 GitHub Trending 增速榜前十。  
   标签：7K Star / 3天涨3003 / Agent 工作流 / 人机审批 / Trending
 - [Specsight - 从代码库读懂产品的可观察性平台](https://specsight.app/) — Product Hunt 2026-10-31 当日榜 #1（314 票）：产品可观察性工具，直接从代码库生成产品规格与运行洞察，让团队对齐「究竟在构建什么」；面向 AI 工程化场景。  
   标签：PH #1 / 314 票 / 产品可观察性 / AI 工程化
+- [steel-browser](https://github.com/steel-dev/steel-browser) — Open Source Browser API for AI Agents & Apps. Steel Browser is a batteries-included browser sandbox that lets you automate the web without worrying ab  
+  标签：TypeScript / ai / ai-agents / ai-tools
 - [Stella - 用 AI 显化你想要的任意事物](https://apps.apple.com/cn/app/stella-manifest-anything/id6757347283) — 非程序员 Sarah Pearl 用 Claude Code + Google AI Studio 独立打造的正念显化 App，上线即达约 $340K MRR、12,000 名付费用户、200K+ 下载，登顶多国生活方式榜。把"想要的事物"拆成可执行的每日显化练习，AI 陪你可视化、写肯定语、追踪情绪与进度。  
   标签：$340K MRR / 12K 付费 / 200K+ 下载 / 非程序员
 - [Stories of Life 成长睡前故事](https://stories-of-life.vercel.app/) — 根据孩子的年龄、兴趣和心情生成专属睡前故事，故事会随着孩子一起长大，还能追踪情绪变化。  
@@ -506,8 +608,10 @@
 
 <a id="cat-agent" name="cat-agent"></a>
 
-### Agent（133）
+### Agent（166）
 
+- [activepieces](https://github.com/activepieces/activepieces) — AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs fo  
+  标签：TypeScript / ai-agent / ai-agent-tools / ai-agents
 - [AG-UI - 把 AI Agent 接入前端应用的开放交互协议](https://github.com/ag-ui-protocol/ag-ui) — Agent-User Interaction Protocol，为 Agent 与前端之间建立标准化事件流协议，任意 Agent 后端都能无缝驱动 React/Vue 界面；2,159 fork、GitHub 21,354 星，正成为 Agent 前端集成的事实标准之一。  
   标签：21K Star / Agent 协议 / 前端集成 / 开源标准 / 事件流
 - [Agency Agents - 14 万+ Star 的开源全栈 AI 团队](https://github.com/msitarzewski/agency-agents) — msitarzewski 开源的预制 AI 角色库：前端向导、社区运营、创意注入等数十个自带人格与可交付物的 Agent，让独立开发者一个人扛起「产品+内容+社区」。GitHub 14.7 万+ Star、1.9 万+ Fork，2026 年 Agent 浪潮断层第一。  
@@ -534,8 +638,12 @@
   标签：LangChain / RAG / FastAPI / WebSocket
 - [AI Travel Agent](https://github.com/nirbar1985/ai-travel-agent) — 基于多智能体协作的旅行行程规划助手，自动整合航班、酒店与景点信息生成个性化旅行方案。  
   标签：Travel / Multi-agent / Planner
+- [AionUi](https://github.com/iOfficeAI/AionUi) — Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Customize your assistants | Team them up｜Star  
+  标签：TypeScript / acp / agent-team / ai
 - [Airweave](https://airweave.ai) — 荷兰工程师用 Lovable 原型拿到 YC 入场券的 AI Agent 上下文检索层，月入 $17K 并完成 $6M 种子轮融资。  
   标签：AI 基础设施 / YC / Lovable / 开源
+- [AiToEarn](https://github.com/yikart/AiToEarn) — Let's use AI to Earn!  
+  标签：TypeScript / agent-skills / auto-publish / codex-skills
 - [Apify MCP Server - 给 Agent 接上数千个现成爬虫](https://github.com/apify/apify-mcp-server) — 把 Apify Store 上千个现成的 scraper、crawler 与自动化工具通过 MCP 一次性交给 AI Agent，可从社交媒体、搜索引擎、地图、电商站点直接抽取结构化数据。GitHub 权威 Star 数 19,691（2026-12-07 实测），周增约 1,109，是电商与数据采集 Agent 的基础设施热门。  
   标签：1.9万 Star / MCP / 数千爬虫 / Agent 数据
 - [Archon](https://github.com/coleam00/Archon) — AI 编程助手的知识库与任务管理中枢，通过 MCP 向 Claude Code 等智能体提供检索增强的记忆底座。  
@@ -582,10 +690,14 @@
   标签：PH 日榜#2 / 279 票 / AI 科研 Agent / 云实验室 / 自动写论文
 - [CLI-Anything - 让所有软件变成 Agent 原生](https://clianything.cc/) — 港大数据科学实验室开源项目：把任意软件封装成可被 AI Agent 调用的 CLI / 接口，推动「软件 Agent 原生」。GitHub 54.5k，是当下最火的 Agent 工具基础设施之一。  
   标签：54.5k / 开源 / Agent 原生 / 港大数据实验室
+- [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) — Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent int  
+  标签：C / aider / ast / claude-code
 - [Codewhale](https://github.com/codewhale-hq/Codewhale) — Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.  
   标签：Rust / agent-client-protocol / agent-orchestration / ai-agent
 - [Composio - 让 AI Agent 连接 1000+ 应用的工具网关](https://github.com/ComposioHQ/composio) — 用 TypeScript / Python SDK 给 Agent 提供跨 1000+ 应用的认证工具与统一调用能力，是 Agent 生态最主流的工具集成层之一；GitHub 31,292 星，被大量开源 Agent 项目作为标准工具底座。  
   标签：31.3K 星 / 1000+ 应用 / Agent 工具网关 / 认证集成 / 开源
+- [CopilotKit](https://github.com/CopilotKit/CopilotKit) — The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more. Makers of the AG-UI Protocol  
+  标签：TypeScript / agent / agent-native / agentic-ai
 - [CowAgent](https://github.com/zhayujie/CowAgent) — Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-mode  
   标签：Python / ai / ai-agent / ai-agents
 - [CowAgent - 开源个人 AI 助手与 Agent 框架](https://cowagent.ai) — 开源个人 AI 助手与 Agent Harness：会规划任务、调用工具与技能，靠记忆与知识自我进化，支持多智能体 / 多模型 / 多通道、一行命令安装，GitHub 4.7 万 Star。  
@@ -596,16 +708,28 @@
   标签：CrewAI / Python / Examples
 - [Crush](https://github.com/charmbracelet/crush) — Charmbracelet 出品的终端 AI 编码智能体，主打精美界面与多模型切换，号称「最优雅的终端编程智能体」。  
   标签：Go / TUI / Multi-model
+- [cua](https://github.com/trycua/cua) — Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.  
+  标签：Rust / agent / ai-agent / apple
 - [Deep Agents](https://github.com/langchain-ai/deepagents) — LangChain 基于 LangGraph 构建的复杂智能体框架，内置规划工具、文件系统后端与子智能体调度，适合搭建深度研究类应用。  
   标签：LangGraph / Python / Planning
 - [DeepCode](https://github.com/HKUDS/DeepCode) — 港大数据智能实验室推出的开放研究智能体（Open Deep Research），论文转代码能力强，在 PaperBench 上报告了 SOTA 表现。  
   标签：Python / Research / Paper2Code
 - [deer-flow - 字节跳动开源的长程 SuperAgent 框架](https://github.com/bytedance/deer-flow) — 字节跳动开源的超级 Agent 框架，用沙箱、记忆、工具、技能、子 Agent 与消息网关编排数分钟到数小时的长程任务，research / coding / 创作一把抓；GitHub 85,957 星（2026-11-30 实测），2.0 重写版发布即登顶 GitHub Trending 日榜。  
   标签：86K 星 / 字节跳动 / SuperAgent / Trending榜首 / 开源
+- [distilly](https://github.com/titanwings/distilly) — Distilly — Distill how they think into reusable Skills for any Agent or Bot. Formerly Colleague Skill（原同事 Skill）.  
+  标签：Python / agent-skills / agentic-ai / ai-agent
+- [docker-android](https://github.com/budtmo/docker-android) — Android in docker solution with noVNC supported, video recording, mcp server and AI-agent  
+  标签：Python / ai-agent / android / android-emulator
+- [Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API) — 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — asy  
+  标签：Python / crawler / data-collection / douyin
 - [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。  
   标签：Dart / ai-agent / android / android-app
 - [dsh-superagent - DeepSeek 主动式编程 Agent 研究原型](https://github.com/deepseek-ai/dsh-superagent-prototype) — DeepSeek 官方出品、23,473（单周 +1,986）；监听 GitHub / 飞书请求，自主开 work item、在独立会话中干活并直接回复一个 Pull Request，以「占用人类注意力尽可能少、交付价值尽可能多」为设计理念。  
   标签：23.4K Star / DeepSeek 官方 / 主动式 Agent / 自动提 PR / MIT
+- [editor](https://github.com/pascalorg/editor) — Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.  
+  标签：TypeScript / 3d / 3d-scanning / aec
+- [ego-lite](https://github.com/citrolabs/ego-lite) — The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude  
+  标签：JavaScript / agent-skills / ai-agent / automation
 - [Elephant-Goldfish Model - Google 开源的设计与评审 Agent](https://github.com/google/elephant-goldfish-model) — Google 出品、20,237（单周 +4,419、增速榜第 2）；用带全新上下文的子 Agent 起草软件设计规格并交叉评审，把 Spec-Driven Development 做成可安装的 Claude Code / Codex / Gemini 插件，Apache 2.0 开源。  
   标签：20.2K Star / Google 开源 / 设计评审 / 多 Agent / Apache 2.0
 - [Executive AI Assistant](https://github.com/langchain-ai/executive-ai-assistant) — LangChain 生产级 AI 邮件助理，可在 LangGraph Platform 上运行，通过人类确认环节代你起草、分类和回复邮件。  
@@ -614,14 +738,20 @@
   标签：AI Agent / 开源 / Claude Code / 自进化
 - [Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) — The essential checklist for modern web development, for humans and AI agents  
   标签：MDX / ai-agent / ai-agents / checklist
+- [FunASR](https://github.com/modelscope/FunASR) — Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pipelines, and OpenAI-compatible/  
+  标签：Python / asr / audio / chinese
 - [Gemini CLI](https://github.com/google-gemini/gemini-cli) — 谷歌开源的终端 AI 智能体，把 Gemini 带入命令行开发工作流，提供慷慨的免费额度并支持 ReAct 循环与工具调用。  
   标签：TypeScript / CLI / Gemini
+- [github-mcp-server](https://github.com/github/github-mcp-server) — GitHub's official MCP Server  
+  标签：Go / github / mcp / mcp-server
 - [Glasshand - 租一台真 iPhone 和 Mac 给 AI Agent 用](https://glasshand.com) — 给 AI Agent 配「真手」：数据中心里托管真实 iPhone 与 Mac（非模拟器），用一条提示词即可让 Claude Code、Codex、Cursor 远程租用，像真人一样发 TikTok/IG、叫 Uber、在 Xcode 写 iOS App 并在真机测试，还能配 eSIM 用自己的号码收验证码。由做出 Solid 的 MIT/伯克利/滑铁卢团队打造，已融资 600 万美元。2026-11-05 登 Product Hunt 当日榜 #1（约 401 票）。  
   标签：PH 日榜#1 / $600万融资 / 真机 Agent / eSIM 验证码 / MIT 团队
 - [Google AX - 开源 Agent 编排运行时](https://github.com/google/ax) — Google 2026-09 开源的 Agentic 编排运行时，用声明式配置管理数十亿级 AI Agent 的调度与沙箱隔离；上线即登顶 GitHub Trending（单日 +2.3k Star），GitHub 1.3 万+ Star，被业界称作「AI Agent 的 Kubernetes」。  
   标签：13K Star / GitHub Trending / Agent 编排 / 开源
 - [Goose - Block 开源 AI Agent，5.7 万星](https://goose-docs.ai/) — 可扩展的开源 AI Agent，超越代码建议，能直接安装依赖、执行命令、编排工作流；GitHub 57,253 星（GitHub REST API 2026-12-02 实测），稳居本周 Trending 前排，Block/AAIF 出品。  
   标签：5.7万星 / Block开源 / 可扩展Agent / GitHub Trending
+- [gpt-researcher](https://github.com/assafelovic/gpt-researcher) — An autonomous agent that conducts deep research on any data using any LLM providers  
+  标签：Python / agent / ai / automation
 - [gptme](https://github.com/gptme/gptme) — 个人终端 AI 智能体，内置本地工具用于写代码、执行 Shell、读写文件和浏览网页，强调在本地环境自主完成任务。  
   标签：Python / CLI / Local Tools
 - [grok-cli](https://github.com/superagent-ai/grok-cli) — 由 Grok 大模型驱动的命令行编程助手，可在终端中通过自然语言完成代码搜索、编辑与 Shell 命令执行。  
@@ -636,14 +766,20 @@
   标签：29.5k / 开源 / Agent 审计 / AI 安全
 - [Interview Coder](https://www.interviewcoder.co) — 哥大学生 Roy Lee 用 Cursor 4 天做出的 AI 面试工具，36 天做到 $1M ARR、如今超 $3M ARR、融资 $530 万，以争议营销引爆全网。  
   标签：AI 面试 / 争议营销 / 99% 利润率 / 爆款
+- [jcode](https://github.com/1jehuang/jcode) — High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows  
+  标签：Rust / ai / ai-agent / ai-coding-agent
 - [Jobber](https://github.com/sentient-engineering/jobber) — 招聘场景的多智能体应用，自动匹配候选人与职位要求，完成简历筛选与人岗契合度评估。  
   标签：Recruiting / Matching / Multi-agent
+- [Jobs_Applier_AI_Agent](https://github.com/feder-cr/Jobs_Applier_AI_Agent) — AIHawk: AI job application bot, automated job search, job hunting, auto-apply to resume-matching jobs while you sleep.  
+  标签：Python / agentic-ai / ai-agent / ai-automation
 - [Karpathy Skills - 源自大神观察的 CLAUDE.md](https://github.com/multica-ai/andrej-karpathy-skills) — Multica AI 整理的单一 CLAUDE.md，提炼自 Andrej Karpathy 对 LLM 编码陷阱的公开观察，帮 Claude Code 少踩坑。GitHub 23 万+ Star，是 vibe coding 圈流传最广的「大师级」配置之一。  
   标签：23万 / Karpathy / CLAUDE.md / 编码避坑
 - [Kimi CLI](https://github.com/MoonshotAI/kimi-cli) — 月之暗面官方推出的 Kimi 命令行编码助手，面向终端编程工作流，支持自然语言驱动的代码生成与仓库操作。  
   标签：Python / CLI / Coding Agent
 - [learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) — Bash is all you need - A nano claude code–like 「agent harness」, built from 0 to 1  
   标签：Python / agent / agent-development / ai-agent
+- [learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) — Harness engineering beginner tutorial, from 0 to 1  
+  标签：TypeScript / agent / agentic / agentic-ai
 - [learnharness - 让 Agent 学会「难学的东西」的开源学习框架](https://github.com/amosblomqvist/learnharness) — 开源 Agent harness，专注「学习困难事物」：把 Agent 变成可自主钻研、反复练习并沉淀经验的强化学习式导师框架。GitHub 权威 Star 数 16,716、1,992 fork（2026-12-08 实测），是当前 Agent 学习方向增速最快的新项目之一。  
   标签：1.67万 Star / 1992 fork / Agent 学习 / 开源
 - [Linger - 完全跑在本机的开源个人 Agent](https://github.com/simplexai-labs/linger) — 完全跑在自己电脑上的开源个人 Agent，用模型与框架协同设计把 125B 大模型塞进 12GB 显卡（45.5 tokens/s），邮件、聊天、会议自动沉淀成私有记忆、还能组建 Agent 团队替你干活，本地推理零 token 费用；GitHub 5,571 星（2026-12-01 实测）。  
@@ -656,6 +792,10 @@
   标签：通用 Agent / GAIA SOTA / 200万排队 / Meta 收购
 - [Mastra - 开源 AI Agent 框架](https://github.com/mastra-ai/mastra) — 面向 AI 应用与智能体开发的开源框架，提供结构化工作流、长期记忆、实时流式与可观测性。YC W25 孵化，GitHub 2.7 万+ Star、周下载 30 万+。  
   标签：Agent 框架 / TypeScript / YC / 开源
+- [MaxKB](https://github.com/1Panel-dev/MaxKB) — MaxKB is an open-source platform for building enterprise-grade agents. 强大易用的开源企业级智能体平台。  
+  标签：Python / agent / agentic-ai / chatbot
+- [mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners) — This open-source curriculum introduces the fundamentals of Model Context Protocol (MCP) through real-world, cross-language examples in .NET, Java, Typ  
+  标签：Python / csharp / java / javascript
 - [MCPFS - OpenAI 官方把 MCP 挂成 Linux 文件系统](https://github.com/openai/mcpfs) — OpenAI 官方开源，用 FUSE 与 virtio-fs 把 MCP 服务器直接挂载成 Linux 上的 POSIX 文件系统：Agent 用最擅长的 ls、cat、grep 就能操作工具与资源，免去 JSON-RPC 的上下文与延迟开销。GitHub 权威 Star 数 2,951（2026-12-07 实测），是 agent-native 基础设施的新范式。  
   标签：OpenAI 官方 / 约3000 Star / MCP 文件系统 / FUSE
 - [Memmy - 让所有 AI 记住同一个你](https://memmy.bot) — 本地优先的开源跨 Agent 记忆中枢：扫描 Cursor / Claude Code / Codex 等对话历史，整理为可检索记忆，切换工具时自动注入相关上下文；Product Hunt 412+ 票，免费且开源。  
@@ -672,16 +812,24 @@
   标签：Routing / Multi-agent / CLI
 - [MyCoder](https://github.com/bhouston/mycoder) — 开源编程助手智能体，深度集成 Git/GitHub 工作流，支持并行执行多个子任务以加速大型修改的落地。  
   标签：TypeScript / Git / Parallel
+- [n8n](https://github.com/n8n-io/n8n) — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.  
+  标签：TypeScript / ai / apis / automation
+- [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) — MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance  
+  标签：TypeScript / mcp / mcp-server / n8n
 - [nanobot](https://github.com/HKUDS/nanobot) — Your lightweight open-source personal agent.  
   标签：Python / agent-framework / ai-agent / ai-agents
 - [nanobot - 超轻量自托管 AI Agent 框架](https://nanobot.wiki) — 港大 HKUDS 开源超轻量自托管个人 AI Agent 框架：带 WebUI、工具、记忆、MCP 与多智能体工作流，Python 实现、可私有部署，GitHub 4.9 万 Star。  
   标签：自托管 / HKUDS / MCP / WebUI
 - [Nanobrowser](https://github.com/nanobrowser/nanobrowser) — 开源 Chrome 扩展形式的 AI 网页自动化工具，采用多智能体架构，被视为 OpenAI Operator 的免费替代品，支持灵活更换 LLM。  
   标签：Chrome Extension / Multi-Agent / TypeScript
+- [next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) — Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.  
+  标签：TypeScript / ai / architecture-diagram / claude-code
 - [nexus-agents](https://github.com/nexus-substrate/nexus-agents) — 具备复合路由能力的智能体编排平台，内置 30 个 MCP 工具与 12 个领域专家智能体，支持复杂工作流组合。  
   标签：MCP / Orchestration / Experts
 - [nod - n8n 官方开源「有自己的电脑」的个人 Agent](https://github.com/n8n-io/nod) — n8n 官方出品的开源个人 Agent，拥有自己的电脑：能在真实网站上追发票、准备会议、取消试用，动手前会先征询你的同意，数据跑在自己机器上、模型随便选；GitHub 4,797 星（2026-11-28 实测，9 月建仓），本周增长 46% 登 GitHub Trending。  
   标签：4.8K 星 / n8n 官方 / 个人 Agent / 本地运行 / 开源
+- [nuclear](https://github.com/nukeop/nuclear) — Streaming music player that finds free music for you  
+  标签：TypeScript / desktop-app / linux / mac
 - [oh-my-pi](https://github.com/can1357/oh-my-pi) — ⌥ Coding agent with the IDE wired in. Built by Stencil Labs.  
   标签：TypeScript / ai-agent / ai-coding-agent / anthropic
 - [Omni - 本地工作流变云端长时 Agent](https://xpander.ai/omni) — xpander 出品的 AI 工程师：把本地的 Claude/Codex 工作流部署成可调度的云端长时运行智能体，自动测试、比较模型、调试失败运行，可团队共享。Product Hunt 381 票（2026-08-17）。  
@@ -712,6 +860,8 @@
   标签：开源 / 多 Agent / Product Hunt #1 / 383 票
 - [OpenViking - 智能体的统一上下文数据库](https://github.com/volcengine/OpenViking) — 字节火山引擎开源的 Agent 统一上下文底座，把记忆、RAG 检索与技能调用收进同一套基础设施，让多智能体协作不再各管各的上下文。发布即登 GitHub 趋势榜，收获 3.7 万+ Star，是 Agent 工程化的明星基础件。  
   标签：37K Star / Agent 记忆 / RAG / 开源
+- [openwork](https://github.com/different-ai/openwork) — The open-source alternative to Claude Cowork (powered by opencode)  
+  标签：TypeScript / ai-agent / ai-agents / claude-cowork
 - [orca - 并行编码 Agent 舰队管理器](https://github.com/stablyai/orca) — 用已有订阅运行任意编码 Agent 的「Agent 开发环境」，桌面 / 移动端统一监控调度并行 Agent 集群；GitHub 5.99 万+ Star，MIT 开源。  
   标签：多 Agent / 调度 / 开发环境 / 开源
 - [ORCH](https://github.com/oxgeneral/ORCH) — 把 Claude Code、Codex、Cursor 协调成类型化智能体团队的 CLI 运行时，负责跨工具的任务路由与状态管理。  
@@ -730,12 +880,20 @@
   标签：Agent / PowerPoint / 研究项目
 - [PraisonAI - 私有化 AI Agent 框架，9841 星](https://praison.ai) — 面向高监管团队与普通用户的私有 AI Agent 框架，数据留在自己的环境里；GitHub 9,841 星（GitHub REST API 2026-12-02 实测），主打隐私合规与多 Agent 协作。  
   标签：9841星 / 私有化Agent / 隐私合规 / 开源
+- [python-sdk](https://github.com/modelcontextprotocol/python-sdk) — The official Python SDK for Model Context Protocol servers and clients  
+  标签：Python / mcp / mcp-client / mcp-server
 - [Qwen Code](https://github.com/QwenLM/qwen-code) — 阿里 Qwen 团队开源的命令行编码智能体，针对 Qwen3 系列模型优化，支持仓库级理解与终端内的自然语言开发。  
   标签：TypeScript / CLI / Qwen
+- [QwenPaw](https://github.com/agentscope-ai/QwenPaw) — Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabiliti  
+  标签：Python / agent / agent-harness / agentscope
 - [RA.Aid](https://github.com/ai-christianson/RA.Aid) — 基于 LangGraph 构建的独立研究与开发智能体，可执行研究规划与多步骤编码实现任务，独立于任何 IDE 运行。  
   标签：Python / LangGraph / Research
+- [reactive-resume](https://github.com/reactive-resume/reactive-resume) — A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out to  
+  标签：TypeScript / agent-skills / ai / dsh-plugin
 - [RecAI](https://github.com/microsoft/RecAI) — 微软开源的推荐智能体项目，用 LLM 构建会话式商品推荐系统，展示推荐系统集成大模型的完整落地路径。  
   标签：Python / Recommender / LLM
+- [rocketride-server](https://github.com/rocketride-org/rocketride-server) — RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in  
+  标签：Python / agent-framework / agent-harness / agent-orchestration
 - [Rook for Agent Assurance - 验证 Agent 到底改了什么而不是说了什么的测试 CLI](https://www.testmuai.com/agent-assurance) — TestMu AI 出品的 Agent 测试 CLI：读代码或 PRD 自动生成功能与对抗场景（提示注入、工具滥用，映射 OWASP 与 MITRE ATLAS），跑真实 Agent 后按文件、API 与工具调用的实际副作用判定通过与否，无法验证的结果单独列出而非算作通过。Product Hunt 2026-12-03 日榜 #2（429 票）。  
   标签：PH日榜#2 / 429票 / Agent测试 / OWASP
 - [Rover (Retriever AI) - 把任意网站变成 AI 智能体](https://rtrvr.ai) — 浏览器智能体产品：一句指令即可跨全网与你已登录的站点自动完成抓取、填表、发帖等任务。已自动化 700 万+ 任务、服务 3.5 万+ 团队，在 Web Bench 真实网页任务基准上超越 OpenAI 与 Anthropic 登顶 #1，是 agent 落地工作的代表。  
@@ -762,8 +920,14 @@
   标签：Subagents / Collection / MCP
 - [Suna - 开源通用 AI 智能体](https://suna.so) — Kortix 开源的通用 AI 智能体，可自主完成网页浏览、数据抓取、文件处理、命令行执行与建站等真实任务；GitHub 20K+ Star，支持自托管，被誉为「开源版 Manus」。  
   标签：开源 / 通用 Agent / 20K Star / 自托管
+- [SurfSense](https://github.com/MODSetter/SurfSense) — Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg  
+  标签：Python / air-gapped / document-ai / electron
 - [Task Master](https://github.com/eyaltoledano/claude-task-master) — 为 Cursor、Lovable、Windsurf 等 AI 编辑器设计的即插即用任务管理系统，可将 PRD 自动拆解为带依赖关系的开发任务流。  
   标签：Node.js / PRD / Task Planning
+- [TrendRadar](https://github.com/sansan0/TrendRadar) — AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts. 告别信息过载，你的 AI 舆情监控助手与热点筛选工具！聚合多平台热点 + RS  
+  标签：TypeScript / ai / bark / data-analysis
+- [trigger.dev](https://github.com/triggerdotdev/trigger.dev) — Trigger.dev – build and deploy durable AI agents and workflows  
+  标签：TypeScript / ai / ai-agent-framework / ai-agents
 - [UI-TARS Desktop - 字节跳动开源多模态 GUI Agent](https://github.com/bytedance/UI-TARS-desktop) — 字节跳动开源的多模态 AI Agent 技术栈，让 AI 像人一样看懂屏幕并直接操控电脑与浏览器（自然语言控制、精确键鼠操作、跨平台），GitHub 34K+ Star、Apache 2.0，被多家科技媒体评为多模态 GUI Agent 标杆。  
   标签：开源 / 多模态 / GUI Agent / 34K Star
 - [Vibe Kanban](https://github.com/BloopAI/vibe-kanban) — 看板式编排工具，可同时管理 10 多个 AI 编码智能体，用隔离 git worktree 并行派发任务并审查各智能体的产出。  
@@ -772,12 +936,16 @@
   标签：50k+ 团队 / G2 4.9 / AI 员工 / Slack/Teams
 - [Worktrunk - 为并行 AI Agent 而生的 Git Worktree CLI](https://github.com/max-sixty/worktrunk) — 专为「多 AI Agent 并行干活」设计的 Git worktree 管理命令行工具：一条命令创建/切换/合并隔离分支，让 Claude Code、Codex 等各自在独立 worktree 里并行开发不再互相踩踏。GitHub 1.2 万+ Star（API 实测 12,595），2026-11 GitHub Trending 周榜热门。  
   标签：1.2万 Star / Git Worktree / 并行 Agent / CLI / Trending
+- [worldmonitor](https://github.com/koala73/worldmonitor) — Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and countr  
+  标签：TypeScript / agent / ai / dashboard
+- [xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) — MCP for xiaohongshu.com  
+  标签：Go / mcp / mcp-server / xiaohongshu-mcp
 - [ZooWork - 面向领域专家的 AI Agent 交付平台](https://zoowork.ai) — 让领域专家用无代码 Builder 搭建 AI Agent，开发者通过 Managed Agent API 一键上云交付给团队或客户；每个 Agent 跑在独立隔离沙箱，冷启动 1-2 秒、空闲不计费。前身为 4 月发布的 ZooClaw，10 月 3 日登顶 Product Hunt 当日榜第一（316+ 票），提供 TypeScript / Python SDK。  
   标签：PH 当日榜首 / 316+ 票 / 无代码 Builder / 托管 API / 隔离沙箱
 
 <a id="cat-效率工具" name="cat-效率工具"></a>
 
-### 效率工具（120）
+### 效率工具（144）
 
 - [个人财务仪表盘](https://github.com/maybe-finance/maybe) — 开源个人收支与净资产管理工具，支持多账户、预算设置、投资组合与图表分析。  
   标签：React / Chart.js / Supabase / PWA
@@ -787,6 +955,8 @@
   标签：华人开发者 / 付费榜第一 / iOS
 - [Acti - 世界首个「Agentic 键盘」](https://openacti.com) — TypeX 出品的世界首个「Agentic 键盘」：在任何 App 的输入框里长按 Acti Bar，键盘直接把意图变成结果 / 链接 / 操作（查赛程、拉 Notion、建会议链接），还能把任意按键绑成自定义技能。Product Hunt 当日 #1、Android 10 万+ 下载，把 AI Agent 放进了你打字的地方。  
   标签：PH 当日 #1 / Agentic 键盘 / 10万+ 下载 / iOS/Android
+- [agenta](https://github.com/Agenta-AI/agenta) — Agenta is a workspace where you and your team build agents and automations.  
+  标签：TypeScript / agent-builder / agent-observability / agent-orchestration
 - [AI Resume Builder](https://github.com/SamurAIGPT/ai-resume-builder) — 开源 AI 简历优化工具，可量化成果描述并按 ATS 规则输出简历，附完整 Next.js SaaS 结构。  
   标签：Next.js / ATS / 简历解析
 - [aichat](https://github.com/sigoden/aichat) — 全能型 LLM 命令行工具，集成 Shell 助手、REPL、RAG 与智能体功能，统一接入 20 多家模型服务商。  
@@ -799,10 +969,18 @@
   标签：macOS / 菜单栏 / ASCII 艺术
 - [Auto Ontology - NVIDIA 开源的企业数据语义图谱](https://github.com/NVIDIA/auto-ontology) — NVIDIA 官方开源 Python 框架：在企业数据之上自动构建带语义的知识图谱层（元数据、定义、血缘），通过 MCP / CLI / API 暴露给 LLM Agent，把自然语言问题转成「有出处、可验证」的 SQL 答案。GitHub 1.3 万+ Star，2026-11 单日涨约 2,100的 LLM 热门新秀。  
   标签：1.3万 Star / NVIDIA 官方 / 知识图谱 / Text-to-SQL / 开源
+- [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) — AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructur  
+  标签：Python / agentic-ai / agentic-workflow / agents
 - [avante.nvim](https://github.com/avante-corp/avante.nvim) — Neovim 上复刻 Cursor AI 编辑体验的插件，支持内联建议、文件级编辑与智能体模式，深受 Vim 党欢迎。  
   标签：Neovim / Lua / IDE Plugin
+- [awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) — A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows  
+  标签：Python / agent-skills / ai-agents / antigravity
+- [awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) — Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。  
+  标签：JavaScript / agents / ai-image-generation / chatgpt
 - [awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates) — 280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more. AI  
   标签：ai-agents / ai-automation / automation / 26.8k Stars
+- [awesome-openclaw-usecases-zh](https://github.com/AlexAnys/awesome-openclaw-usecases-zh) — 🇨🇳 OpenClaw中文用例大全 | 50个真实场景 | 国内特色 + 海外案例的国内适配 | 自动化办公·内容创作·运维·AI助理·知识管理 | 新手友好  
+  标签：ai-agent / ai-assistant / ai-automation / 4.5k Stars
 - [Backgrind - 永远在线的多 Agent 置顶浮窗](https://backgrind.com/) — Product Hunt 2026-06-21 当日榜 #1（337 票）：把多个 AI Agent 钉在屏幕置顶浮窗里，随时唤起、并行协作；开源、可自托管，把智能体变成随手可及的工作面板。  
   标签：PH #1 / 337 票 / Agent 浮窗 / 多 Agent
 - [Beam.win - 把 Agent 的 Mac 窗口串流到手边](https://beam.win) — 连续创业者 Hiten Shah（Crazy Egg / KISSmetrics 联合创始人）出品、Product Hunt 当日榜 #3（341 票）：把跑 Agent 的 Mac mini 上的单个窗口「原样」串流到手边 Mac，各窗口独立 Dock 图标、⌘Tab 可切换、端到端加密。  
@@ -813,10 +991,16 @@
   标签：55.8K 星 / 敏捷开发 / 多角色协作 / SDD / 开源
 - [Bookmark OS](https://bookmarkos.com) — 类桌面操作系统的 AI 书签管理器，AI 自动分类、书签/任务/笔记/文件一体化，Pro $29 一次性买断。  
   标签：书签管理 / AI 分类 / 效率工具
+- [budibase](https://github.com/Budibase/budibase) — AI agents, automations and apps that run your operations. Model agnostic.  
+  标签：TypeScript / ai-agents / ai-agents-automation / ai-app-builder-free
 - [burnd](https://github.com/garvitsurana271/burnd) — 成本控制 CLI，识别 8 种常见 token 泄漏模式并给出节省估算，帮团队管住 AI 编码开销。  
   标签：Cost / CLI / Optimization
+- [cadence](https://github.com/cadence-workflow/cadence) — Cadence is a distributed, scalable, durable, and highly available orchestration engine to execute asynchronous long-running business logic in a scalab  
+  标签：Go / cadence / distributed-systems / golang
 - [cc-cost](https://github.com/lob-labs/cc-cost) — 单文件 Python 命令行工具，汇报 Claude Code 使用成本、缓存命中率与最贵对话轮次。  
   标签：Python / Cost / Report
+- [cc-wf-studio](https://github.com/breaking-brake/cc-wf-studio) — CC Workflow Studio  
+  标签：TypeScript / agent-skills / claude-code / mcp-tools
 - [ccmanager](https://github.com/kbwo/ccmanager) — AI 编码会话管理器，统一管理 Claude Code、Gemini CLI、Codex、Cursor 等多个智能体的后台会话。  
   标签：Session Manager / CLI / Multi-tool
 - [ccusage](https://github.com/ccusage/ccusage) — 离线分析 Claude Code 用量的 CLI，直接解析本地 JSONL 转录记录统计 token 消耗与费用，GitHub 万星热门小工具。  
@@ -863,6 +1047,8 @@
   标签：文档解析 / 日历同步 / 法律
 - [Crash Out Diary 情绪发泄屋](https://crashout.now/) — 零编程背景的妈妈用 Claude Vibe Coding 做出，把怒气写进「崩溃日记」，AI 陪你发泄、给建议、引导呼吸练习，全网爆火。  
   标签：情绪管理 / 心理健康 / 匿名 / 爆火
+- [dagster](https://github.com/dagster-io/dagster) — An orchestration platform for the development, production, and observation of data assets.  
+  标签：Python / analytics / dagster / data-engineering
 - [dbx - 25MB 轻量百库数据库客户端](https://dbxio.com) — 仅 25MB 的跨平台数据库客户端，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，内置 AI 助手、MCP Server、CLI 与 Docker。GitHub 2.5 万+ Star（2026-10，API 实测），把「重客户端」压成随身工具。  
   标签：GitHub 2.5万 / 100+ 数据库 / 内置 AI / MCP
 - [DecayBlock](https://chromewebstore.google.com/detail/decayblock/nfkgjmgdbpeemhbhhlcbmlkeofcnbhnh) — Chrome 扩展，通过渐进式限制网站访问来帮助用户保持专注。  
@@ -879,12 +1065,18 @@
   标签：表单 / 无代码 / SaaS
 - [E2B - AI Agent 安全代码沙箱](https://e2b.dev) — 为 AI Agent 提供开源、安全、带真实工具的代码执行环境（沙箱），面向企业级 Agent；GitHub 1.37 万+ Star，开源。  
   标签：沙箱 / 代码执行 / Agent 基建 / 开源
+- [edict](https://github.com/cft0808/edict) — 三省六部制 · OpenClaw Multi-Agent Orchestration System — 9 specialized AI agents with real-time dashboard, model config, and full audit trails  
+  标签：Python / ai-agents / ai-orchestration / autonomous-agents
+- [ekko-studio](https://github.com/EKKOLearnAI/ekko-studio) — Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web.  
+  标签：TypeScript / agent / ai-agent / chat-ui
 - [fast-anything - 别整体重写 Rust，只重写最慢的 5%](https://github.com/EL4CTEO/fast-anything) — 先给应用做性能剖析，挑出最耗时的函数，让 coding agent 只把这段移植成 Rust 并验证行为一致才替换、可完整回滚；作者实测 Python 模糊去重从 4.91 秒降到 42 毫秒（116 倍），支持 Python/JS/TS/Ruby/Java/Go 等；GitHub 4,677 星（2026-11-28 实测），4 天暴涨约 4000 星。  
   标签：4.7K 星 / 116 倍提速 / Rust 热点移植 / MCP / 开源
 - [Filee - 离线文件格式转换](https://github.com/KnifeLemon/Filee) — 开源离线文件格式转换工具，支持 255 种格式（图片 / PDF / Office / 音视频 / 电子书 / 压缩包）拖拽即转、零上传、无需安装 Office；GitHub 1.2 万，隐私友好。  
   标签：1.2万 / 开源 / 离线转换 / 255 格式
 - [Flowbound](https://flowbound.app) — 基于心理学原理设计的反拖延生产力应用，帮助用户推进任务。  
   标签：拖延症 / 任务管理 / 心理学
+- [flowgram.ai](https://github.com/bytedance/flowgram.ai) — FlowGram is an extensible workflow development framework with built-in canvas, form, variable, and materials that helps developers build AI workflow p  
+  标签：TypeScript / ai / automation / coze
 - [Found My Focus](https://www.flowbound.app/) — 基于神经科学与心理疗法的专注力工具，用短小的互动实验帮你搞懂拖延背后的真正原因，温柔地找回心流。  
   标签：心理学 / 专注 / 心流 / 疗愈
 - [GitHubStarsManager](https://github.com/AmintaCCCP/GithubStarsManager) — 自称「不会写代码」的产品经理用 AI 白嫖免费额度做成的 GitHub 星标管理桌面应用，支持 AI 摘要/语义搜索/Release 追踪，3.2K star。  
@@ -911,6 +1103,8 @@
   标签：自动化 / 一人公司 / 本地运行
 - [jarvis 运维助手](https://github.com/Ramsbaby/jarvis) — 把闲置的 AI 订阅变成 24 小时运维系统：Discord 机器人加 RAG 知识库，随时响应并自动处理例行事务。  
   标签：Discord / RAG / Ops
+- [keep](https://github.com/keephq/keep) — The open-source AIOps and alert management platform  
+  标签：Python / aiops / alarm / alarms
 - [kestra](https://github.com/kestra-io/kestra) — Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declara  
   标签：Java / ai-agents / automation / control-plane
 - [KeyPaste - 用 KeePass 密钥文件替掉 .env 的本地密钥管家](https://github.com/notinferred/keypaste) — 开源本地密钥管理器：把密钥存进 KeePass（KDBX）文件，运行应用时直接注入，不再到处散落 .env 文件。GitHub 权威 Star 数 1,681（2026-12-07 实测），单日暴涨约 1,500 星，冲上 Git of Anton 安全类隐藏 gems 榜前列。  
@@ -925,6 +1119,8 @@
   标签：Chrome 扩展 / Markdown / 网页剪藏
 - [Meridian - 开源本地优先的 AI 工作日志](https://github.com/Meridiona/meridian) — Product Hunt 2026-08-17 当日榜 #1（435 票）：开源（MIT）的本地优先 AI 工作日志，把每日工作流、笔记与 Agent 产出沉淀为结构化记录，主打隐私与离线可用的「个人工作记忆层」。  
   标签：PH #1 / 435 票 / 开源 MIT / 本地优先
+- [Meshroom](https://github.com/alicevision/Meshroom) — Node-based Visual Programming Toolbox  
+  标签：Python / 3d-reconstruction / alicevision / camera-tracking
 - [Mintlify Desktop - AI 原生的文档写作应用](https://mintlify.com/desktop) — Mintlify 推出的 AI 原生桌面应用，用 AI 撰写、维护与生成文档和知识库，实时预览、自动整理。Product Hunt 当日榜（172 票），面向想把文档当产品来打磨的团队。  
   标签：Product Hunt 172 / AI 文档 / 桌面应用
 - [Mirora](https://mirora.me) — 专为 ADHD 人群设计的语音思维捕捉工具，说话即自动整理账单/日程/提醒，完全免费。  
@@ -937,14 +1133,20 @@
   标签：育儿记录 / 日志 / 移动端
 - [n8n - 可视化工作流自动化](https://n8n.io) — 开源公平代码（fair-code）工作流自动化平台，原生集成 AI 能力，可视化编排 + 自定义代码，400+ 集成、支持自托管与云端；GitHub 20.4 万 Star，自动化领域的标杆。  
   标签：自动化 / 工作流 / AI 集成 / 自托管
+- [n8n-skills](https://github.com/czlonkowski/n8n-skills) — n8n skillset for Claude Code to build flawless n8n workflows  
+  标签：Shell / ai-agents / n8n / workflow-automation
 - [Navige - 砍掉 AI Agent 的超额算力开销](https://navige.ai) — 用「足够性智能（Sufficiency Intelligence）」控制 AI Agent 的失控支出：把合适的请求路由到更小的模型、缓存重复读取、精简庞大工具结果，设置预算、捕获失控循环、敏感操作需审批，按任务清晰标注成本与节省。Product Hunt 当日榜 #2（251 票）。  
   标签：PH #2 / 251票 / Agent 成本 / 足够性智能
 - [Neko Master](https://github.com/foru17/neko-master) — 开发者罗磊 4 小时 Vibe Coding 出的开源网络流量分析面板，支持 OpenClash/Surge 多后端，GitHub 3000+ star、Docker 下载破万。  
   标签：开源 / Homelab / 流量分析 / 自部署
 - [notch-so-good](https://github.com/deepshal99/notch-so-good) — 住在 MacBook 刘海里的像素螃蟹，实时观察你的 AI 编码会话状态并用动画反馈当前进展。  
   标签：macOS / Pixel Art / Status
+- [ODS](https://github.com/Osmantic/ODS) — Local AI on your own hardware: models, chat, agents, and workflows for Linux, Apple Silicon macOS, and Windows  
+  标签：Python / ai-agents / amd / comfyui
 - [Open Code Review - 阿里开源的生产级 AI 代码审查](https://github.com/alibaba/open-code-review) — 阿里开源、经淘宝规模实战检验的代码审查工具：确定性流水线 + LLM Agent 混合架构，给出精准到行级的评论，内置 NPE、线程安全、XSS、SQL 注入等多语言规则集，兼容 OpenAI 与 Anthropic 模型。GitHub 5.3 万+ Star（API 实测 53,649），2026-11 GitHub Trending 热门。  
   标签：5.3万 Star / 阿里开源 / 代码审查 / 行级评论 / Trending 热门
+- [open-claude-cowork](https://github.com/composio-community/open-claude-cowork) — Open Source version of Claude Cowork with 500+ SaaS app integrations  
+  标签：JavaScript / aiagents / anthropic / anthropic-claude
 - [OpenLogi - 开源版 Logitech Options+](https://github.com/AprilNEA/OpenLogi) — 彻底重构罗技外设配置的轻量开源工具，无账号、无遥测，把鼠标 / 键盘的按键重映射、手势、多设备切换等功能完全本地化。发布即登趋势榜拿下 2.1 万+ Star，是「受够官方闭源客户端」的硬核用户福音。  
   标签：21K Star / 外设配置 / 无遥测 / 开源
 - [OpenResume](https://github.com/xitanggg/open-resume) — 强大的开源简历构建与解析工具，基于 Next.js App Router 构建，实时预览并可导入现有 PDF。  
@@ -991,22 +1193,34 @@
   标签：病毒传播 / 3 天 5000 美元 / macOS
 - [sniff 质检一条龙](https://github.com/Aboudjem/sniff) — 一条命令跑完 QA 套件：死链检测、无障碍审计、视觉回归与 Lighthouse 性能评分，适合 vibe coded 站点验收。  
   标签：QA / Accessibility / Lighthouse
+- [social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills) — AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTub  
+  标签：Python / agent-skills / ai-agents / claude-code
+- [superplane](https://github.com/superplanehq/superplane) — Open Source automation engine for building your own software factory.  
+  标签：Go / agent-orchestration / agentic-workflows / ai-agents
 - [Superset](https://github.com/superset-sh/superset) — 桌面端多智能体并行编排器，用 Git worktree 隔离多个编码智能体同时开工，互不干扰地推进不同任务。  
   标签：Desktop / Worktree / Parallel
+- [temporal](https://github.com/temporalio/temporal) — Temporal service  
+  标签：Go / cronjob-scheduler / distributed-cron / distributed-systems
 - [Time Tracker](https://time.wisdemic.com) — 简洁的时间记录工具，用来统计各项工作所花时长。  
   标签：时间统计 / 计时 / 仪表盘
 - [Tinycast - 原生 macOS 启动器](https://github.com/abue-ammar/tinycast) — 全原生 macOS 启动器：极速唤起 App、全局热键、剪贴板历史一站式搞定，无 electron、零卡顿；上线即登顶 GitHub Trending（单日 +1k Star），GitHub 8K+ Star，被独立开发者圈疯传。  
   标签：8K Star / GitHub Trending / macOS 启动器 / 原生
 - [ToneAdapt - Cursor 做出的吉他音色匹配 App](https://toneadapt.com/) — 21 岁大学生 Kyan 用 Cursor 一周做出的吉他音色匹配 App，输入歌曲与你的设备即还原对应效果器设置。5 个月破 10 万用户、月营收约 $25K（网页 $11.5K + 移动 $14K），靠日更 3 条短视频冷启动。  
   标签：$25K/月 / 10 万+ 用户 / 吉他音色 / 短视频冷启动
+- [ToolJet](https://github.com/ToolJet/ToolJet) — Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI  
+  标签：HTML / ai-app-builder / docker / internal-applications
 - [Toone - 把 Grokbot 变成可编排 Agent 工作流平台的 Mac 应用](https://trytoone.com) — 被称为「Grokbot 遇上 n8n」，用自然语言搭建精确的 Agent 工作流，每个节点都是可选模型的 Agent 对话或确定性自动步骤，支持中途暂停续跑、实时协作与 MCP；2026-11-18 登上 Product Hunt 当日榜第 3（274 票、49 条评论）。  
   标签：PH 日榜#3 / 274 票 / Agent 工作流 / MCP / Mac
+- [Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app) — 短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and mo  
+  标签：TypeScript / ai-agents / ai-comic / ai-content-creation
 - [TrustMRR 收入透明化平台](https://trustmrr.com/) — Marc Lou 用 AI 一天做出来，直连 Stripe 验证独立开发者真实收入，彻底改变 SaaS 圈的「晒收入」玩法，上线后涨粉至 36 万+，成为业界风向标。  
   标签：MRR / 独立开发者 / Stripe / 透明化
 - [Twenty - 开源 Salesforce 替代，6.2 万星](https://twenty.com) — 为 AI 时代重新设计的开源 CRM，可自托管、完全可定制；GitHub 61,817 星（GitHub REST API 2026-12-02 实测），是开源销售/客户关系管理赛道的热门标杆。  
   标签：6.2万星 / 开源CRM / Salesforce替代 / 自托管
 - [univer - 开源的在线表格与文档引擎](https://github.com/dream-num/univer) — 梦想家出品的开源 Office 文档引擎，提供类 Excel/Google Sheets 的多人协同表格与文档能力，GitHub 2.2 万+ Star，是国产化 Office 基础设施标杆。  
   标签：22K Star / 开源 Office / 协同表格 / dream-num
+- [Vibe-Skills](https://github.com/foryourhealth111-pixel/Vibe-Skills) — Intelligent Skill routing and workflow orchestration for AI agents — +21.12 pp reward, −29.6% tokens on SkillsBench with DeepSeekV4Flash-VE.  
+  标签：Python / agent-framework / agent-skills / agentic-coding
 - [vibeguard](https://github.com/majiayu000/vibeguard) — 实时拦截 AI 幻觉操作的守护系统，内置 88 条规则、13 个钩子与 14 个检查智能体，防止错误代码入库。  
   标签：Guardrails / Hooks / QA
 - [whatsapp-claude-plugin](https://github.com/Rich627/whatsapp-claude-plugin) — 把 WhatsApp 作为 Claude 的链接设备接入的桥接插件，支持媒体传输与语音转录，随时随地向智能体下达指令。  
@@ -1019,6 +1233,8 @@
   标签：截图工具 / macOS / AI 美化 / 已出售
 - [xtool - 跨平台 Xcode 替代品](https://github.com/xtool-org/xtool) — 用 SwiftPM 在 Linux / Windows / macOS 上构建、签名、部署 iOS 应用的跨平台 Xcode 替代品，GitHub 1.3 万，让没有 Mac 也能做 iOS 开发。  
   标签：1.3万 / 开源 / iOS 开发 / 跨平台
+- [xyops](https://github.com/pixlcore/xyops) — The next generation of Cronicle: open-source job scheduling, visual workflows, server monitoring, alerting, and incident response.  
+  标签：JavaScript / alerting / cronicle / cronicle-alternative
 
 <a id="cat-游戏" name="cat-游戏"></a>
 
@@ -1213,8 +1429,10 @@
 
 <a id="cat-金融财经" name="cat-金融财经"></a>
 
-### 金融财经（31）
+### 金融财经（43）
 
+- [500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects) — The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides l  
+  标签：Python / ai-agents / genai / 41.3k Stars
 - [8Raise - AI 帮你找投资人，两个创始人 + Claude Code](https://8raise.com) — 描述你的融资需求，AI Agent 自动全网匹配投资人并给出邮箱、LinkedIn 与可查的背书理由，还能直接装进 Claude / ChatGPT / Gemini；€14,511 MRR、3,800+ 基金经理与创始人使用，两个创始人 + Claude Code 做成的金融垂直爆款。  
   标签：€14.5K MRR / 融资Agent / 3800+用户 / Claude Code / 金融
 - [葱花投研](https://www.chopinsight.cn) — 创始人徐翀一人运营的 REITs 垂类投研系统，财报发布 10 分钟内自动出归因、AI Agent 可回答 2000 页财报提问，获 WAIC OPC 全国金奖。  
@@ -1227,6 +1445,8 @@
   标签：记账 / 预算 / 本地优先
 - [Aldi Prices](https://github.com/jimlawruk/aldi-prices) — 追踪美国 Aldi 超市商品价格历史变化的网站，代码全部由 Copilot Agent 编写。  
   标签：Python / 数据追踪 / 爬虫
+- [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) — Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your da  
+  标签：Dart / blog / confluence-alternative / content-management
 - [beancount-gs](https://github.com/BaoXuebin/beancount-gs) — 基于 beancount 的个人记账 RESTful 服务，新版 React + shadcn/ui 前端，支持多人协作记账。  
   标签：复式记账 / beancount / Go
 - [Co-Invest by Liquid - 在 Claude/ChatGPT 里直接交易 500+ 市场](https://www.liquid.trade/coinvest) — Liquid 推出的 AI 交易分析师：在 ChatGPT、Claude、Grok、iMessage 里研究行情、组合仓位并下单（每笔需你确认）。覆盖 500+ 加密 / 股票 / 外汇 / 大宗 / 预测市场，Product Hunt 2026-06-02 热榜（265+ 票），免费使用。  
@@ -1243,6 +1463,8 @@
   标签：记账 / Compose / Android
 - [EasyAccounts 中文记账](https://github.com/QingHeYang/EasyAccounts) — 面向中文家庭与个人的记账软件，Docker 本地部署数据自主可控，集成 AI 助手对话查询流水。  
   标签：记账 / 中文 / AI 助手
+- [Fabric](https://github.com/danielmiessler/Fabric) — Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set  
+  标签：Go / ai / augmentation / flourishing
 - [Fere AI 2.0 - 选一个策略 Agent，让它 24 小时替你交易](https://fereai.xyz) — 自主交易平台：挑选美股、ETF 或主流加密货币策略 Agent，每个 Agent 都用大白话解释策略、公开完整回测记录，再用 USDC 注资 24/7 自动交易；带自动止盈止损和仅本人可提款的 Coinbase 托管钱包。2026-11-30 拿下 Product Hunt 当日榜第 1（331-347 票）。  
   标签：PH 日榜#1 / 约347票 / 策略 Agent / Coinbase 托管
 - [finerd split - 直接在群聊里算清谁欠谁钱的 AI 记账员](https://finerd.ai/split) — 加进 WhatsApp / Telegram / iMessage 群组的 AI Agent：发一句「我付了 300 美元房费」或甩张小票，它自动识别费用、按人头拆分并算出谁该还谁，朋友不用再装 Splitwise 或 Tricount。Product Hunt 2026-12-04 日榜 #2（378 票），被 hunted.space 等多家榜单交叉收录。  
@@ -1253,34 +1475,52 @@
   标签：$12.4K MRR / Stripe验证 / 创投情报 / MCP
 - [Ghostfolio](https://github.com/ghostfolio/ghostfolio) — 开源财富管理软件，统一追踪股票、ETF 与加密资产，净值与资产配置面板一目了然。  
   标签：投资组合 / 净值 / 自托管
+- [goose](https://github.com/aaif-goose/goose) — an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM  
+  标签：Rust / acp / ai / ai-agents
 - [Kronos - 金融市场的「语言」基础模型](https://github.com/shiyu-coder/Kronos) — 开源金融市场基础模型：用统一大模型理解行情、研报与交易语言，GitHub 4.2 万，金融 AI 与量化研究者的新基座。  
   标签：4.2万 / 开源 / 金融大模型 / 量化
+- [LocalAI](https://github.com/mudler/LocalAI) — LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.  
+  标签：Go / agents / ai / api
 - [Maybe Finance](https://github.com/maybe-finance/maybe) — 原商业个人财务「操作系统」整体开源，多账户管理、投资追踪界面精美，可 Docker 自部署。  
   标签：理财 / 多账户 / Rails
+- [mempalace](https://github.com/MemPalace/mempalace) — The best-benchmarked open-source AI memory system. And it's free.  
+  标签：Python / ai / chromadb / llm
+- [mindshub](https://github.com/mindsdb/mindshub) — The unified workspace where open-source models get things done for you.  
+  标签：Makefile / agents / ai / anton
 - [MoneyMatter](https://moneymatter.app) — 开源预算追踪器，支持银行连接自动同步账单，可云端使用也可 Docker 私有化部署。  
   标签：预算 / 银行同步 / 开源
+- [new-api](https://github.com/QuantumNous/new-api) — Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and co  
+  标签：Go / ai-gateway / api-management / claude
 - [OpenBB - 开源金融数据平台，7.6 万星](https://openbb.co) — 面向分析师、量化交易员与 AI Agent 的开源金融数据平台，统一接入全球行情与基本面数据；GitHub 75,999 星（GitHub REST API 2026-12-02 实测），是金融财经领域最受欢迎的开源项目之一。  
   标签：7.6万星 / 开源金融 / 量化数据 / AI Agent
+- [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) — World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn  
+  标签：Python / agent / agentic-ai / ai
 - [SaaStr.ai - AI 估值计算器](https://www.saastr.ai/) — SaaStr 创始人 Jason Lemkin 用 Replit Agent + Claude Code 手搓的 SaaS 估值工具，输入 ARR/增长率即出可辩护估值区间；上线 45 天狂揽 50 万用户，每月处理数十万次估值计算。  
   标签：50 万用户 / 45 天 / 估值工具 / 非技术创始人
 - [Sure 理财分支](https://github.com/we-promise/sure) — Maybe Finance 的活跃维护分支，浏览器、macOS 与移动端均可使用，持续更新理财功能。  
   标签：理财 / 分叉维护 / 自托管
+- [system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) — FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity,  
+  标签：ai / bolt / cluely / 145.1k Stars
 - [TheBold - 用创业执行记录换取投资人会面的 AI 融资台](https://thebold.vc) — 把融资准备变成可验证的门槛：跟踪并验证创业团队的真实进展与 traction、按投资人标准做针对性 AI 模拟面试，达标后才解锁配对投资人的日历直接预约；2026-11-17 登 Product Hunt 当日榜 #3（424 票、75 评论），把「找人引荐」改写成「先展示你做成了什么」。  
   标签：PH 日榜#3 / 424 票 / 融资 Agent / AI 模拟面试 / 执行验证
 - [tiun. - AI 公司统一后端](https://tiun.io) — 苏黎世三人团队打造、Product Hunt 当日榜 #1（627 票）的 AI/SaaS 后端：把鉴权、支付（含 Merchant of Record）、客户数据库与分析合为一个系统，一行命令接入，已完成约 $250 万 pre-seed 融资。  
   标签：PH #1 / 627 票 / $2.5M 融资 / 统一后端
 - [TradingAgents - 用多智能体开一整间交易公司](https://tradingagents-ai.github.io/) — UCLA 与 MIT 团队把交易公司搬进代码：基本面/情绪/新闻/技术四位分析师并行取数，多空研究员辩论，交易员下单，风控与基金经理层层复核；GitHub 10.2 万 star（fork 1.9 万），论文 arXiv:2412.20138 回测中 AAPL 累计收益 26.62%、夏普 8.21，同期买入持有为 -5.23%。  
   标签：量化交易 / 多智能体 / 风险管理 / 开源
+- [upscayl](https://github.com/upscayl/upscayl) — Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.  
+  标签：TypeScript / ai / electron / esrgan
 - [VC Boom - AI 融资助手](https://vcboom.com/) — AI 融资助手：7 维度评测融资 BP、从 4.7 万+ 投资人中匹配对口机构并起草不像是 AI 写的冷邮件。Product Hunt 周榜（532 分），已帮创始人募得 $1.48 亿+。  
   标签：Product Hunt 532 / BP 评分 / $1.48亿+ 募资
 - [Vibe-Trading - 港大开源的「一句话量化交易」Agent](https://github.com/HKUDS/Vibe-Trading) — 香港大学数据科学实验室（HKUDS）开源的个人 AI 交易 Agent：用自然语言描述策略，自动拉数据、写回测、出报告（K 线/热力图/风险指标），内置 29 个多 Agent 投研团队。GitHub 3.1 万+ Star，2026 年 GitHub Trending 金融量化标杆。  
   标签：3.1万+ Star / 港大数据科学实验室 / 自然语言量化 / 多 Agent 投研
+- [VibeVoice](https://github.com/microsoft/VibeVoice) — Open-Source Frontier Voice AI  
+  标签：Python / 57.8k Stars
 - [Wealthfolio](https://wealthfolio.app) — 本地优先的私人投资追踪桌面应用，无需注册账号即可管理投资、净资产与支出数据。  
   标签：投资追踪 / 本地优先 / 隐私
 
 <a id="cat-ai办公" name="cat-ai办公"></a>
 
-### AI办公（68）
+### AI办公（91）
 
 - [蚂蚁灵光](https://www.lingguang.com/) — 蚂蚁集团全模态通用 AI 助手，首创「30 秒用自然语言生成闪应用」，可编辑、可交互、可分享，已上线 App Store、安卓与网页版。  
   标签：蚂蚁 / 闪应用 / 多模态 / 30秒生成
@@ -1292,6 +1532,8 @@
   标签：academic-research / ai / ai-prompts / 2.5k Stars
 - [AFFiNE](https://github.com/toeverything/AFFiNE) — 开源的 Notion + Miro 替代品，融合文档、白板与数据库的一体化工作空间，本地优先且内置 AI 能力。  
   标签：TypeScript / Whiteboard / Local-first
+- [ai-engineering-hub](https://github.com/patchy631/ai-engineering-hub) — In-depth tutorials on LLMs, RAGs and real-world AI agent applications.  
+  标签：Jupyter Notebook / agents / ai / llms
 - [AI-Job-Search - 失业物理学家用 Claude Code 写的求职框架](https://github.com/MadsLorentzen/ai-job-search) — 被裁的地球物理学家用 Claude Code 写的本地求职操作系统：自动搜岗、按匹配度评估、起草定制 CV/求职信、模拟面试。GitHub 28.8k Star、登顶 Trending #1，作者靠它 69 份申请拿下 20 个面试、最终入职 AI 工程师。MIT 开源。  
   标签：求职 / 28.8k Star / Trending #1 / MIT
 - [Alsona - 用购买信号自动约到销售的 AI Agent](https://alsona.com) — 曾做出首个云端 LinkedIn 自动化平台并已在 2021 年退出的团队新作：输入官网 30 秒生成 ICP 与话术，追踪招聘、融资、技术栈变更等 32+ 类购买信号，AI Agent 自动写出个性化开发信并帮你约会议。上线即拿下 Product Hunt 2026-11-10 日榜 #1（485 票、109 条评论），被 hunter Ben Lang 精选，是信号驱动型销售 Agent 的当日爆款。  
@@ -1302,12 +1544,16 @@
   标签：Rust / agent / ai / amazon-q
 - [Atomic Mail Agentic - 可编程的 Agent 邮箱](https://atomicmail.io/agents) — Product Hunt 2026-06-21 当日榜 #2（252 票）：面向智能体的邮箱 API（基于 JMAP），让 AI Agent 拥有独立收件箱、能收发邮件、调用工具，把邮箱变成 Agent 的执行通道。  
   标签：PH #2 / 252 票 / Agent 邮箱 / JMAP
+- [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) — 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.  
+  标签：Python / agents / llms / python
 - [basic-memory](https://github.com/basicmachines-co/basic-memory) — AI conversations that actually remember. Never re-explain your project to your AI again. Join our Discord: https://discord.gg/tyvKNccgqN  
   标签：Python / ai / claude / knowledge-management
 - [Blueprint Buddy](https://blueprintbuddy-b2c.lovable.app) — 把 B2C 产品页面转化为完整的数据分析埋点方案的免费工具。  
   标签：数据分析 / 埋点 / 产品运营
 - [Bond - AI 首席参谋](https://bondapp.io) — YC 系 AI 首席参谋（Chief of Staff）：连接 Slack/邮件/日历/文档，把散落的待办自动排成优先级清单、起草跟进、识别风险。Product Hunt 当日 #1（665 票，Garry Tan 亲猎），YC Spring 2025、$3M 种子轮，让创始人把「列清单」变成「执行清单」。  
   标签：PH 当日 #1 / 665 票 / YC 系 / AI 参谋
+- [book-to-skill](https://github.com/virgiliojr94/book-to-skill) — Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.  
+  标签：Python / agent-skills / ai-agents / book-to-skill
 - [Caddi - 看一眼就会干活的后台 Agent](https://trycaddi.com) — 面向律所、财富管理等专业服务公司的后台 Agent 构建器：屏幕共享演示一次，即自动跑成百上千条跨系统工作流；Product Hunt 日榜第 2（299 票），已获 500 万美元种子轮、单客户月省 904 小时。  
   标签：后台自动化 / 专业服务 / Agent / 合规
 - [career-ops - 本地运行的 AI 求职 Agent](https://github.com/career-ops-hq/career-ops) — GitHub 7.3 万+ Star 的开源 Agent：自动扫描招聘门户、评估岗位、定制简历并追踪投递进度，全程本地运行保护隐私。登上 GitHub Trending，是「垂直场景 AI 工作流自动化」最具人气的求职利器之一。  
@@ -1316,6 +1562,8 @@
   标签：PH 835票 / Anthropic 官方 / 代理型办公 / 定时任务
 - [Consile](https://consile.app) — 一体化人事运营平台，整合 HR、薪酬与任务管理，并接入 MCP AI 代理。  
   标签：HR SaaS / 薪酬管理 / AI Agent
+- [crawl4ai](https://github.com/unclecode/crawl4ai) — Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open sou  
+  标签：Python / ai / ai-agents / crawl4ai-cloud
 - [Dayflow](https://github.com/JerryZLiu/Dayflow) — The automatic work journal/time tracker. Privately turns your screen into a timeline of what you actually accomplished. Open-source and local-first.  
   标签：Swift / ai / chatgpt / claude
 - [DeepCell - 职场截稿日生存包](https://deepcell.net) — Product Hunt 2026-10-22 当日榜 #1（341 票）：「职场截稿日生存包」，用 .deepcell 格式把文档、任务与 AI 协作封装进统一工作空间，帮打工人对抗 deadline 焦虑。  
@@ -1326,6 +1574,10 @@
   标签：Product Hunt #2 / GTM 技能 / 按次付费
 - [Girru](https://github.com/Dpro-at/Girru) — Open-source AI desktop assistant — run local or remote LLMs with privacy-first design and zero setup required.  
   标签：TypeScript / ai-agent / ai-agents / ai-assistant
+- [graphrag](https://github.com/microsoft/graphrag) — A modular graph-based Retrieval-Augmented Generation (RAG) system  
+  标签：Python / gpt / gpt-4 / gpt4
+- [hello-agents](https://github.com/datawhalechina/hello-agents) — 《从零开始构建智能体》——从零开始的智能体原理与实践教程  
+  标签：Python / agent / llm / rag
 - [Hey Noah - 创始人专属主动式 AI 行政助理](https://www.heynoah.io) — 创始人专属的主动式 AI 行政助理：Claude 与你对话，Noah 替你对外联络，常住短信自动管日程、人脉与跟进。Product Hunt 当日 #1（2026-08-04，571 票），已处理 30 万+ 任务，从「你问它答」跨到「它主动干活」。  
   标签：PH 当日 #1 / 571 票 / AI 行政助理 / 30万+ 任务
 - [Hi-Ai](https://hi-ai.live) — 每月 5 美元的 AI 服务合集站，提供视频、音乐、图像生成及搜索、报告等功能。  
@@ -1340,20 +1592,40 @@
   标签：13K / 开源 / AI 邮件 / 25K+ 用户
 - [Jantt](https://github.com/AhmadHassan-BTed/Jantt) — Free, open-source Gantt charts and roadmaps with built-in AI. No code, no paywalls: plan timelines, Kanban, dependencies, and budgets offline or in fr  
   标签：TypeScript / ai-gantt-chart / ai-tools / critical-path
+- [JeecgBoot](https://github.com/jeecgboot/JeecgBoot) — 一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台  
+  标签：Java / activiti / agent / ai
 - [Jupid - AI 会计助手](https://jupid.com) — 面向自由职业者与 LLC 的 AI 会计，基于 Claude Code MCP 自动归类收支，分类准确率 96%、平均帮用户找回 $1,249/年漏报抵扣；Product Hunt 2026-03-31 当日 #1（500+ upvotes）。  
   标签：AI 会计 / Product Hunt #1 / Claude Code MCP / 自由职业
 - [Kalyvox](https://kalyvox.ai) — 为中小企业接听和甄别来电的 AI 语音代理，自动处理入站电话。  
   标签：语音代理 / 电话客服 / 中小企业
+- [khoj](https://github.com/khoj-ai/khoj) — Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any onli  
+  标签：Python / agent / ai / assistant
 - [knowledge-work-plugins - Anthropic 官方知识工作者插件](https://github.com/anthropics/knowledge-work-plugins) — Anthropic 为 Claude Cowork 推出的官方插件仓库，覆盖文档、幻灯片、数据等办公场景，把知识工作流封装成可复用技能，GitHub 2.6 万+ Star。  
   标签：26K Star / Anthropic 官方 / 办公插件 / Claude Cowork
+- [langchain](https://github.com/langchain-ai/langchain) — The agent engineering platform.  
+  标签：Python / agents / ai / ai-agents
+- [Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat) — Langchain-Chatchat（原Langchain-ChatGLM）基于 Langchain 与 ChatGLM, Qwen 与 Llama 等语言模型的 RAG 与 Agent 应用 | Langchain-Chatchat (formerly langchain-ChatGLM), lo  
+  标签：Python / chatbot / chatchat / chatglm
+- [langgraph](https://github.com/langchain-ai/langgraph) — Build resilient agents.  
+  标签：Python / agents / ai / ai-agents
 - [Laper - 100% 用 AI 写出来的百万美金 AI 编剧软件](https://laper.ai) — 面向编剧、导演和分镜师的 AI 剧本软件：按行业标准排版、映射故事结构、自动拆解角色/场景/镜头清单，AI 只当帮手不代写；作者赵纯想用 Claude Code + Codex 写出 150 万行代码、每周 200 次提交，Stripe 验证 46,509 美元 MRR、1,433 个订阅（TrustMRR 2026-10），华人独立开发者的 vibe coding 标杆。  
   标签：$46.5K MRR / 150万行AI代码 / 编剧软件 / Stripe验证 / 独立开发
+- [LibreChat](https://github.com/LibreChat-AI/LibreChat) — The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Sk  
+  标签：TypeScript / agentic-ai / ai / ai-agents
 - [Lightfield - AI 原生 CRM](https://lightfield.app/) — AI 原生 CRM：从你的通话、邮件、会议里自动构建每位客户的实时画像，Agent 据全量上下文生成销售管线、会前准备并推动成交。Product Hunt 2026 年 3 月 18 日榜眼（642 票），$300M 估值，由 Tome 创始人（25M 用户）打造，每日 100+ 家公司使用。  
   标签：PH #2 / 642 票 / $300M 估值 / AI CRM
+- [LightRAG](https://github.com/HKUDS/LightRAG) — [EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation  
+  标签：Python / docling / genai / gpt
+- [llama_index](https://github.com/run-llama/llama_index) — LlamaIndex is the document processing platform for AI  
+  标签：Python / agents / application / data
 - [magic](https://github.com/dtyq/magic) — Magicrew. The first open-source all-in-one AI productivity platform (Generalist AI Agent + Workflow Engine + IM + Online collaborative office system)  
   标签：TypeScript / agent / agi / ai
 - [meetily - 本地隐私优先的 AI 会议助手](https://github.com/Zackriya-Solutions/meetily) — 100% 本地实时转录 + 说话人分离 + AI 摘要，会议数据不出本机；GitHub 3.0 万+ Star，macOS/Windows 排名第一的自托管会议记录工具。  
   标签：会议记录 / 本地 AI / Whisper / 隐私
+- [mem0](https://github.com/mem0ai/mem0) — The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.  
+  标签：Python / agentic-memory / agentic-memory-system / agents
+- [milvus](https://github.com/milvus-io/milvus) — Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search  
+  标签：Go / anns / cloud-native / diskann
 - [Mira - 一次性指挥无限 Agent 的新一代工作区](https://mira.pro) — 定位下一代 Agent 工作区：用 AI 分流与跨会话交接指挥无限个 Agent，一个套餐跑遍所有前沿模型（低至 1 折或 BYOK 免费），内置 35 个平台、128 个 API、60+ MCP，云端与移动端随时审批。2026-12-06 拿下 Product Hunt 当日榜第 1（342 票、33 条评论）。  
   标签：PH 日榜#1 / 342 票 / 60+ MCP / 多 Agent
 - [MR Office - 浏览器里最接近 Microsoft Office 的开源 AI 办公套件](https://github.com/XinaTian/MROffice) — 在浏览器里编辑真实 Word、Excel、PowerPoint、PDF 和代码的开源 Office 编辑器，每个编辑器内置 Copilot 协同编辑，还提供 MCP 服务让 Claude、ChatGPT、Cursor、Codex 直接创建编辑文档、一行代码即可嵌入应用；GitHub 5,468 星（2026-11-28 实测），11 月建仓即冲上趋势榜。  
@@ -1366,10 +1638,16 @@
   标签：$13.2K MRR / Stripe验证 / WhatsApp / 语音转任务
 - [OfficeCLI - 首个专为 AI Agent 打造的 Office 套件](https://www.officecli.ai) — 单二进制免装 Office，让 Agent 直接读写自动化 Word / Excel / PPT；GitHub 2.97 万+ Star，Apache-2.0 开源。  
   标签：Office 自动化 / Word / Excel / PPT
+- [onyx](https://github.com/onyx-dot-app/onyx) — Open Source AI Platform - AI Chat with advanced features that works with every LLM  
+  标签：Python / ai / ai-chat / chatgpt
 - [openrecall](https://github.com/openrecall/openrecall) — OpenRecall is a fully open-source, privacy-first alternative to proprietary solutions like Microsoft's Windows Recall. With OpenRecall, you can easily  
   标签：Python / ai / alternative / history
 - [OpenWork - 开源版 Claude Cowork](https://openworklabs.com) — Different AI 出品的开源版 Claude Cowork：基于 OpenCode 构建的桌面 AI 协作工作台，支持多 Agent 并行协作、工作流编排、团队一键共享技能与 MCP。本地优先、MIT 开源，GitHub 23k+ Star，是 Cowork/Codex 最具竞争力的开源替代。  
   标签：开源 / 23k Star / Claude Cowork 替代 / 工作流共享
+- [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) — Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs  
+  标签：Python / ai4science / chineseocr / document-parsing
+- [PageIndex](https://github.com/VectifyAI/PageIndex) — PageIndex: Document Index for Vectorless, Reasoning-based RAG  
+  标签：Python / agentic-ai / agents / ai
 - [PageIndex - 无向量、推理式文档问答](https://www.pageindex.ai) — 放弃向量库与分块，用树状索引 + 大模型推理在长文档中精确定位并给出可溯源引用；Product Hunt 日榜第 1（342 票），金融文档问答基准 FinanceBench 达 98.7% 准确率。  
   标签：文档问答 / RAG / 可溯源 / 企业
 - [Paperclip - 给 AI 员工发组织架构图](https://paperclip.ing) — 把 Agent 当员工管而不是当工具调：定目标、发职位（CEO/CTO/工程师/市场）、审批战略、设月度预算，超支自动停工，全流程工单留痕且不可篡改；接任何 Agent 运行时（Claude、Codex、Cursor、OpenClaw、Pi），GitHub 7.98 万 star、MIT 自托管。  
@@ -1382,12 +1660,18 @@
   标签：Next.js / 幻灯片 / OpenAI API
 - [Presenton](https://github.com/presenton/presenton) — 开源 AI 幻灯片生成器与 API，可由提示词或文档生成可编辑的 PPTX/PDF，支持自托管与自定义 AI 服务商。  
   标签：PPTX / LLM / 自托管
+- [Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) — Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.  
+  标签：MDX / agent / agents / ai-agents
+- [quivr](https://github.com/The-Vibe-Company/quivr) — An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion, hybrid search, alerts, and plugins for form  
+  标签：Go / ai / api / chatbot
 - [Rerun - 把 AI 订阅变成一队会排班的同事](https://github.com/rerun-build/rerun) — rerun-build 开源（AGPL-3.0）的 AI 同事平台：每位同事有自己的工具、电脑与共享工作区，按排班/触发自动干活，发送/付款/删除前主动确认。Product Hunt 2026-11-05 当日榜第 3（248 票），GitHub 744 Star。  
   标签：AI 同事 / 定时任务 / AGPL 开源 / PH 当日第3 / 人机协同
 - [rowboat](https://github.com/rowboatlabs/rowboat) — Your agent team, in one group chat.  
   标签：TypeScript / agents / agents-sdk / ai
 - [Scarlett - 能真干活的 AI 同事](https://tryscarlett.ai) — Product Hunt 2026-07-10 当日榜 #1（573 票）：住在 Slack / iMessage 里的 AI 同事，不只是聊天，而是真正执行任务、协调团队、推进项目进度。  
   标签：PH #1 / 573 票 / AI 同事 / Slack
+- [serviette](https://github.com/pathwaycom/serviette) — A no-code RAG server that keeps answers in sync with your documents. Works with 8 vector databases. Built on Pathway.  
+  标签：Python / chromadb / document-qa / document-search
 - [Siftly](https://github.com/viperrcrypto/Siftly) — Local Twitter/X bookmark organizer with AI categorization and mindmap visualization  
   标签：TypeScript / ai / bookmarks / categorization
 - [SlideDeck AI](https://github.com/barun-saha/slide-deck-ai) — 与 AI 协作共创 PowerPoint 演示文稿的助手，根据输入话题自动组织大纲并导出 PPT 文件。  
@@ -1406,6 +1690,8 @@
   标签：PH #1 / 380 票 / 用户验证 / 合成测试员
 - [Upstream - 为人类与 Agent 共用的收件箱](https://upstream.do) — YC 支持的 AI 原生收件箱，Agent 自动分拣邮件、以你的语气起草回复并按时跟进；获 YC 等 300 万美元种子轮，月访问 5.8 万+，数千名专业人士在用。  
   标签：YC 支持 / $3M 种子轮 / 月访问 58K / 数千用户
+- [Vane](https://github.com/ItzCrazyKns/Vane) — Vane is an AI-powered answering engine.  
+  标签：TypeScript / ai-agents / ai-search-engine / answering-engine
 - [Velozity - 让团队和 AI 智能体同处一个办公室](https://www.velozity.ai) — Product Hunt 2026-10-07 当日榜 #1（384 票）的多人协作「AI 办公室」：聊天、带转写的音视频会议、任务、日历、文件与智能体同处一个空间，团队与 Agent 共享上下文并自动执行。  
   标签：AI 办公室 / 多人协作 / Product Hunt #1
 - [waveterm](https://github.com/wavetermdev/waveterm) — An open-source, AI-integrated, cross-platform terminal for seamless workflows  
@@ -1421,7 +1707,7 @@
 
 <a id="cat-教育学习" name="cat-教育学习"></a>
 
-### 教育学习（45）
+### 教育学习（79）
 
 - [灵珠 - 人人可用的 AI 创造平台](https://lzhu.cn/) — 上海语生科学出品的国产 Vibe Coding 平台，已深入教育、医疗、中小企业与政务。学生 AI 应用生成成功率 98.1%，更有 10 岁小学生独立做出「超级吃豆大冒险」。  
   标签：国产 / 教育 / 中小学生 / 98%成功率
@@ -1431,24 +1717,50 @@
   标签：57.9K Star / 科研技能库 / 学术写作 / 文献综述 / 开源
 - [AccelaStudy AI - 自适应学习平台（单人 + Claude 81 天造出）](https://accelastudy.ai/) — 创始人与 Claude 协作 81 天、生成 127 万行代码、申请 29 项专利打造的自适应学习平台，按学生节奏动态调整内容与难度，订阅制 $39/月，是「人 + AI 结对编程」规模化产出的范本。  
   标签：127 万行代码 / 29 项专利 / $39/月 / 自适应学习 / AI 教育
+- [adversarial-robustness-toolbox](https://github.com/Trusted-AI/adversarial-robustness-toolbox) — Adversarial Robustness Toolbox (ART) - Python Library for Machine Learning Security - Evasion, Poisoning, Extraction, Inference - Red and Blue Teams  
+  标签：Python / adversarial-attacks / adversarial-examples / adversarial-machine-learning
+- [agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox) — agent-sandbox enables easy management of isolated, stateful, singleton workloads, ideal for use cases like AI agent runtimes and reinforcement learnin  
+  标签：Go / agent / ai / kubernetes
 - [Agents From Scratch](https://github.com/langchain-ai/agents-from-scratch) — LangChain 官方教程项目，从零构建一个带 Gmail 工具的邮件助理智能体，演示 LangGraph 完整链路。  
   标签：Tutorial / LangGraph / Email Agent
 - [AI Agents for Beginners - 微软官方 Agent 入门课](https://github.com/microsoft/ai-agents-for-beginners) — 微软官方开源的 AI Agent 入门教程，从 Agent 基础概念到多 Agent 协作、工具调用、RAG 与 MCP 逐课实战，每章配可运行示例代码；GitHub 81,248 星（2026-11-30 实测），长期位居 GitHub Agent 学习类榜单前列，是入门 Agent 开发最热门的免费教材。  
   标签：81K 星 / 微软官方 / Agent教程 / 免费课程 / 开源
 - [ai-guide 零基础教程](https://github.com/liyupi/ai-guide) — 程序员鱼皮的 AI 资源大全与 Vibe Coding 零基础实战教程，半年收获上万 Star。  
   标签：教程 / 资源合集 / 开源
+- [AI-ML-Roadmap-from-scratch](https://github.com/aadi1011/AI-ML-Roadmap-from-scratch) — Become skilled in Artificial Intelligence, Machine Learning, Generative AI, Deep Learning, Data Science, Natural Language Processing, Reinforcement Le  
+  标签：ai / aiml / artificial-intelligence / 4.4k Stars
 - [aicodeguide](https://github.com/automata/aicodeguide) — 整理 AI 编程入门方法与实践经验的开源指南仓库，常被牛客等社区推荐。  
   标签：指南 / 开源 / AI 编程
+- [AiLearning-Theory-Applying](https://github.com/ben1234560/AiLearning-Theory-Applying) — 快速上手AI理论及应用实战：基础知识、Transformer、NLP、ML、DL、竞赛。含大量注释及数据集，力求每一位能看懂并复现。  
+  标签：Jupyter Notebook / ai / bert / dataming
+- [ArtLine](https://github.com/vijishmadhavan/ArtLine) — A Deep Learning based project for creating line art portraits.  
+  标签：Jupyter Notebook / ai / art-portraits / colab
 - [Audiate](https://github.com/cjbayron/audiate) — 结合机器学习的浏览器练耳游戏，技术栈为 Tone.js、Tonal.js 与 P5.js。  
   标签：Tone.js / P5.js / 机器学习
+- [awesome-learning-resources](https://github.com/lauragift21/awesome-learning-resources) — Awesome list of resources on Web Development.  
+  标签：ai / awesome-list / css / 5.8k Stars
+- [awesome-quantum-machine-learning](https://github.com/krishnakumarsekar/awesome-quantum-machine-learning) — Here you can get all the Quantum Machine learning Basics, Algorithms ,Study Materials ,Projects and the descriptions of the projects around the web  
+  标签：HTML / ai / ant-colony-optimization / artificial-intelligence
 - [Canary - 用音乐学语言的 App](https://www.singwithcanary.com) — 创作者 Ben Guez 用 AI 打造的「音乐版 Duolingo」：选歌看实时翻译、跟唱练发音、做测验，并和母语者练习对话。月经常性收入约 $25K、5 万+ 下载、2K+ 付费，Product Hunt 当日榜第 2，社区 18 万+。  
   标签：语言学习 / 音乐 / PH 当日第2 / MRR $25K / 5万+ 下载
+- [cog](https://github.com/replicate/cog) — Containers for machine learning  
+  标签：Go / ai / containers / cuda
+- [Cybersecurity-Projects](https://github.com/CarterPerez-dev/Cybersecurity-Projects) — Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my  
+  标签：Go / ai / certification / cloud-engineering
+- [DeepPavlov](https://github.com/deeppavlov/DeepPavlov) — An open source library for deep learning end-to-end dialog systems and chatbots.  
+  标签：Python / ai / artificial-intelligence / bot
 - [DeepTutor - 港大开源的终身 AI 导师](https://github.com/HKUDS/DeepTutor) — 香港大学 HKUDS 实验室开源的多智能体 + RAG 终身学习导师，GitHub 星标 47,000+（Apache-2.0）。覆盖 K12 到科研的多学科答疑、错题溯源与个性化学习路径，可本地部署，被全球教育者当作"24 小时不疲倦的一对一导师"。  
   标签：47K+ Stars / Apache-2.0 / 多智能体 / 可本地部署
+- [djl](https://github.com/deepjavalibrary/djl) — An Engine-Agnostic Deep Learning Framework in Java  
+  标签：Java / ai / autograd / deep-learning
+- [dopamine](https://github.com/google/dopamine) — Dopamine is a research framework for fast prototyping of reinforcement learning algorithms.  
+  标签：Jupyter Notebook / ai / google / ml
 - [DrawCraft](https://drawcraft.io) — 按难度分级的绘画生成练习应用，辅助用户进行绘画创作训练。  
   标签：绘画 / AIGC / 分级练习
 - [Easy-Vibe (DataWhale)](https://datawhalechina.github.io/easy-vibe/zh-cn/) — DataWhale 开源的中文 Vibe Coding 教程，三阶段体系从零基础 5 分钟做第一个 AI 应用到全栈上线，GitHub 4.6k+ stars，免费系统实战。  
   标签：开源教程 / DataWhale / 零基础 / 4.6k Star
+- [Echo-Loop](https://github.com/echo-loop/Echo-Loop) — Echo Loop 是最专业的英语精听 App，通过精听、跟读、盲听、复述和间隔复习，自动驱动你把每一段音频练懂、练熟、练到会说。  
+  标签：Dart / ai / education / english-learning
 - [FootballGPT - 用 Claude 做的 AI 足球教练，2.1 万人注册](https://footballgpt.co) — 面向足球教练的 AI 助手：自动排训练课、画动态战术跑位图、分析比赛与技术视频并给出执教建议，还有球员/家长/足球经理游戏模式。TrustMRR 经 Stripe 验证 MRR $4,296、462 个活跃订阅（2026-12-07），官网自述注册用户超 21,000；创始人 2026-01 起用 Claude Code 从零 vibe code，无团队无融资。  
   标签：$4,296 MRR / 2.1万用户 / Stripe验证 / 体育 AI
 - [Gauth Unlimited Digital Canvas - 无限白板上的 AI 家教](https://www.gauth.com/course) — Gauth 推出的 AI Course 无限数字画布：把整门课铺在一块可缩放白板上，章节并排、板书同步、随时向 AI Tutor 提问并导出 PDF。Product Hunt 当日榜 #1（480+ 票），App 累计下载超 2 亿、月活约 8600 万。  
@@ -1459,6 +1771,8 @@
   标签：Product Hunt #3 / AI 课程 / NVIDIA 合作
 - [HyperResearch - 把 Claude Code 变成深度研究 Agent](https://github.com/jordan-gibbs/hyperresearch) — 一行命令把 Claude Code 或 Codex 改造成 Deep Research Agent：自动收集、检索、综合网络资料，沉淀成可持续扩充、可搜索的本地 wiki，越用越懂你的领域。GitHub 权威 Star 数 5,292（2026-12-07 实测），单日新增约 301 星，位列 Agent Skills 增长榜前列。  
   标签：5,200+ Star / MCP / 深度研究 / 持久化 Wiki
+- [interpret](https://github.com/interpretml/interpret) — Fit interpretable models. Explain blackbox machine learning.  
+  标签：C++ / ai / artificial-intelligence / bias
 - [Jane Street Agent Skills - 顶级量化厂的苏格拉底导师技能](https://github.com/janestreet/agent_skills) — 全球顶级量化交易公司 Jane Street 官方开源的 Agent 技能库，首个技能 socratic-tutor 把大模型变成严格的私人导师：先诊断、画出 0-5 级技能地图、一次只问一个问题、间隔复习并终期评估；从内部日常工具导出分享，登上 GitHub 趋势榜约 16K Star（当日 +700+），是「大厂内部 Agent 玩法」的稀缺样本。  
   标签：16K Star / Jane Street官方 / 苏格拉底导师 / Trending
 - [Josie AI - 菲律宾榜首的虚拟助理技能教练](https://josieai.com/) — 面向零基础用户的「虚拟助理 + AI 技能」陪练 App：每日 15 分钟短视频课，覆盖自由职业、AI 工具（ChatGPT / Claude / Gemini）与数字营销，配 24/7 AI 教练与结课证书。约 100K 下载、App Store 4.9 星、菲律宾教育榜第 1。  
@@ -1469,40 +1783,80 @@
   标签：语言学习 / 对话陪练 / LLM
 - [learnhouse](https://github.com/learnhouse/learnhouse) — The Next-gen Open Source learning platform for everyone  
   标签：Python / ai / ai-powered / api
+- [Mathematics-for-ML](https://github.com/dair-ai/Mathematics-for-ML) — A collection of resources to learn mathematics for machine learning  
+  标签：ai / deep-learning / machine-learning / 6.5k Stars
 - [Melodre](https://github.com/MaxDevv/Melodre) — 听音符序列并用耳朵辨认的练耳应用，使用 Tone.js 加 Salamander 钢琴采样发声。  
   标签：Tone.js / 练耳 / 钢琴采样
 - [MiniMind - 2 小时从零训出一个 64M 大模型](https://jingyaogong.github.io/minimind) — 不调 API、不下权重，从分词器、预训练、SFT、LoRA、DPO 到蒸馏全流程手写，单卡两小时训完一个能对话的 6,400 万参数模型，被大量高校课程与自学者当作 LLM 入门第一课；GitHub 5.7 万 star（fork 7,410），Apache-2.0。  
   标签：从零训练 / LLM 教学 / 单卡可跑 / 开源
+- [ML-Course-Notes](https://github.com/dair-ai/ML-Course-Notes) — Sharing machine learning course / lecture notes.  
+  标签：ai / data-science / deep-learning / 6.7k Stars
+- [ml-engineering](https://github.com/stas00/ml-engineering) — Machine Learning Engineering Open Book  
+  标签：Python / ai / debugging / gpus
+- [ML-Notebooks](https://github.com/dair-ai/ML-Notebooks) — :fire: Machine Learning Notebooks  
+  标签：Jupyter Notebook / ai / deep-learning / machine-learning
+- [ML-YouTube-Courses](https://github.com/dair-ai/ML-YouTube-Courses) — Discover the latest machine learning / AI courses on YouTube.  
+  标签：ai / data-science / deep-learning / 17.5k Stars
 - [Modern Web Guidance - Google 官方给编码 Agent 的 Web 开发最佳实践指南](https://github.com/GoogleChrome/modern-web-guidance-src) — Google Chrome 团队开源，把最新 Web 平台特性、废弃模式与性能陷阱整理成编码 Agent 可直接读取的结构化指南，帮 Agent 扫掉过时写法；本周暴涨 6,858 星登顶 GitHub 增长榜第二，累计 10,481 星。  
   标签：10K Star / 周增 6858 / Web 最佳实践 / Google 官方 / Agent 指南
+- [Mr.-Ranedeer-AI-Tutor](https://github.com/JushBJJ/Mr.-Ranedeer-AI-Tutor) — A GPT-4 AI Tutor Prompt for customizable personalized learning experiences.  
+  标签：ai / education / gpt-4 / 29.5k Stars
 - [nanochat - Karpathy 出品、100 美元能买到的最好 ChatGPT](https://github.com/karpathy/nanochat) — Andrej Karpathy 从零手写的极简全栈 ChatGPT 实现，可本地训练与推理，被称为「$100 能买到的最好 ChatGPT」，是学习大模型训练最受欢迎的开源教程项目；GitHub 60,779、8,529 fork，MIT 许可。  
   标签：60.8K Star / Karpathy 出品 / 教育项目 / 本地训练 / MIT
+- [netron](https://github.com/lutzroeder/netron) — Visualizer for neural network, deep learning and machine learning models  
+  标签：JavaScript / ai / coreml / deep-learning
 - [Nora AI](https://noratutor.xyz) — 支持视频对话的 AI 家教应用，可根据学生情况制定学习计划。  
   标签：AI 家教 / 视频对话 / LLM
 - [Obsidian Skills - 让 AI Agent 读懂你的知识库](https://github.com/obsidianmd/obsidian-skills) — Obsidian 官方出品的 Agent Skills，教 AI 助手原生使用 Obsidian 与 Markdown、Bases、JSON Canvas 等开放格式，让笔记库变成可被 Agent 读写的结构化知识；GitHub 53,961 星，官方维护持续更新。  
   标签：54K 星 / Obsidian 官方 / 知识管理 / PKM / 开源
+- [onnx](https://github.com/onnx/onnx) — Open standard for machine learning interoperability  
+  标签：Python / ai / artificial-intelligence / deep-learning
 - [Open Vibe - Wasp 团队开源的「AI 导师」](https://openvibe.sh) — Wasp 团队开源的「AI 导师」：把 Claude Code / Codex / Cursor 等 Agent 变成边建边教的生产级 SaaS 教练，配套 Open SaaS 模板与交互式架构图解，100% 免费、MIT 协议。Product Hunt 当日 #2（2026-05-12），专治「不懂也能发布」的 Vibe Coding 踩坑症。  
   标签：开源 / PH 当日 #2 / AI 导师 / MIT
+- [OpenCat-Quadruped-Robot](https://github.com/PetoiCamp/OpenCat-Quadruped-Robot) — An open source quadruped robot pet framework for developing Boston Dynamics-style four-legged robots that are perfect for STEM, coding & robotics educ  
+  标签：C++ / ai / arduino / block-coding
 - [OpenEar](https://github.com/ShacharHarshuv/open-ear) — MIT 协议的开源练耳应用，基于 Tone.js 发声，含音程识别、旋律与和声练习。  
   标签：Tone.js / Angular / 练耳
 - [OpenMAIC - 清华出品的多智能体互动课堂](https://github.com/THU-MAIC/OpenMAIC) — 清华大学 MAIC 实验室开源的多智能体互动教学平台，让多个 AI 角色在同一课堂里分工协作、实时互动，把「多智能体」从论文概念变成可玩可教的课堂。开源即登趋势榜，斩获 3.7 万+ Star，是 AI + 教育方向的现象级项目。  
   标签：37K Star / 多智能体 / AI 教育 / 清华开源
+- [OpenPrompt](https://github.com/thunlp/OpenPrompt) — An Open-Source Framework for Prompt-Learning.  
+  标签：Python / ai / deep-learning / natural-language-processing
 - [Paper Orchestra - 谷歌多智能体自动写论文框架](https://github.com/google-research/paper-orchestra) — Google Research 开源的多智能体框架，把 AI 研究论文的写作流程拆给多个 Agent 分工协作自动完成。GitHub 2,800+ Star（API 实测 2,831），2026-11 GitHub Trending 科研工具新秀，是「多 Agent 协作搞定复杂知识工作」的示范项目。  
   标签：2.8千 Star / 谷歌研究 / 多智能体 / 论文写作 / 开源
 - [Paradigm 自适应学习路径](https://paradigm.study) — 大学一年级学生 Scott Fan 自 2023 年起独立打磨的个人 AI 导师：把任意学习目标拆成随进度动态调整的自适应路径（对话、编码沙箱、桌面环境随时切换）。2026-07-16 登上 Product Hunt 当日 #1，斩获 689 upvotes 与 130+ 评论，被用户盛赞"真正因材施教的 AI 导师"。  
   标签：自适应学习 / PH 当日 #1 / 689 upvotes
 - [PocketChef 口袋厨神 - 拍视频或冰箱就能生成菜谱的 AI 厨神](https://pocketchef.zhiheschool.com/) — 高中生唐嘉豪用 AI 开发的厨房助手：拍一段做菜视频或冰箱照片，AI 自动生成可执行的菜谱与步骤，App Store 评分 4.9，是「中学生 vibe coding 改变生活」的代表作。  
   标签：App Store 4.9 / AI 菜谱 / 中学生开发 / 拍照生成 / 厨房助手
+- [Production-Level-Deep-Learning](https://github.com/alirezadir/Production-Level-Deep-Learning) — A guideline for building practical production-level deep learning systems to be deployed in real world applications.  
+  标签：ai / artificial-intelligence / deep-learning / 4.7k Stars
+- [pwnagotchi](https://github.com/evilsocket/pwnagotchi) — (⌐■_■) - Deep Reinforcement Learning instrumenting bettercap for WiFi pwning.  
+  标签：Python / ai / bettercap / deep-learning
+- [pybroker](https://github.com/edtechre/pybroker) — Algorithmic Trading in Python with Machine Learning  
+  标签：Python / ai / algorithmic-trading / algotrading
+- [reflexion](https://github.com/noahshinn/reflexion) — [NeurIPS 2023] Reflexion: Language Agents with Verbal Reinforcement Learning  
+  标签：Python / ai / artificial-intelligence / llm
+- [rl](https://github.com/pytorch/rl) — A modular, primitive-first, python-first PyTorch library for Reinforcement Learning.  
+  标签：Python / ai / control / decision-making
+- [rlcard](https://github.com/datamllab/rlcard) — Reinforcement Learning / AI Bots in Card (Poker) Games - Blackjack, Leduc, Texas, DouDizhu, Mahjong, UNO.  
+  标签：Python / ai / blackjack / card-game
+- [RuVector](https://github.com/ruvnet/RuVector) — RuVector provides High Performance, Real-Time decisions and agent memory , Self-Learning Ai, Vector GNN DB built in Rust.  
+  标签：Rust / ai / ai-ocr / attention-mechanism
 - [Scientific Agent Skills - 把 AI 变成能干活的科研搭子](https://k-dense.ai) — 给任意支持 Agent Skills 标准的 AI 装上 165 套验证过的科研技能：癌症基因组、分子动力学、药物靶点结合、RNA velocity、时序预测，外挂 78+ 科学数据库；官方称全球 19 万+ 科研人员在用，GitHub 4.1 万 star，兼容 Cursor、Claude Code、Codex。  
   标签：科研自动化 / 生物医药 / 数据库 / 开源
+- [sktime](https://github.com/sktime/sktime) — A unified framework for machine learning with time series  
+  标签：Python / ai / anomaly-detection / changepoint-detection
 - [SoundGate - 实时反馈的 AI 吉他导师](https://soundgate.ai) — 会「听」你弹奏的 AI 吉他陪练：零延迟音高检测、互动指板实时纠错，内置 AI 导师定制练习计划；Product Hunt 当日榜 #2（441+ 票），已上架 App Store（iPhone / iPad / Mac）。  
   标签：PH #2 / 441+ 票 / 实时纠错 / App Store
 - [Stories of Life](https://stories-of-life.vercel.app) — 根据孩子当下情绪生成个性化睡前故事的 Web 应用。  
   标签：儿童故事 / AIGC / LLM
 - [StudentOS](https://student-os.net) — 面向学生的 AI 学习平台，整合笔记、测验与学习计划管理功能。  
   标签：笔记 / 测验 / 学习计划
+- [SynapseML](https://github.com/microsoft/SynapseML) — Simple and Distributed Machine Learning Python Library porting ML algorithms for Spark  
+  标签：Scala / ai / apache-spark / azure
 - [Teachoo - 一步步引导你解题的 AI 导师](https://www.teachoo.com) — 由 iAsk.ai（累计近 10 亿次搜索）团队打造的免费 AI 导师：拍照或输入题目，用追问与提示一步步引导你真正理解解题过程，而非直接给答案。Product Hunt 当日榜（268 票），覆盖 K12 到考证全学科。  
   标签：Product Hunt 268 / 免费 AI 导师 / iAsk.ai 团队
+- [tensorwatch](https://github.com/microsoft/tensorwatch) — Debugging, monitoring and visualization for Python Machine Learning and Data Science  
+  标签：Jupyter Notebook / ai / data-science / debug
 - [TonicSense](https://tonicsense.com) — 用 Next.js 与 Tone.js 打造的在线练耳 Web 应用，专注音准与相对音感的日常训练。  
   标签：Next.js / Tone.js / Web 应用
 - [vibe-vibe 开源教程](https://github.com/datawhalechina/vibe-vibe) — Datawhale 推出的系统化 Vibe Coding 中文开源教程，讲解从写代码到对话式创作的路径。  
@@ -1516,7 +1870,7 @@
 
 <a id="cat-设计创意" name="cat-设计创意"></a>
 
-### 设计创意（94）
+### 设计创意（107）
 
 - [归藏 PPT Skill - AI 生成专业级网页 PPT](https://github.com/op7418/guizang-ppt-skill) — 歸藏开源的 AI 编码 Agent 技能包，把 PPT 生成做成版式工程（电子杂志风 + 瑞士国际主义风），25 天破万 Star、GitHub 已超 2.3 万 Star，AGPL 协议。  
   标签：开源 / AI PPT / 版式工程 / 2.3万 Star
@@ -1530,6 +1884,8 @@
   标签：AI UI 设计 / $9.5K MRR / MCP / 独立开发
 - [Airtable Poster Generator](https://github.com/harshitjuneja/airtable-poster-generator-block) — 带富画布编辑器的海报生成 Airtable 扩展，面向品牌营销人员的即时出图工具。  
   标签：Airtable / 画布编辑 / 海报
+- [AppAgent](https://github.com/TencentQQGYLab/AppAgent) — AppAgent: Multimodal Agents as Smartphone Users, an LLM-based multimodal agent framework designed to operate smartphone apps.  
+  标签：Python / agent / chatgpt / generative-ai
 - [Apple Design Skill - 给编码 Agent 的 Apple HIG 设计审查官](https://github.com/dickwu/apple-design-skill) — 把 Apple 人机界面指南（123 个官方页面）做成可被 Claude Code / Cursor / Codex 加载的设计审查技能，覆盖 Flutter、Tauri、Electron、React Native 等跨平台框架，能从截图和源码两个维度检查无障碍、暗色模式、Liquid Glass、Apple Pay 等规范并给出逐条修复建议；GitHub 约 6.1K Star、单日 +800+，是「让 AI 生成界面不再千篇一律」的当红设计技能包。  
   标签：6.1K Star / Apple HIG / 设计审查 / Trending
 - [Archify - 把想法/代码变成交互式架构图](https://tt-a1i.github.io/archify/) — tt-a1i 开源的 Agent 技能：一句指令把想法、计划或代码库渲染成精美交互式架构图，支持 Claude Code、Codex 等主流编码 Agent；GitHub 7.8 万+ Star、GitHub Trending 周榜前三，是「架构即编译产物」的现象级代表。  
@@ -1546,6 +1902,8 @@
   标签：17590 Star / Claude视频 / 提示词合集 / 开源
 - [awesome-design-md - 让 AI 生成品牌级 UI 的设计系统库](https://github.com/VoltAgent/awesome-design-md) — VoltAgent 出品的开源神库：收集 Claude、Stripe、Nike、Tesla 等真实网站的 DESIGN.md 设计系统文档，丢进项目即可让编码智能体生成贴合品牌视觉的 UI；GitHub 12.3 万，是 vibe coding 时代最热门的 AI 辅助设计资源之一。  
   标签：12.3万 / 开源 / 设计系统 / AI 辅助设计
+- [awesome-gpt-image-2-API-Prompts](https://github.com/Evolink-AI/awesome-gpt-image-2-API-Prompts) — GPT-Image-2 API and Prompts  
+  标签：Python / ai-art / api / awesome-list
 - [Canva AI](https://www.canva.com/) — 全球最受欢迎的在线设计平台，AI 助手可一键生成海报、Logo、视频与品牌物料，月生成 20 亿+ 设计。  
   标签：AI设计 / 海报 / Logo / 20亿/月
 - [ChatCut Desktop - 人和 AI Agent 同一条时间线剪视频](https://chatcut.io) — 本地优先的 AI 视频编辑器：接上你自己的 GPT / Codex / Claude 订阅，用自然语言在可编辑时间线上指挥 Agent 粗剪、生成 B-roll、字幕与配乐，导出 XML 到 Pr / DaVinci / CapCut。Product Hunt 日榜第 4（约 287 票）。  
@@ -1562,6 +1920,8 @@
   标签：v0 / 动画 / React
 - [CreatiPoster](https://github.com/graphic-design-ai/creatiposter) — 开源 AI 平面设计系统，支持多层可编辑构图，可程序化生成具有商业观感的设计作品。  
   标签：平面设计 / AI 排版 / 开源
+- [cursor-talk-to-figma-mcp](https://github.com/grab/cursor-talk-to-figma-mcp) — TalkToFigma: MCP integration between AI Agent (Cursor, Claude Code, Codex) and Figma, allowing Agentic AI to communicate with Figma for reading design  
+  标签：JavaScript / agent / agentic / agentic-ai
 - [Diagram Design - 29 种编辑级 HTML/SVG 图表](https://github.com/cathrynlavery/diagram-design) — Cathryn Lavery 开源的 29 种编辑级图表方案，全部自包含 HTML/SVG，可直接进版本库、进 PR、进文档流水线。GitHub 2.6 万+ Star，单周暴涨 1.3 万 Star 力压多数 AI 项目，证明「成品资产」依然最能打。  
   标签：GitHub 2.6万 / HTML/SVG / 编辑级图表 / Trending #2
 - [DualShot Recorder - 一次拍摄双画幅](https://ddjrproductions.com/dualshotrecorder) — 洛杉矶创作者 Derrick Downey Jr（社媒粉丝 100 万+）用 Claude 全程 vibe coding 打造：一次录制同时保存竖屏 + 横屏视频，解决创作者反复重拍痛点。上线 12 小时登顶 App Store 付费榜第 1、蝉联 8 天，4.7 星（1,000+ 评分），支持 4K / Apple Log / 防抖。  
@@ -1576,6 +1936,8 @@
   标签：$78K MRR / 500K+ 用户 / 4.7 星 / 非程序员
 - [Flowstep 1.0 - AI 设计工程师](https://flowstep.ai) — 面向开发者的 AI 设计工程师，在无限画布上用提示词生成可编辑 UI，一键导出生产级 React、TypeScript、Tailwind 代码或经 MCP 接入 Agent；Product Hunt 当日 #3（307 upvotes），由知名 hunter Ben Lang 推荐。  
   标签：AI 设计 / 设计到代码 / Product Hunt #3 / React/Tailwind
+- [forge-neo-remi](https://github.com/beautifulrem/forge-neo-remi) — A faster, Gradio-free AI image workbench built on Forge Neo with broader model support.  
+  标签：Python / anima / anime / controlnet
 - [Forma - 给 AI Agent 用的 1.2MB 纯 Rust 3D 建模引擎](https://github.com/wrong-nebula/forma) — 用纯 Rust 重写 headless Blender 的 3D B-rep 建模引擎，冷启动导出比 bpy 快 77-89 倍、体积缩小约 530 倍，任务成功率从 79% 提到 95-100%；提供 CLI / WASM / MCP 四种接入方式，被 GitHub 十二月趋势榜列为当日涨星黑马（约 7.4K Star、单日 +3,000+），一句话就能让编码 Agent 造出可打印的实体零件。  
   标签：7.4K Star / 单日+3000 / Rust 3D引擎 / MCP
 - [Framer - AI 网站设计](https://www.framer.com/) — 面向设计师的 AI 建站工具，用自然语言生成可发布的高品质网站，设计即上线，深受独立开发者与工作室喜爱。  
@@ -1600,16 +1962,24 @@
   标签：UI设计 / Google / 原型 / 品牌视觉
 - [Hallmark - 反 AI 味设计技能](https://github.com/Nutlope/hallmark) — Nutlope（PI、RoomGPT 作者）开源的反 AI-slop 设计技能，给 Claude Code / Cursor / Codex 一套手工主题 + 浏览器 lint 流水线。GitHub 4.9 万+ Star，让 AI 写出的前端不再「千站一面」。  
   标签：4.9万 / 反 AI 味 / 设计主题 / Nutlope
+- [haystack](https://github.com/deepset-ai/haystack) — Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflow  
+  标签：Python / agent-framework / agentic-ai / agentic-rag
 - [HyperFrames - 写 HTML 渲染视频](https://github.com/heygen-com/hyperframes) — HeyGen 开源的「为 Agent 而生」视频渲染框架：用 HTML/CSS 描述画面、自动渲染成高清视频，内置 GSAP / Puppeteer / FFmpeg；GitHub 5.7 万+ Star、GitHub Trending 周榜，把网页直接变成可投放的视频资产。  
   标签：5.7万 Star / HTML 转视频 / HeyGen
 - [Impeccable - 给 Coding Agent 的设计语言](https://github.com/pbakaus/impeccable) — Paul Bakaus（jQuery UI 作者）开源的「给编码 Agent 的设计词汇表」：24 条命令 + 62 条确定性规则，专治 AI 生成的「紫蓝渐变、灰字、嵌套卡片」AI 味。GitHub 10.4 万+ Star，登顶 GitHub Trending，被 HeyGen、tldraw 等团队采用。  
   标签：10.4万 / 设计词汇表 / 反 AI 味 / Paul Bakaus
 - [Infinite Slop - AI 生成的无限直播频道](https://infiniteslop.ai/) — Pieter Levels（@levelsio）与 fal.ai 联手打造的 AI 生成式直播频道：数十条频道 7×24 小时不间断播放由模型实时生成的荒诞短视频（僵尸、柴犬、哥特少女……）。2026-08-30 上线首日吸引约 37,000 名观众，把“AI 内容工厂”做成了一场公共实验。  
   标签：PH 热议 / 37K 观众/首日 / AI 直播 / @levelsio
+- [inkloom](https://github.com/Inkloom-art/inkloom) — Specialised AI models for logo design — a brand-analysis model turns a business into constraints, typography and symbol models construct the mark, and  
+  标签：TypeScript / brand-identity / cloudflare-workers / design-systems
+- [instill-core](https://github.com/instill-ai/instill-core) — Instill Core is a full-stack AI infrastructure tool for data, model and pipeline orchestration, designed to streamline every aspect of building versat  
+  标签：Python / ai / api / cli
 - [Jockey by TwelveLabs - 看懂整个视频库](https://www.twelvelabs.io/) — TwelveLabs 出品的视频智能 Agent：用自然语言搜索、整理整个视频库，识别人物、瞬间与情绪，可导入社媒链接拼接 MP4、生成可分享片段；支持 Claude / ChatGPT 与 API/SDK。Product Hunt 当日榜 #1（420+ 票）。  
   标签：PH #1 / 420+票 / 视频智能 / AI Agent
 - [Kokonut UI - 给 AI 应用用的开源 React 组件库](https://kokonutui.com) — Product Hunt 2026-11-14 榜单热门（99 票）、2,359；116 个开箱即用的 AI 组件（AI 输入框 / 结账 / 订单追踪等），Vercel OSS 支持、shadcn/ui 作者本人转发，一条命令或一句 prompt 即可安装。  
   标签：2.3K Star / 116 个组件 / Vercel OSS / MCP 安装 / PH 热榜
+- [krita-ai-diffusion](https://github.com/Acly/krita-ai-diffusion) — Streamlined interface for generating images with AI in Krita. Inpaint and outpaint with optional text prompt, no tweaking required.  
+  标签：Python / generative-ai / krita-plugin / stable-diffusion
 - [Lemo-Opuscar - 99 种电影风格，让编码 Agent 用代码拍片](https://lemomo-ai.github.io/lemo-opuscar/) — 给编码 Agent 的 99 种电影/画面风格工具箱：选一种风格、讲一个故事，Claude Code 就用 canvas/WebGL 逐帧写出整部短片（自配乐、旁白、混音），不用视频生成模型也不用素材库；GitHub 22,820 星（2026-11-30 实测），单日涨约 2,935 星，是 code-native 影像创作的新范式。  
   标签：22.8K 星 / 99种电影风格 / 代码拍片 / Claude Code / 开源
 - [Liquid Glass - 用 WebGPU 折射做React玻璃拟态控件](https://github.com/bilalgursen/liquid-glass) — 开源 React 玻璃拟态控件库：每个按钮、开关、滑块都是真实折射的 WebGPU 玻璃材质，把苹果式液态玻璃设计带进 Web。GitHub 权威 Star 数 2,506（2026-12-07 实测），单日新增约 894 星，冲上 Git of Anton 前端设计榜。  
@@ -1622,6 +1992,8 @@
   标签：9.3k+ star / Material 3 / 原型转提示词
 - [MagicOS by Magic Patterns - 无限画布上的 AI 设计协作工作台](https://magicpatterns.com) — Magic Patterns 团队新作，被称为「Claude Design 替代品」：高质量设计 Agent + 无限画布，可并排探索多方案、接 Claude Code/Cursor/Codex 在设计与代码间来回切换，团队已完成 Series A 融资（Standard Capital 领投、YC 背景）。Product Hunt 2026 第 50 周周榜 #13（278 票）。  
   标签：PH周榜#13 / 278票 / Series A / AI设计
+- [mmagic](https://github.com/open-mmlab/mmagic) — OpenMMLab Multimodal Advanced, Generative, and Intelligent Creation Toolbox. Unlock the magic : Generative-AI (AIGC), easy-to-use APIs, awsome model z  
+  标签：Jupyter Notebook / aigc / computer-vision / deep-learning
 - [MoneyPrinterTurbo - AI 一键生成短视频](https://github.com/harry0703/MoneyPrinterTurbo) — 利用 AI 大模型与自动化工作流，输入主题或关键词即可一键生成高清短视频。GitHub 11.8 万+ Star，长期位居 GitHub Trending，是 AI 短视频生成领域的人气标杆。  
   标签：短视频 / AI 生成 / 自动化 / 内容创作
 - [MOVO AI - 对话式长视频创作 Agent](https://movoai.pro/) — Product Hunt 2026-10-23 当日榜 #2（295 票）：全球首款移动端长视频 Agent，用一段对话把想法变成 120 秒以上的成片，跨镜头保持角色与场景一致；官网称已获 10,000+ 创作者使用。  
@@ -1662,6 +2034,8 @@
   标签：5.2万 Star / 动画组件 / shadcn CLI / UI 设计 / 开源
 - [ReelMimic - 给参考视频一键复刻同款风格](https://github.com/edenfunf/reelmimic) — GitHub 1.7k+ Star 的本地 AI 视频工具：丢入一段参考视频 + 一句话，自动拆解镜头节奏/转场/配色，由最多 6 个 Agent 并行生成、各自审查，输出同风格全新 2D 动画（水彩/像素/动漫等 7 种画风）。2026-09 上线即登 GitHub Trending。  
   标签：1.7k Star / AI 视频 / 风格复刻
+- [remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks) — Remove visible and invisible AI watermarks from images and video, clean supported audio watermarks, and strip AI provenance metadata. Python library,  
+  标签：Python / agent-skill / ai-watermark / audio-watermarking
 - [Revid - AI 短视频生成](https://www.revid.ai/) — AI 短视频生成平台，输入文案/链接一键产出 TikTok/Reels 风格视频；创始人披露 MRR 约 $600K、14,258+ 创作者、月发 30K+ 视频、月渲染 100K+，是 vibe coding 做内容的高人气爆款。  
   标签：~$600K MRR / 14K+ 创作者 / AI 视频 / 短视频
 - [roomGPT](https://github.com/nutlope/roomgpt) — 上传房间照片即可生成多种装修风格的梦想房间效果图，是 Interior.AI 的知名开源复刻。  
@@ -1670,6 +2044,8 @@
   标签：3900 Star / MIT 开源 / AI 视频 / 3D 资产 / Agent Skills
 - [Screen Studio 4.0 - 像改文字一样剪辑录屏](https://screen.studio/) — Mac 上口碑爆棚的屏幕录制工具，自动完成缩放、运镜、音效与构图；4.0 带来玻璃放大镜、按转录文本剪辑、摄像头抠图、自动隐藏敏感信息、ProRes 与 4 倍速导出；2026-11-01 登上 Product Hunt 当日榜第 1（400+ 票）。  
   标签：PH 日榜#1 / 400+ 票 / 录屏工具 / 文本剪辑 / ProRes
+- [Seedance-3-API](https://github.com/Anil-matcha/Seedance-3-API) — Seedance 3.0 API (Seedance 3 API) Python SDK & developer guide: Seedance 3.0 text-to-video, image-to-video, API key, Spicy — via MuAPI  
+  标签：ai-video / ai-video-generation / bytedance / 2.2k Stars
 - [Simple Logo Generator](https://creecros.github.io/simple_logo_gen) — 浏览器端轻量工具，快速制作网站图标和简单 Logo，源码开放。  
   标签：Canvas / 图标 / 纯前端
 - [Spira AI - 全天候自主运营的 AI 网红](https://tryspira.ai) — Product Hunt #1 Product of the Day（多次登顶）；公开上线前已累积 10M+ 曝光，由 Creatify AI / TikTok / CapCut / Meta 背景团队打造，AI 网红 24/7 抓热点、用你的声音创作并跨 TikTok/Instagram/X 发布。  
@@ -1680,6 +2056,8 @@
   标签：1万 Star / 谷歌官方 / Agent Skills / 设计到代码 / MCP
 - [SurgePix - 能逐层编辑的 AI 视觉工作台](https://surgepix.ai/) — Product Hunt 2026-10-26 当日榜 #2（252 票）：AI 视觉创作平台，生成图像 / 幻灯片 / 海报后可逐层编辑、智能抠图换字、保持品牌一致；并提供开源 Agent Skills，让 Claude Code、Cursor 在终端直接出图改图。  
   标签：PH #2 / 252 票 / 图层编辑 / Agent 技能
+- [synthetic-data-generator](https://github.com/hitsz-ids/synthetic-data-generator) — SDG is a specialized framework designed to generate high-quality structured tabular data.  
+  标签：Python / agent / data-generator / deep-learning
 - [Tamamon - 随你写代码而成长的桌面宠物](https://tamamons.com/) — 独立开发者用 Claude Code 打造的 macOS / Windows 桌面宠物：读取本地 Claude Code 使用量，陪你从蛋孵化、成长、进化，20+ 物种可收集、含天气与昼夜反应、纯本地零上传。Product Hunt 2026-07-03 当日榜 #3（311 票），把编码时长变成一只会撒娇的伙伴。  
   标签：PH #3 / 311 票 / Claude Code 宠物 / 纯本地
 - [Taste Skill - 专治 AI 前端「一眼模板味」](https://tasteskill.dev) — 一条命令装进 Cursor、Claude Code、Codex、Gemini CLI、v0、Lovable，让 AI 先读懂行业与受众再动手，v2 内置 14 条硬规则和发版前强制自检，13 套风格技能覆盖极简/野兽派/图生代码/品牌套件；GitHub 8.3 万 star（fork 5,693），MIT 协议。  
@@ -1692,6 +2070,8 @@
   标签：AI 视频 / 产品发布 / PH 登榜 / $3/条
 - [UI/UX Pro Max Skill - 让 AI 写出专业级设计的技能包](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — 为编码 Agent 注入专业设计智能的 Skill：覆盖多平台 UI/UX 设计规范、配色排版、组件模式与落地页/移动端布局，让 Claude Code、Cursor、Codex 生成不再「千篇一律 AI 味」的界面。GitHub 152,417 Star、16,071 Fork，是全站星数最高的设计类 Agent Skill 之一，MIT 开源。  
   标签：152.4K Star / 设计技能包 / AI 生成 UI / MIT / Trending
+- [VAR](https://github.com/FoundationVision/VAR) — [NeurIPS 2024 Best Paper Award][GPT beats diffusion] [scaling laws in visual generation] Official impl. of "Visual Autoregressive Modeling: Scalable I  
+  标签：Jupyter Notebook / auto-regressive-model / autoregressive-models / diffusion-models
 - [Verse Engine by Ctruh - 把 3D 场景变成浏览器可打开的链接](https://verse.ctruh.com/) — 把 Blender、Unity 或 Unreal 里的 3D 场景一键变成浏览器可直接打开的链接，客户不用下载工程或装应用就能自己走一圈，建筑漫游与产品展示少一次格式转换；2026-11 周 Product Hunt 榜第 7（324 票）。  
   标签：PH 周榜#7 / 324 票 / 3D 场景分享 / 浏览器链接 / 建筑漫游
 - [Video-Use - 让 AI 像人一样操作软件剪视频](https://github.com/browser-use/video-use) — browser-use 出品的开源 AI 视频剪辑：用自然语言指挥 Agent 像人一样操作剪辑软件，自动完成素材整理、时间线编辑与导出，把「用代码剪视频」变成现实。GitHub 2.1 万+ Star。  

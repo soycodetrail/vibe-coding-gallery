@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:40:17.458Z",
+  "updatedAt": "2026-12-12T14:47:08.374Z",
   "items": [
     {
       "name": "Todo App - Apple 风格",
@@ -15150,6 +15150,3044 @@
       ],
       "icon": "",
       "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "cc-switch",
+      "desc": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+      "url": "https://github.com/farion1231/cc-switch",
+      "category": "AI 工具",
+      "tags": [
+        "Rust",
+        "ai-tools",
+        "claude-code",
+        "codex"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "paperclip",
+      "desc": "The open-source app everyone uses to manage agents at work",
+      "url": "https://github.com/paperclipai/paperclip",
+      "category": "AI 工具",
+      "tags": [
+        "TypeScript",
+        "acpx",
+        "agent-orchestration",
+        "agent-skills"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "private-gpt",
+      "desc": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible infer",
+      "url": "https://github.com/zylon-ai/private-gpt",
+      "category": "AI 工具",
+      "tags": [
+        "Python",
+        "ai",
+        "ai-tools",
+        "on-premise"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "prompt-optimizer",
+      "desc": "An AI prompt optimizer for writing better prompts and getting better AI results.",
+      "url": "https://github.com/linshenkx/prompt-optimizer",
+      "category": "AI 工具",
+      "tags": [
+        "TypeScript",
+        "ai-prompts",
+        "ai-tools",
+        "llm"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "ai-website-cloner-template",
+      "desc": "Clone any website with one command using AI coding agents",
+      "url": "https://github.com/JCodesMore/ai-website-cloner-template",
+      "category": "AI 工具",
+      "tags": [
+        "TypeScript",
+        "ai",
+        "ai-agents",
+        "ai-tools"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "medusa",
+      "desc": "The world's most flexible commerce platform for agents and developers",
+      "url": "https://github.com/medusajs/medusa",
+      "category": "AI 工具",
+      "tags": [
+        "TypeScript",
+        "ai-coding",
+        "ai-tools",
+        "commerce"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "openclaude",
+      "desc": "runs anywhere. uses anything",
+      "url": "https://github.com/Twigpine/openclaude",
+      "category": "AI 工具",
+      "tags": [
+        "TypeScript",
+        "ai",
+        "ai-agent",
+        "ai-tools"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "OpenCLI",
+      "desc": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser pri",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "category": "AI 工具",
+      "tags": [
+        "JavaScript",
+        "agent-browser",
+        "ai-agent",
+        "ai-agents"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "moli",
+      "desc": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
+      "url": "https://github.com/lexmount/moli",
+      "category": "AI 工具",
+      "tags": [
+        "Rust",
+        "ai-agents",
+        "ai-tools",
+        "browser"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "awesome-ai-engineering",
+      "desc": "A curated collection of AI engineering resources, roadmaps, tools, and projects covering LLMs, RAG, AI Agents, MCP, fine-tuning, evaluations, and prod",
+      "url": "https://github.com/dipakkr/awesome-ai-engineering",
+      "category": "AI 工具",
+      "tags": [
+        "agentic-ai",
+        "ai-agents",
+        "ai-engineering",
+        "22.7k Stars"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "Auto-claude-code-research-in-sleep",
+      "desc": "ARIS (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment",
+      "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+      "category": "AI 工具",
+      "tags": [
+        "Python",
+        "ai-research",
+        "ai-tools",
+        "aris"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "opencodex",
+      "desc": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude C",
+      "url": "https://github.com/lidge-jun/opencodex",
+      "category": "AI 工具",
+      "tags": [
+        "TypeScript",
+        "ai-gateway",
+        "ai-tools",
+        "anthropic"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "Skill_Seekers",
+      "desc": "Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection",
+      "url": "https://github.com/yusufkaraaslan/Skill_Seekers",
+      "category": "AI 工具",
+      "tags": [
+        "Python",
+        "ai-tools",
+        "ast-parser",
+        "automation"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "ccstatusline",
+      "desc": "Beautiful highly customizable statusline for Claude Code CLI with powerline support, themes, and more.",
+      "url": "https://github.com/sirmalloc/ccstatusline",
+      "category": "AI 工具",
+      "tags": [
+        "TypeScript",
+        "ai-tools",
+        "claude-code",
+        "cli"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "munder-difflin",
+      "desc": "Coolest app to use agents. A local, multi provider and open source grok bot alternative. Build custom worlds for your claude code and codex like agent",
+      "url": "https://github.com/HarnessMD/munder-difflin",
+      "category": "AI 工具",
+      "tags": [
+        "JavaScript",
+        "agent-harness",
+        "agent-orchestration",
+        "agent-team"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "ChatGPT-Shortcut",
+      "desc": "Stop writing prompts from scratch — a searchable prompt library for ChatGPT, Claude, Gemini and Cursor · Русский 한국어 العربية हिन्दी ไทย ｜ 别再从头写提示词：现成的",
+      "url": "https://github.com/rockbenben/ChatGPT-Shortcut",
+      "category": "AI 工具",
+      "tags": [
+        "TypeScript",
+        "ai-prompt",
+        "ai-prompts",
+        "ai-tools"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "modly",
+      "desc": "Desktop app to generate 3D models from images or prompt using local AI — runs entirely on your GPU",
+      "url": "https://github.com/lightningpixel/modly",
+      "category": "AI 工具",
+      "tags": [
+        "TypeScript",
+        "3d",
+        "ai-local",
+        "ai-tools"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "API-mega-list",
+      "desc": "This GitHub repo is a powerhouse collection of APIs you can start using immediately to build everything from simple automations to full-scale applicat",
+      "url": "https://github.com/cporter202/API-mega-list",
+      "category": "AI 工具",
+      "tags": [
+        "JavaScript",
+        "ai-tools",
+        "api",
+        "api-collection"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "go-stock",
+      "desc": "AI赋能股票分析：AI加持的股票分析/选股工具。股票行情获取，AI热点资讯分析，AI资金/财务分析，涨跌报警推送。支持A股，港股，美股。支持市场整体/个股情绪分析，AI辅助选股等。数据全部保留在本地。支持DeepSeek，OpenAI， Ollama，LMStudio，AnythingLLM，硅基流",
+      "url": "https://github.com/ArvinLovegood/go-stock",
+      "category": "AI 工具",
+      "tags": [
+        "Go",
+        "ai-tools",
+        "deepseek",
+        "golang"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "steel-browser",
+      "desc": "Open Source Browser API for AI Agents & Apps. Steel Browser is a batteries-included browser sandbox that lets you automate the web without worrying ab",
+      "url": "https://github.com/steel-dev/steel-browser",
+      "category": "AI 工具",
+      "tags": [
+        "TypeScript",
+        "ai",
+        "ai-agents",
+        "ai-tools"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "awesome-ai-tools",
+      "desc": "A curated list of Artificial Intelligence Top Tools",
+      "url": "https://github.com/mahseema/awesome-ai-tools",
+      "category": "AI 工具",
+      "tags": [
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "6.7k Stars"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "FunClip",
+      "desc": "FunASR-powered video transcription, subtitle generation, and LLM-assisted clipping tool with a local Gradio UI.",
+      "url": "https://github.com/modelscope/FunClip",
+      "category": "AI 工具",
+      "tags": [
+        "Python",
+        "ai-tools",
+        "ai-video-editing",
+        "asr"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "oh-my-hermes",
+      "desc": "The agentic coding framework built for hermes agent",
+      "url": "https://github.com/rlaope/oh-my-hermes",
+      "category": "AI 工具",
+      "tags": [
+        "Python",
+        "agent",
+        "ai",
+        "ai-agent"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "Awesome-AITools",
+      "desc": "This repo collects awesome AI tools. Welcome everyone to recommend more awesome AI tools together!",
+      "url": "https://github.com/ikaijua/Awesome-AITools",
+      "category": "AI 工具",
+      "tags": [
+        "Python",
+        "agent-skills",
+        "agents",
+        "ai"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "awesome-hermes-agent",
+      "desc": "Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides for Nous Research's open-source Hermes Agent.",
+      "url": "https://github.com/0xNyk/awesome-hermes-agent",
+      "category": "AI 工具",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "ai-tools",
+        "6.2k Stars"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "react-email-editor",
+      "desc": "Drag-n-Drop Email Editor Component for React.js",
+      "url": "https://github.com/unlayer/react-email-editor",
+      "category": "AI 工具",
+      "tags": [
+        "TypeScript",
+        "ai-assistant",
+        "ai-email",
+        "ai-email-assistant"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "poster-design",
+      "desc": "迅排设计 - 图片编辑器、AI 在线海报设计，仿稿定设计，适用于多种场景：海报生成、电商产品图、文章长图、视频/公众号封面等。A beautiful online image designer, suitable for various scenarios like generate posters",
+      "url": "https://github.com/palxiao/poster-design",
+      "category": "AI 工具",
+      "tags": [
+        "Vue",
+        "ai",
+        "ai-tools",
+        "canvas"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "CopilotKit",
+      "desc": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more. Makers of the AG-UI Protocol",
+      "url": "https://github.com/CopilotKit/CopilotKit",
+      "category": "Agent",
+      "tags": [
+        "TypeScript",
+        "agent",
+        "agent-native",
+        "agentic-ai"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "QwenPaw",
+      "desc": "Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabiliti",
+      "url": "https://github.com/agentscope-ai/QwenPaw",
+      "category": "Agent",
+      "tags": [
+        "Python",
+        "agent",
+        "agent-harness",
+        "agentscope"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "cua",
+      "desc": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+      "url": "https://github.com/trycua/cua",
+      "category": "Agent",
+      "tags": [
+        "Rust",
+        "agent",
+        "ai-agent",
+        "apple"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "AionUi",
+      "desc": "Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Customize your assistants | Team them up｜Star",
+      "url": "https://github.com/iOfficeAI/AionUi",
+      "category": "Agent",
+      "tags": [
+        "TypeScript",
+        "acp",
+        "agent-team",
+        "ai"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "Jobs_Applier_AI_Agent",
+      "desc": "AIHawk: AI job application bot, automated job search, job hunting, auto-apply to resume-matching jobs while you sleep.",
+      "url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent",
+      "category": "Agent",
+      "tags": [
+        "Python",
+        "agentic-ai",
+        "ai-agent",
+        "ai-automation"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "ego-lite",
+      "desc": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude",
+      "url": "https://github.com/citrolabs/ego-lite",
+      "category": "Agent",
+      "tags": [
+        "JavaScript",
+        "agent-skills",
+        "ai-agent",
+        "automation"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "learn-harness-engineering",
+      "desc": "Harness engineering beginner tutorial, from 0 to 1",
+      "url": "https://github.com/walkinglabs/learn-harness-engineering",
+      "category": "Agent",
+      "tags": [
+        "TypeScript",
+        "agent",
+        "agentic",
+        "agentic-ai"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "distilly",
+      "desc": "Distilly — Distill how they think into reusable Skills for any Agent or Bot. Formerly Colleague Skill（原同事 Skill）.",
+      "url": "https://github.com/titanwings/distilly",
+      "category": "Agent",
+      "tags": [
+        "Python",
+        "agent-skills",
+        "agentic-ai",
+        "ai-agent"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "activepieces",
+      "desc": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs fo",
+      "url": "https://github.com/activepieces/activepieces",
+      "category": "Agent",
+      "tags": [
+        "TypeScript",
+        "ai-agent",
+        "ai-agent-tools",
+        "ai-agents"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "openwork",
+      "desc": "The open-source alternative to Claude Cowork (powered by opencode)",
+      "url": "https://github.com/different-ai/openwork",
+      "category": "Agent",
+      "tags": [
+        "TypeScript",
+        "ai-agent",
+        "ai-agents",
+        "claude-cowork"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "jcode",
+      "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "url": "https://github.com/1jehuang/jcode",
+      "category": "Agent",
+      "tags": [
+        "Rust",
+        "ai",
+        "ai-agent",
+        "ai-coding-agent"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "n8n",
+      "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "url": "https://github.com/n8n-io/n8n",
+      "category": "Agent",
+      "tags": [
+        "TypeScript",
+        "ai",
+        "apis",
+        "automation"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "worldmonitor",
+      "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and countr",
+      "url": "https://github.com/koala73/worldmonitor",
+      "category": "Agent",
+      "tags": [
+        "TypeScript",
+        "agent",
+        "ai",
+        "dashboard"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "TrendRadar",
+      "desc": "AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts. 告别信息过载，你的 AI 舆情监控助手与热点筛选工具！聚合多平台热点 + RS",
+      "url": "https://github.com/sansan0/TrendRadar",
+      "category": "Agent",
+      "tags": [
+        "TypeScript",
+        "ai",
+        "bark",
+        "data-analysis"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "codebase-memory-mcp",
+      "desc": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent int",
+      "url": "https://github.com/DeusData/codebase-memory-mcp",
+      "category": "Agent",
+      "tags": [
+        "C",
+        "aider",
+        "ast",
+        "claude-code"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "reactive-resume",
+      "desc": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out to",
+      "url": "https://github.com/reactive-resume/reactive-resume",
+      "category": "Agent",
+      "tags": [
+        "TypeScript",
+        "agent-skills",
+        "ai",
+        "dsh-plugin"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "next-ai-draw-io",
+      "desc": "Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.",
+      "url": "https://github.com/DayuanJiang/next-ai-draw-io",
+      "category": "Agent",
+      "tags": [
+        "TypeScript",
+        "ai",
+        "architecture-diagram",
+        "claude-code"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "github-mcp-server",
+      "desc": "GitHub's official MCP Server",
+      "url": "https://github.com/github/github-mcp-server",
+      "category": "Agent",
+      "tags": [
+        "Go",
+        "github",
+        "mcp",
+        "mcp-server"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "gpt-researcher",
+      "desc": "An autonomous agent that conducts deep research on any data using any LLM providers",
+      "url": "https://github.com/assafelovic/gpt-researcher",
+      "category": "Agent",
+      "tags": [
+        "Python",
+        "agent",
+        "ai",
+        "automation"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "AiToEarn",
+      "desc": "Let's use AI to Earn!",
+      "url": "https://github.com/yikart/AiToEarn",
+      "category": "Agent",
+      "tags": [
+        "TypeScript",
+        "agent-skills",
+        "auto-publish",
+        "codex-skills"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "editor",
+      "desc": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
+      "url": "https://github.com/pascalorg/editor",
+      "category": "Agent",
+      "tags": [
+        "TypeScript",
+        "3d",
+        "3d-scanning",
+        "aec"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "python-sdk",
+      "desc": "The official Python SDK for Model Context Protocol servers and clients",
+      "url": "https://github.com/modelcontextprotocol/python-sdk",
+      "category": "Agent",
+      "tags": [
+        "Python",
+        "mcp",
+        "mcp-client",
+        "mcp-server"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "n8n-mcp",
+      "desc": "MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance",
+      "url": "https://github.com/czlonkowski/n8n-mcp",
+      "category": "Agent",
+      "tags": [
+        "TypeScript",
+        "mcp",
+        "mcp-server",
+        "n8n"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "MaxKB",
+      "desc": "MaxKB is an open-source platform for building enterprise-grade agents. 强大易用的开源企业级智能体平台。",
+      "url": "https://github.com/1Panel-dev/MaxKB",
+      "category": "Agent",
+      "tags": [
+        "Python",
+        "agent",
+        "agentic-ai",
+        "chatbot"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "Douyin_TikTok_Download_API",
+      "desc": "自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — asy",
+      "url": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
+      "category": "Agent",
+      "tags": [
+        "Python",
+        "crawler",
+        "data-collection",
+        "douyin"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "FunASR",
+      "desc": "Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pipelines, and OpenAI-compatible/",
+      "url": "https://github.com/modelscope/FunASR",
+      "category": "Agent",
+      "tags": [
+        "Python",
+        "asr",
+        "audio",
+        "chinese"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "rocketride-server",
+      "desc": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in",
+      "url": "https://github.com/rocketride-org/rocketride-server",
+      "category": "Agent",
+      "tags": [
+        "Python",
+        "agent-framework",
+        "agent-harness",
+        "agent-orchestration"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "nuclear",
+      "desc": "Streaming music player that finds free music for you",
+      "url": "https://github.com/nukeop/nuclear",
+      "category": "Agent",
+      "tags": [
+        "TypeScript",
+        "desktop-app",
+        "linux",
+        "mac"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "mcp-for-beginners",
+      "desc": "This open-source curriculum introduces the fundamentals of Model Context Protocol (MCP) through real-world, cross-language examples in .NET, Java, Typ",
+      "url": "https://github.com/microsoft/mcp-for-beginners",
+      "category": "Agent",
+      "tags": [
+        "Python",
+        "csharp",
+        "java",
+        "javascript"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "xiaohongshu-mcp",
+      "desc": "MCP for xiaohongshu.com",
+      "url": "https://github.com/xpzouying/xiaohongshu-mcp",
+      "category": "Agent",
+      "tags": [
+        "Go",
+        "mcp",
+        "mcp-server",
+        "xiaohongshu-mcp"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "SurfSense",
+      "desc": "Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg",
+      "url": "https://github.com/MODSetter/SurfSense",
+      "category": "Agent",
+      "tags": [
+        "Python",
+        "air-gapped",
+        "document-ai",
+        "electron"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "trigger.dev",
+      "desc": "Trigger.dev – build and deploy durable AI agents and workflows",
+      "url": "https://github.com/triggerdotdev/trigger.dev",
+      "category": "Agent",
+      "tags": [
+        "TypeScript",
+        "ai",
+        "ai-agent-framework",
+        "ai-agents"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "docker-android",
+      "desc": "Android in docker solution with noVNC supported, video recording, mcp server and AI-agent",
+      "url": "https://github.com/budtmo/docker-android",
+      "category": "Agent",
+      "tags": [
+        "Python",
+        "ai-agent",
+        "android",
+        "android-emulator"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "langchain",
+      "desc": "The agent engineering platform.",
+      "url": "https://github.com/langchain-ai/langchain",
+      "category": "AI办公",
+      "tags": [
+        "Python",
+        "agents",
+        "ai",
+        "ai-agents"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "awesome-llm-apps",
+      "desc": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "category": "AI办公",
+      "tags": [
+        "Python",
+        "agents",
+        "llms",
+        "python"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "PaddleOCR",
+      "desc": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs",
+      "url": "https://github.com/PaddlePaddle/PaddleOCR",
+      "category": "AI办公",
+      "tags": [
+        "Python",
+        "ai4science",
+        "chineseocr",
+        "document-parsing"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "hello-agents",
+      "desc": "《从零开始构建智能体》——从零开始的智能体原理与实践教程",
+      "url": "https://github.com/datawhalechina/hello-agents",
+      "category": "AI办公",
+      "tags": [
+        "Python",
+        "agent",
+        "llm",
+        "rag"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "crawl4ai",
+      "desc": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open sou",
+      "url": "https://github.com/unclecode/crawl4ai",
+      "category": "AI办公",
+      "tags": [
+        "Python",
+        "ai",
+        "ai-agents",
+        "crawl4ai-cloud"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "Prompt-Engineering-Guide",
+      "desc": "Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.",
+      "url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
+      "category": "AI办公",
+      "tags": [
+        "MDX",
+        "agent",
+        "agents",
+        "ai-agents"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "mem0",
+      "desc": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
+      "url": "https://github.com/mem0ai/mem0",
+      "category": "AI办公",
+      "tags": [
+        "Python",
+        "agentic-memory",
+        "agentic-memory-system",
+        "agents"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "serviette",
+      "desc": "A no-code RAG server that keeps answers in sync with your documents. Works with 8 vector databases. Built on Pathway.",
+      "url": "https://github.com/pathwaycom/serviette",
+      "category": "AI办公",
+      "tags": [
+        "Python",
+        "chromadb",
+        "document-qa",
+        "document-search"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "llama_index",
+      "desc": "LlamaIndex is the document processing platform for AI",
+      "url": "https://github.com/run-llama/llama_index",
+      "category": "AI办公",
+      "tags": [
+        "Python",
+        "agents",
+        "application",
+        "data"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "JeecgBoot",
+      "desc": "一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台",
+      "url": "https://github.com/jeecgboot/JeecgBoot",
+      "category": "AI办公",
+      "tags": [
+        "Java",
+        "activiti",
+        "agent",
+        "ai"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "LibreChat",
+      "desc": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Sk",
+      "url": "https://github.com/LibreChat-AI/LibreChat",
+      "category": "AI办公",
+      "tags": [
+        "TypeScript",
+        "agentic-ai",
+        "ai",
+        "ai-agents"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "milvus",
+      "desc": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
+      "url": "https://github.com/milvus-io/milvus",
+      "category": "AI办公",
+      "tags": [
+        "Go",
+        "anns",
+        "cloud-native",
+        "diskann"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "langgraph",
+      "desc": "Build resilient agents.",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "category": "AI办公",
+      "tags": [
+        "Python",
+        "agents",
+        "ai",
+        "ai-agents"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "ai-engineering-hub",
+      "desc": "In-depth tutorials on LLMs, RAGs and real-world AI agent applications.",
+      "url": "https://github.com/patchy631/ai-engineering-hub",
+      "category": "AI办公",
+      "tags": [
+        "Jupyter Notebook",
+        "agents",
+        "ai",
+        "llms"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "LightRAG",
+      "desc": "[EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation",
+      "url": "https://github.com/HKUDS/LightRAG",
+      "category": "AI办公",
+      "tags": [
+        "Python",
+        "docling",
+        "genai",
+        "gpt"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "PageIndex",
+      "desc": "PageIndex: Document Index for Vectorless, Reasoning-based RAG",
+      "url": "https://github.com/VectifyAI/PageIndex",
+      "category": "AI办公",
+      "tags": [
+        "Python",
+        "agentic-ai",
+        "agents",
+        "ai"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "book-to-skill",
+      "desc": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
+      "url": "https://github.com/virgiliojr94/book-to-skill",
+      "category": "AI办公",
+      "tags": [
+        "Python",
+        "agent-skills",
+        "ai-agents",
+        "book-to-skill"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "quivr",
+      "desc": "An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion, hybrid search, alerts, and plugins for form",
+      "url": "https://github.com/The-Vibe-Company/quivr",
+      "category": "AI办公",
+      "tags": [
+        "Go",
+        "ai",
+        "api",
+        "chatbot"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "Langchain-Chatchat",
+      "desc": "Langchain-Chatchat（原Langchain-ChatGLM）基于 Langchain 与 ChatGLM, Qwen 与 Llama 等语言模型的 RAG 与 Agent 应用 | Langchain-Chatchat (formerly langchain-ChatGLM), lo",
+      "url": "https://github.com/chatchat-space/Langchain-Chatchat",
+      "category": "AI办公",
+      "tags": [
+        "Python",
+        "chatbot",
+        "chatchat",
+        "chatglm"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "Vane",
+      "desc": "Vane is an AI-powered answering engine.",
+      "url": "https://github.com/ItzCrazyKns/Vane",
+      "category": "AI办公",
+      "tags": [
+        "TypeScript",
+        "ai-agents",
+        "ai-search-engine",
+        "answering-engine"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "khoj",
+      "desc": "Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any onli",
+      "url": "https://github.com/khoj-ai/khoj",
+      "category": "AI办公",
+      "tags": [
+        "Python",
+        "agent",
+        "ai",
+        "assistant"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "graphrag",
+      "desc": "A modular graph-based Retrieval-Augmented Generation (RAG) system",
+      "url": "https://github.com/microsoft/graphrag",
+      "category": "AI办公",
+      "tags": [
+        "Python",
+        "gpt",
+        "gpt-4",
+        "gpt4"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "onyx",
+      "desc": "Open Source AI Platform - AI Chat with advanced features that works with every LLM",
+      "url": "https://github.com/onyx-dot-app/onyx",
+      "category": "AI办公",
+      "tags": [
+        "Python",
+        "ai",
+        "ai-chat",
+        "chatgpt"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "AutoGPT",
+      "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructur",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "category": "效率工具",
+      "tags": [
+        "Python",
+        "agentic-ai",
+        "agentic-workflow",
+        "agents"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "awesome-claude-skills",
+      "desc": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "category": "效率工具",
+      "tags": [
+        "Python",
+        "agent-skills",
+        "ai-agents",
+        "antigravity"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "ToolJet",
+      "desc": "Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI",
+      "url": "https://github.com/ToolJet/ToolJet",
+      "category": "效率工具",
+      "tags": [
+        "HTML",
+        "ai-app-builder",
+        "docker",
+        "internal-applications"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "awesome-gpt-image-2",
+      "desc": "Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。",
+      "url": "https://github.com/freestylefly/awesome-gpt-image-2",
+      "category": "效率工具",
+      "tags": [
+        "JavaScript",
+        "agents",
+        "ai-image-generation",
+        "chatgpt"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "budibase",
+      "desc": "AI agents, automations and apps that run your operations. Model agnostic.",
+      "url": "https://github.com/Budibase/budibase",
+      "category": "效率工具",
+      "tags": [
+        "TypeScript",
+        "ai-agents",
+        "ai-agents-automation",
+        "ai-app-builder-free"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "temporal",
+      "desc": "Temporal service",
+      "url": "https://github.com/temporalio/temporal",
+      "category": "效率工具",
+      "tags": [
+        "Go",
+        "cronjob-scheduler",
+        "distributed-cron",
+        "distributed-systems"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "Toonflow-app",
+      "desc": "短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and mo",
+      "url": "https://github.com/HBAI-Ltd/Toonflow-app",
+      "category": "效率工具",
+      "tags": [
+        "TypeScript",
+        "ai-agents",
+        "ai-comic",
+        "ai-content-creation"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "edict",
+      "desc": "三省六部制 · OpenClaw Multi-Agent Orchestration System — 9 specialized AI agents with real-time dashboard, model config, and full audit trails",
+      "url": "https://github.com/cft0808/edict",
+      "category": "效率工具",
+      "tags": [
+        "Python",
+        "ai-agents",
+        "ai-orchestration",
+        "autonomous-agents"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "dagster",
+      "desc": "An orchestration platform for the development, production, and observation of data assets.",
+      "url": "https://github.com/dagster-io/dagster",
+      "category": "效率工具",
+      "tags": [
+        "Python",
+        "analytics",
+        "dagster",
+        "data-engineering"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "Meshroom",
+      "desc": "Node-based Visual Programming Toolbox",
+      "url": "https://github.com/alicevision/Meshroom",
+      "category": "效率工具",
+      "tags": [
+        "Python",
+        "3d-reconstruction",
+        "alicevision",
+        "camera-tracking"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "keep",
+      "desc": "The open-source AIOps and alert management platform",
+      "url": "https://github.com/keephq/keep",
+      "category": "效率工具",
+      "tags": [
+        "Python",
+        "aiops",
+        "alarm",
+        "alarms"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "ekko-studio",
+      "desc": "Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web.",
+      "url": "https://github.com/EKKOLearnAI/ekko-studio",
+      "category": "效率工具",
+      "tags": [
+        "TypeScript",
+        "agent",
+        "ai-agent",
+        "chat-ui"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "superplane",
+      "desc": "Open Source automation engine for building your own software factory.",
+      "url": "https://github.com/superplanehq/superplane",
+      "category": "效率工具",
+      "tags": [
+        "Go",
+        "agent-orchestration",
+        "agentic-workflows",
+        "ai-agents"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "cadence",
+      "desc": "Cadence is a distributed, scalable, durable, and highly available orchestration engine to execute asynchronous long-running business logic in a scalab",
+      "url": "https://github.com/cadence-workflow/cadence",
+      "category": "效率工具",
+      "tags": [
+        "Go",
+        "cadence",
+        "distributed-systems",
+        "golang"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "social-media-research-skills",
+      "desc": "AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTub",
+      "url": "https://github.com/ScrapeCreators/social-media-research-skills",
+      "category": "效率工具",
+      "tags": [
+        "Python",
+        "agent-skills",
+        "ai-agents",
+        "claude-code"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "flowgram.ai",
+      "desc": "FlowGram is an extensible workflow development framework with built-in canvas, form, variable, and materials that helps developers build AI workflow p",
+      "url": "https://github.com/bytedance/flowgram.ai",
+      "category": "效率工具",
+      "tags": [
+        "TypeScript",
+        "ai",
+        "automation",
+        "coze"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "ODS",
+      "desc": "Local AI on your own hardware: models, chat, agents, and workflows for Linux, Apple Silicon macOS, and Windows",
+      "url": "https://github.com/Osmantic/ODS",
+      "category": "效率工具",
+      "tags": [
+        "Python",
+        "ai-agents",
+        "amd",
+        "comfyui"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "n8n-skills",
+      "desc": "n8n skillset for Claude Code to build flawless n8n workflows",
+      "url": "https://github.com/czlonkowski/n8n-skills",
+      "category": "效率工具",
+      "tags": [
+        "Shell",
+        "ai-agents",
+        "n8n",
+        "workflow-automation"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "xyops",
+      "desc": "The next generation of Cronicle: open-source job scheduling, visual workflows, server monitoring, alerting, and incident response.",
+      "url": "https://github.com/pixlcore/xyops",
+      "category": "效率工具",
+      "tags": [
+        "JavaScript",
+        "alerting",
+        "cronicle",
+        "cronicle-alternative"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "cc-wf-studio",
+      "desc": "CC Workflow Studio",
+      "url": "https://github.com/breaking-brake/cc-wf-studio",
+      "category": "效率工具",
+      "tags": [
+        "TypeScript",
+        "agent-skills",
+        "claude-code",
+        "mcp-tools"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "agenta",
+      "desc": "Agenta is a workspace where you and your team build agents and automations.",
+      "url": "https://github.com/Agenta-AI/agenta",
+      "category": "效率工具",
+      "tags": [
+        "TypeScript",
+        "agent-builder",
+        "agent-observability",
+        "agent-orchestration"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "awesome-openclaw-usecases-zh",
+      "desc": "🇨🇳 OpenClaw中文用例大全 | 50个真实场景 | 国内特色 + 海外案例的国内适配 | 自动化办公·内容创作·运维·AI助理·知识管理 | 新手友好",
+      "url": "https://github.com/AlexAnys/awesome-openclaw-usecases-zh",
+      "category": "效率工具",
+      "tags": [
+        "ai-agent",
+        "ai-assistant",
+        "ai-automation",
+        "4.5k Stars"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "open-claude-cowork",
+      "desc": "Open Source version of Claude Cowork with 500+ SaaS app integrations",
+      "url": "https://github.com/composio-community/open-claude-cowork",
+      "category": "效率工具",
+      "tags": [
+        "JavaScript",
+        "aiagents",
+        "anthropic",
+        "anthropic-claude"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "Vibe-Skills",
+      "desc": "Intelligent Skill routing and workflow orchestration for AI agents — +21.12 pp reward, −29.6% tokens on SkillsBench with DeepSeekV4Flash-VE.",
+      "url": "https://github.com/foryourhealth111-pixel/Vibe-Skills",
+      "category": "效率工具",
+      "tags": [
+        "Python",
+        "agent-framework",
+        "agent-skills",
+        "agentic-coding"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "prompts.chat",
+      "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with c",
+      "url": "https://github.com/f/prompts.chat",
+      "category": "Web 应用",
+      "tags": [
+        "MDX",
+        "ai",
+        "artificial-intelligence",
+        "awesome-list"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Next.js",
+      "hot": 0
+    },
+    {
+      "name": "dify",
+      "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so t",
+      "url": "https://github.com/langgenius/dify",
+      "category": "Web 应用",
+      "tags": [
+        "Python",
+        "agent",
+        "agentic-ai",
+        "agentic-framework"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Next.js",
+      "hot": 0
+    },
+    {
+      "name": "ui",
+      "desc": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
+      "url": "https://github.com/shadcn-ui/ui",
+      "category": "Web 应用",
+      "tags": [
+        "TypeScript",
+        "ai",
+        "base-ui",
+        "components"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Next.js",
+      "hot": 0
+    },
+    {
+      "name": "supabase",
+      "desc": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
+      "url": "https://github.com/supabase/supabase",
+      "category": "Web 应用",
+      "tags": [
+        "TypeScript",
+        "ai",
+        "alternative",
+        "auth"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Next.js",
+      "hot": 0
+    },
+    {
+      "name": "NextChat",
+      "desc": "Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models. Pay-as-you",
+      "url": "https://github.com/ChatGPTNextWeb/NextChat",
+      "category": "Web 应用",
+      "tags": [
+        "TypeScript",
+        "calclaude",
+        "claude",
+        "cross-platform"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Next.js",
+      "hot": 0
+    },
+    {
+      "name": "dokploy",
+      "desc": "Open Source Alternative to Vercel, Netlify and Heroku.",
+      "url": "https://github.com/Dokploy/dokploy",
+      "category": "Web 应用",
+      "tags": [
+        "TypeScript",
+        "agents",
+        "ai",
+        "backend"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Next.js",
+      "hot": 0
+    },
+    {
+      "name": "ARTEX",
+      "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGP",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "category": "Web 应用",
+      "tags": [
+        "Go",
+        "ai",
+        "ai-agents",
+        "artex"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Next.js",
+      "hot": 0
+    },
+    {
+      "name": "Open-Assistant",
+      "desc": "OpenAssistant is a chat-based assistant that understands tasks, can interact with third-party systems, and retrieve information dynamically to do so.",
+      "url": "https://github.com/LAION-AI/Open-Assistant",
+      "category": "Web 应用",
+      "tags": [
+        "Python",
+        "ai",
+        "assistant",
+        "chatgpt"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Next.js",
+      "hot": 0
+    },
+    {
+      "name": "signoz",
+      "desc": "SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces in one tool wit",
+      "url": "https://github.com/SigNoz/signoz",
+      "category": "Web 应用",
+      "tags": [
+        "TypeScript",
+        "apm",
+        "application-monitoring",
+        "distributed-tracing"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Next.js",
+      "hot": 0
+    },
+    {
+      "name": "karakeep",
+      "desc": "A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging and full text search",
+      "url": "https://github.com/karakeep-app/karakeep",
+      "category": "Web 应用",
+      "tags": [
+        "TypeScript",
+        "bookmark-manager",
+        "bookmarks",
+        "bookmarks-manager"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Next.js",
+      "hot": 0
+    },
+    {
+      "name": "Resume-Matcher",
+      "desc": "The #1 AI Harness for Building Resumes, PDFs, Cover Letters & more, locally with 100+ LLMs support.",
+      "url": "https://github.com/srbhr/Resume-Matcher",
+      "category": "Web 应用",
+      "tags": [
+        "Python",
+        "applicant-tracking-system",
+        "ats",
+        "hacktoberfest"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Next.js",
+      "hot": 0
+    },
+    {
+      "name": "nx",
+      "desc": "The Monorepo Platform that amplifies both developers and AI agents. Nx optimizes your builds, scales your CI, and fixes failed PRs automatically. Ship",
+      "url": "https://github.com/nrwl/nx",
+      "category": "Web 应用",
+      "tags": [
+        "TypeScript",
+        "angular",
+        "build",
+        "build-system"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Next.js",
+      "hot": 0
+    },
+    {
+      "name": "ai",
+      "desc": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents",
+      "url": "https://github.com/vercel/ai",
+      "category": "Web 应用",
+      "tags": [
+        "TypeScript",
+        "anthropic",
+        "artificial-intelligence",
+        "gemini"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Next.js",
+      "hot": 0
+    },
+    {
+      "name": "dyad",
+      "desc": "Local, open-source AI app builder for power users v0 / Lovable / Replit / Bolt alternative Star if you like it!",
+      "url": "https://github.com/dyad-sh/dyad",
+      "category": "Web 应用",
+      "tags": [
+        "TypeScript",
+        "ai-app-builder",
+        "anthropic",
+        "artificial-intelligence"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Next.js",
+      "hot": 0
+    },
+    {
+      "name": "chatbot",
+      "desc": "A full-featured, hackable Next.js AI chatbot built by Vercel",
+      "url": "https://github.com/vercel/chatbot",
+      "category": "Web 应用",
+      "tags": [
+        "TypeScript",
+        "ai",
+        "chatgpt",
+        "nextjs"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Next.js",
+      "hot": 0
+    },
+    {
+      "name": "gitdiagram",
+      "desc": "Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace 'hub' with 'diagram' in any GitHub URL.",
+      "url": "https://github.com/ahmedkhaleel2004/gitdiagram",
+      "category": "Web 应用",
+      "tags": [
+        "TypeScript",
+        "ai",
+        "architecture-diagram",
+        "code"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Next.js",
+      "hot": 0
+    },
+    {
+      "name": "SuperAGI",
+      "desc": "<> SuperAGI - A dev-first open source autonomous AI agent framework. Enabling developers to build, manage & run useful autonomous agents quickly and r",
+      "url": "https://github.com/TransformerOptimus/SuperAGI",
+      "category": "Web 应用",
+      "tags": [
+        "Python",
+        "agents",
+        "agi",
+        "ai"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Next.js",
+      "hot": 0
+    },
+    {
+      "name": "novel",
+      "desc": "Notion-style WYSIWYG editor with AI-powered autocompletion.",
+      "url": "https://github.com/steven-tey/novel",
+      "category": "Web 应用",
+      "tags": [
+        "TypeScript",
+        "ai-sdk",
+        "chatgpt",
+        "nextjs"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Next.js",
+      "hot": 0
+    },
+    {
+      "name": "E2B",
+      "desc": "Open-source, secure environment with real-world tools for enterprise-grade agents.",
+      "url": "https://github.com/e2b-dev/E2B",
+      "category": "Web 应用",
+      "tags": [
+        "Python",
+        "agent",
+        "ai",
+        "ai-agent"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Next.js",
+      "hot": 0
+    },
+    {
+      "name": "omi",
+      "desc": "AI that sees your screen, listens to your conversations and tells you what to do",
+      "url": "https://github.com/BasedHardware/omi",
+      "category": "Web 应用",
+      "tags": [
+        "Python",
+        "ai",
+        "app",
+        "bci"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Next.js",
+      "hot": 0
+    },
+    {
+      "name": "InsForge",
+      "desc": "The all-in-one, open-source backend platform for agentic coding. InsForge gives your coding agent database, auth, storage, compute, hosting, and AI ga",
+      "url": "https://github.com/InsForge/InsForge",
+      "category": "Web 应用",
+      "tags": [
+        "TypeScript",
+        "ai",
+        "ai-agents",
+        "coding"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Next.js",
+      "hot": 0
+    },
+    {
+      "name": "note-gen",
+      "desc": "Capture first. Organize later. A local-first Markdown app that turns scattered records into clear notes with AI.",
+      "url": "https://github.com/codexu/note-gen",
+      "category": "Web 应用",
+      "tags": [
+        "TypeScript",
+        "agent",
+        "ai-notes",
+        "knowledge-base"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Next.js",
+      "hot": 0
+    },
+    {
+      "name": "blinko",
+      "desc": "An open-source, self-hosted personal AI note tool prioritizing privacy, built using TypeScript .",
+      "url": "https://github.com/blinkospace/blinko",
+      "category": "Web 应用",
+      "tags": [
+        "TypeScript",
+        "markdown",
+        "memos",
+        "nextjs"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Next.js",
+      "hot": 0
+    },
+    {
+      "name": "get_jobs",
+      "desc": "【AI找工作助手】全平台自动投简历脚本：(boss、前程无忧、猎聘、智联招聘)",
+      "url": "https://github.com/loks666/get_jobs",
+      "category": "Web 应用",
+      "tags": [
+        "Java",
+        "ai",
+        "ai-agent",
+        "ai-agents"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Next.js",
+      "hot": 0
+    },
+    {
+      "name": "haystack",
+      "desc": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflow",
+      "url": "https://github.com/deepset-ai/haystack",
+      "category": "设计创意",
+      "tags": [
+        "Python",
+        "agent-framework",
+        "agentic-ai",
+        "agentic-rag"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "awesome-gpt-image-2-API-Prompts",
+      "desc": "GPT-Image-2 API and Prompts",
+      "url": "https://github.com/Evolink-AI/awesome-gpt-image-2-API-Prompts",
+      "category": "设计创意",
+      "tags": [
+        "Python",
+        "ai-art",
+        "api",
+        "awesome-list"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "krita-ai-diffusion",
+      "desc": "Streamlined interface for generating images with AI in Krita. Inpaint and outpaint with optional text prompt, no tweaking required.",
+      "url": "https://github.com/Acly/krita-ai-diffusion",
+      "category": "设计创意",
+      "tags": [
+        "Python",
+        "generative-ai",
+        "krita-plugin",
+        "stable-diffusion"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "VAR",
+      "desc": "[NeurIPS 2024 Best Paper Award][GPT beats diffusion] [scaling laws in visual generation] Official impl. of \"Visual Autoregressive Modeling: Scalable I",
+      "url": "https://github.com/FoundationVision/VAR",
+      "category": "设计创意",
+      "tags": [
+        "Jupyter Notebook",
+        "auto-regressive-model",
+        "autoregressive-models",
+        "diffusion-models"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "mmagic",
+      "desc": "OpenMMLab Multimodal Advanced, Generative, and Intelligent Creation Toolbox. Unlock the magic : Generative-AI (AIGC), easy-to-use APIs, awsome model z",
+      "url": "https://github.com/open-mmlab/mmagic",
+      "category": "设计创意",
+      "tags": [
+        "Jupyter Notebook",
+        "aigc",
+        "computer-vision",
+        "deep-learning"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "cursor-talk-to-figma-mcp",
+      "desc": "TalkToFigma: MCP integration between AI Agent (Cursor, Claude Code, Codex) and Figma, allowing Agentic AI to communicate with Figma for reading design",
+      "url": "https://github.com/grab/cursor-talk-to-figma-mcp",
+      "category": "设计创意",
+      "tags": [
+        "JavaScript",
+        "agent",
+        "agentic",
+        "agentic-ai"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "AppAgent",
+      "desc": "AppAgent: Multimodal Agents as Smartphone Users, an LLM-based multimodal agent framework designed to operate smartphone apps.",
+      "url": "https://github.com/TencentQQGYLab/AppAgent",
+      "category": "设计创意",
+      "tags": [
+        "Python",
+        "agent",
+        "chatgpt",
+        "generative-ai"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "remove-ai-watermarks",
+      "desc": "Remove visible and invisible AI watermarks from images and video, clean supported audio watermarks, and strip AI provenance metadata. Python library,",
+      "url": "https://github.com/wiltodelta/remove-ai-watermarks",
+      "category": "设计创意",
+      "tags": [
+        "Python",
+        "agent-skill",
+        "ai-watermark",
+        "audio-watermarking"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "forge-neo-remi",
+      "desc": "A faster, Gradio-free AI image workbench built on Forge Neo with broader model support.",
+      "url": "https://github.com/beautifulrem/forge-neo-remi",
+      "category": "设计创意",
+      "tags": [
+        "Python",
+        "anima",
+        "anime",
+        "controlnet"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "inkloom",
+      "desc": "Specialised AI models for logo design — a brand-analysis model turns a business into constraints, typography and symbol models construct the mark, and",
+      "url": "https://github.com/Inkloom-art/inkloom",
+      "category": "设计创意",
+      "tags": [
+        "TypeScript",
+        "brand-identity",
+        "cloudflare-workers",
+        "design-systems"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "synthetic-data-generator",
+      "desc": "SDG is a specialized framework designed to generate high-quality structured tabular data.",
+      "url": "https://github.com/hitsz-ids/synthetic-data-generator",
+      "category": "设计创意",
+      "tags": [
+        "Python",
+        "agent",
+        "data-generator",
+        "deep-learning"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "instill-core",
+      "desc": "Instill Core is a full-stack AI infrastructure tool for data, model and pipeline orchestration, designed to streamline every aspect of building versat",
+      "url": "https://github.com/instill-ai/instill-core",
+      "category": "设计创意",
+      "tags": [
+        "Python",
+        "ai",
+        "api",
+        "cli"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "Seedance-3-API",
+      "desc": "Seedance 3.0 API (Seedance 3 API) Python SDK & developer guide: Seedance 3.0 text-to-video, image-to-video, API key, Spicy — via MuAPI",
+      "url": "https://github.com/Anil-matcha/Seedance-3-API",
+      "category": "设计创意",
+      "tags": [
+        "ai-video",
+        "ai-video-generation",
+        "bytedance",
+        "2.2k Stars"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "netron",
+      "desc": "Visualizer for neural network, deep learning and machine learning models",
+      "url": "https://github.com/lutzroeder/netron",
+      "category": "教育学习",
+      "tags": [
+        "JavaScript",
+        "ai",
+        "coreml",
+        "deep-learning"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "Mr.-Ranedeer-AI-Tutor",
+      "desc": "A GPT-4 AI Tutor Prompt for customizable personalized learning experiences.",
+      "url": "https://github.com/JushBJJ/Mr.-Ranedeer-AI-Tutor",
+      "category": "教育学习",
+      "tags": [
+        "ai",
+        "education",
+        "gpt-4",
+        "29.5k Stars"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "onnx",
+      "desc": "Open standard for machine learning interoperability",
+      "url": "https://github.com/onnx/onnx",
+      "category": "教育学习",
+      "tags": [
+        "Python",
+        "ai",
+        "artificial-intelligence",
+        "deep-learning"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "ml-engineering",
+      "desc": "Machine Learning Engineering Open Book",
+      "url": "https://github.com/stas00/ml-engineering",
+      "category": "教育学习",
+      "tags": [
+        "Python",
+        "ai",
+        "debugging",
+        "gpus"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "ML-YouTube-Courses",
+      "desc": "Discover the latest machine learning / AI courses on YouTube.",
+      "url": "https://github.com/dair-ai/ML-YouTube-Courses",
+      "category": "教育学习",
+      "tags": [
+        "ai",
+        "data-science",
+        "deep-learning",
+        "17.5k Stars"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "dopamine",
+      "desc": "Dopamine is a research framework for fast prototyping of reinforcement learning algorithms.",
+      "url": "https://github.com/google/dopamine",
+      "category": "教育学习",
+      "tags": [
+        "Jupyter Notebook",
+        "ai",
+        "google",
+        "ml"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "sktime",
+      "desc": "A unified framework for machine learning with time series",
+      "url": "https://github.com/sktime/sktime",
+      "category": "教育学习",
+      "tags": [
+        "Python",
+        "ai",
+        "anomaly-detection",
+        "changepoint-detection"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "Cybersecurity-Projects",
+      "desc": "Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my",
+      "url": "https://github.com/CarterPerez-dev/Cybersecurity-Projects",
+      "category": "教育学习",
+      "tags": [
+        "Go",
+        "ai",
+        "certification",
+        "cloud-engineering"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "cog",
+      "desc": "Containers for machine learning",
+      "url": "https://github.com/replicate/cog",
+      "category": "教育学习",
+      "tags": [
+        "Go",
+        "ai",
+        "containers",
+        "cuda"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "pwnagotchi",
+      "desc": "(⌐■_■) - Deep Reinforcement Learning instrumenting bettercap for WiFi pwning.",
+      "url": "https://github.com/evilsocket/pwnagotchi",
+      "category": "教育学习",
+      "tags": [
+        "Python",
+        "ai",
+        "bettercap",
+        "deep-learning"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "interpret",
+      "desc": "Fit interpretable models. Explain blackbox machine learning.",
+      "url": "https://github.com/interpretml/interpret",
+      "category": "教育学习",
+      "tags": [
+        "C++",
+        "ai",
+        "artificial-intelligence",
+        "bias"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "DeepPavlov",
+      "desc": "An open source library for deep learning end-to-end dialog systems and chatbots.",
+      "url": "https://github.com/deeppavlov/DeepPavlov",
+      "category": "教育学习",
+      "tags": [
+        "Python",
+        "ai",
+        "artificial-intelligence",
+        "bot"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "ML-Course-Notes",
+      "desc": "Sharing machine learning course / lecture notes.",
+      "url": "https://github.com/dair-ai/ML-Course-Notes",
+      "category": "教育学习",
+      "tags": [
+        "ai",
+        "data-science",
+        "deep-learning",
+        "6.7k Stars"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "Mathematics-for-ML",
+      "desc": "A collection of resources to learn mathematics for machine learning",
+      "url": "https://github.com/dair-ai/Mathematics-for-ML",
+      "category": "教育学习",
+      "tags": [
+        "ai",
+        "deep-learning",
+        "machine-learning",
+        "6.5k Stars"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "adversarial-robustness-toolbox",
+      "desc": "Adversarial Robustness Toolbox (ART) - Python Library for Machine Learning Security - Evasion, Poisoning, Extraction, Inference - Red and Blue Teams",
+      "url": "https://github.com/Trusted-AI/adversarial-robustness-toolbox",
+      "category": "教育学习",
+      "tags": [
+        "Python",
+        "adversarial-attacks",
+        "adversarial-examples",
+        "adversarial-machine-learning"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "awesome-learning-resources",
+      "desc": "Awesome list of resources on Web Development.",
+      "url": "https://github.com/lauragift21/awesome-learning-resources",
+      "category": "教育学习",
+      "tags": [
+        "ai",
+        "awesome-list",
+        "css",
+        "5.8k Stars"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "OpenCat-Quadruped-Robot",
+      "desc": "An open source quadruped robot pet framework for developing Boston Dynamics-style four-legged robots that are perfect for STEM, coding & robotics educ",
+      "url": "https://github.com/PetoiCamp/OpenCat-Quadruped-Robot",
+      "category": "教育学习",
+      "tags": [
+        "C++",
+        "ai",
+        "arduino",
+        "block-coding"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "SynapseML",
+      "desc": "Simple and Distributed Machine Learning Python Library porting ML algorithms for Spark",
+      "url": "https://github.com/microsoft/SynapseML",
+      "category": "教育学习",
+      "tags": [
+        "Scala",
+        "ai",
+        "apache-spark",
+        "azure"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "Echo-Loop",
+      "desc": "Echo Loop 是最专业的英语精听 App，通过精听、跟读、盲听、复述和间隔复习，自动驱动你把每一段音频练懂、练熟、练到会说。",
+      "url": "https://github.com/echo-loop/Echo-Loop",
+      "category": "教育学习",
+      "tags": [
+        "Dart",
+        "ai",
+        "education",
+        "english-learning"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "OpenPrompt",
+      "desc": "An Open-Source Framework for Prompt-Learning.",
+      "url": "https://github.com/thunlp/OpenPrompt",
+      "category": "教育学习",
+      "tags": [
+        "Python",
+        "ai",
+        "deep-learning",
+        "natural-language-processing"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "agent-sandbox",
+      "desc": "agent-sandbox enables easy management of isolated, stateful, singleton workloads, ideal for use cases like AI agent runtimes and reinforcement learnin",
+      "url": "https://github.com/kubernetes-sigs/agent-sandbox",
+      "category": "教育学习",
+      "tags": [
+        "Go",
+        "agent",
+        "ai",
+        "kubernetes"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "djl",
+      "desc": "An Engine-Agnostic Deep Learning Framework in Java",
+      "url": "https://github.com/deepjavalibrary/djl",
+      "category": "教育学习",
+      "tags": [
+        "Java",
+        "ai",
+        "autograd",
+        "deep-learning"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "RuVector",
+      "desc": "RuVector provides High Performance, Real-Time decisions and agent memory , Self-Learning Ai, Vector GNN DB built in Rust.",
+      "url": "https://github.com/ruvnet/RuVector",
+      "category": "教育学习",
+      "tags": [
+        "Rust",
+        "ai",
+        "ai-ocr",
+        "attention-mechanism"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "Production-Level-Deep-Learning",
+      "desc": "A guideline for building practical production-level deep learning systems to be deployed in real world applications.",
+      "url": "https://github.com/alirezadir/Production-Level-Deep-Learning",
+      "category": "教育学习",
+      "tags": [
+        "ai",
+        "artificial-intelligence",
+        "deep-learning",
+        "4.7k Stars"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "AI-ML-Roadmap-from-scratch",
+      "desc": "Become skilled in Artificial Intelligence, Machine Learning, Generative AI, Deep Learning, Data Science, Natural Language Processing, Reinforcement Le",
+      "url": "https://github.com/aadi1011/AI-ML-Roadmap-from-scratch",
+      "category": "教育学习",
+      "tags": [
+        "ai",
+        "aiml",
+        "artificial-intelligence",
+        "4.4k Stars"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "pybroker",
+      "desc": "Algorithmic Trading in Python with Machine Learning",
+      "url": "https://github.com/edtechre/pybroker",
+      "category": "教育学习",
+      "tags": [
+        "Python",
+        "ai",
+        "algorithmic-trading",
+        "algotrading"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "awesome-quantum-machine-learning",
+      "desc": "Here you can get all the Quantum Machine learning Basics, Algorithms ,Study Materials ,Projects and the descriptions of the projects around the web",
+      "url": "https://github.com/krishnakumarsekar/awesome-quantum-machine-learning",
+      "category": "教育学习",
+      "tags": [
+        "HTML",
+        "ai",
+        "ant-colony-optimization",
+        "artificial-intelligence"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "rl",
+      "desc": "A modular, primitive-first, python-first PyTorch library for Reinforcement Learning.",
+      "url": "https://github.com/pytorch/rl",
+      "category": "教育学习",
+      "tags": [
+        "Python",
+        "ai",
+        "control",
+        "decision-making"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "ArtLine",
+      "desc": "A Deep Learning based project for creating line art portraits.",
+      "url": "https://github.com/vijishmadhavan/ArtLine",
+      "category": "教育学习",
+      "tags": [
+        "Jupyter Notebook",
+        "ai",
+        "art-portraits",
+        "colab"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "AiLearning-Theory-Applying",
+      "desc": "快速上手AI理论及应用实战：基础知识、Transformer、NLP、ML、DL、竞赛。含大量注释及数据集，力求每一位能看懂并复现。",
+      "url": "https://github.com/ben1234560/AiLearning-Theory-Applying",
+      "category": "教育学习",
+      "tags": [
+        "Jupyter Notebook",
+        "ai",
+        "bert",
+        "dataming"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "rlcard",
+      "desc": "Reinforcement Learning / AI Bots in Card (Poker) Games - Blackjack, Leduc, Texas, DouDizhu, Mahjong, UNO.",
+      "url": "https://github.com/datamllab/rlcard",
+      "category": "教育学习",
+      "tags": [
+        "Python",
+        "ai",
+        "blackjack",
+        "card-game"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "tensorwatch",
+      "desc": "Debugging, monitoring and visualization for Python Machine Learning and Data Science",
+      "url": "https://github.com/microsoft/tensorwatch",
+      "category": "教育学习",
+      "tags": [
+        "Jupyter Notebook",
+        "ai",
+        "data-science",
+        "debug"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "reflexion",
+      "desc": "[NeurIPS 2023] Reflexion: Language Agents with Verbal Reinforcement Learning",
+      "url": "https://github.com/noahshinn/reflexion",
+      "category": "教育学习",
+      "tags": [
+        "Python",
+        "ai",
+        "artificial-intelligence",
+        "llm"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "ML-Notebooks",
+      "desc": ":fire: Machine Learning Notebooks",
+      "url": "https://github.com/dair-ai/ML-Notebooks",
+      "category": "教育学习",
+      "tags": [
+        "Jupyter Notebook",
+        "ai",
+        "deep-learning",
+        "machine-learning"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "system-prompts-and-models-of-ai-tools",
+      "desc": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity,",
+      "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
+      "category": "金融财经",
+      "tags": [
+        "ai",
+        "bolt",
+        "cluely",
+        "145.1k Stars"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "OpenMontage",
+      "desc": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn",
+      "url": "https://github.com/OpenMontageInc/OpenMontage",
+      "category": "金融财经",
+      "tags": [
+        "Python",
+        "agent",
+        "agentic-ai",
+        "ai"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "AppFlowy",
+      "desc": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your da",
+      "url": "https://github.com/AppFlowy-IO/AppFlowy",
+      "category": "金融财经",
+      "tags": [
+        "Dart",
+        "blog",
+        "confluence-alternative",
+        "content-management"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "mempalace",
+      "desc": "The best-benchmarked open-source AI memory system. And it's free.",
+      "url": "https://github.com/MemPalace/mempalace",
+      "category": "金融财经",
+      "tags": [
+        "Python",
+        "ai",
+        "chromadb",
+        "llm"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "VibeVoice",
+      "desc": "Open-Source Frontier Voice AI",
+      "url": "https://github.com/microsoft/VibeVoice",
+      "category": "金融财经",
+      "tags": [
+        "Python",
+        "57.8k Stars"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "goose",
+      "desc": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
+      "url": "https://github.com/aaif-goose/goose",
+      "category": "金融财经",
+      "tags": [
+        "Rust",
+        "acp",
+        "ai",
+        "ai-agents"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "upscayl",
+      "desc": "Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.",
+      "url": "https://github.com/upscayl/upscayl",
+      "category": "金融财经",
+      "tags": [
+        "TypeScript",
+        "ai",
+        "electron",
+        "esrgan"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #047857 0%, #10b981 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "new-api",
+      "desc": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and co",
+      "url": "https://github.com/QuantumNous/new-api",
+      "category": "金融财经",
+      "tags": [
+        "Go",
+        "ai-gateway",
+        "api-management",
+        "claude"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #334155 0%, #64748b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "LocalAI",
+      "desc": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
+      "url": "https://github.com/mudler/LocalAI",
+      "category": "金融财经",
+      "tags": [
+        "Go",
+        "agents",
+        "ai",
+        "api"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0f766e 0%, #14b8a6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "Fabric",
+      "desc": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set",
+      "url": "https://github.com/danielmiessler/Fabric",
+      "category": "金融财经",
+      "tags": [
+        "Go",
+        "ai",
+        "augmentation",
+        "flourishing"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "500-AI-Agents-Projects",
+      "desc": "The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides l",
+      "url": "https://github.com/ashishpatel26/500-AI-Agents-Projects",
+      "category": "金融财经",
+      "tags": [
+        "Python",
+        "ai-agents",
+        "genai",
+        "41.3k Stars"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4338ca 0%, #6366f1 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "mindshub",
+      "desc": "The unified workspace where open-source models get things done for you.",
+      "url": "https://github.com/mindsdb/mindshub",
+      "category": "金融财经",
+      "tags": [
+        "Makefile",
+        "agents",
+        "ai",
+        "anton"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
       "tool": "Claude Code",
       "hot": 0
     }
