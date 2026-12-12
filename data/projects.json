@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-11T15:45:08.571Z",
+  "updatedAt": "2026-12-12T03:32:59.955Z",
   "items": [
     {
       "name": "Todo App - Apple 风格",
-      "desc": "用 Next.js 15 + Tailwind + shadcn/ui 构建的现代待办应用，支持拖拽排序、深色模式、localStorage 持久化。",
-      "url": "https://github.com/filipecalegario/awesome-vibe-coding",
+      "desc": "用 Next.js + Tailwind + shadcn/ui 构建的现代待办应用，支持拖拽排序、深色模式与本地持久化。",
+      "url": "https://github.com/sujjeee/nextjs-dnd",
       "category": "Web 应用",
       "tags": [
         "Next.js",
@@ -115,8 +115,8 @@
     },
     {
       "name": "2048 Game - AI 版",
-      "desc": "经典 2048 游戏加 AI 自动求解器，支持键盘操作和 AI 演示模式。",
-      "url": "https://github.com/topics/vibe-coding",
+      "desc": "经典 2048 游戏加 AI 自动求解器，支持键盘操作、时间线回放和 AI 策略演示。",
+      "url": "https://github.com/rlorenzo/2048-Solver",
       "category": "游戏",
       "tags": [
         "TypeScript",
@@ -131,8 +131,8 @@
     },
     {
       "name": "个人财务仪表盘",
-      "desc": "可视化个人收支管理工具，支持多账户、预算设置和图表分析。",
-      "url": "https://github.com/topics/vibecoding",
+      "desc": "开源个人收支与净资产管理工具，支持多账户、预算设置、投资组合与图表分析。",
+      "url": "https://github.com/maybe-finance/maybe",
       "category": "效率工具",
       "tags": [
         "React",

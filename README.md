@@ -4,11 +4,13 @@
 >
 > **返回主站对应模块**：[Vibe Coding 作品展](https://soycodetrail.top/vibe-coding) · **全站**：[https://soycodetrail.top](https://soycodetrail.top)
 >
-> 本仓库内容由脚本自动同步自 **豆码涌现学习站（BeanCode Emergence）**，与主站保持实时同步。最近同步：2026-12-11 15:45:08 UTC
+> 本仓库内容由脚本自动同步自 **豆码涌现学习站（BeanCode Emergence）**，与主站保持实时同步。最近同步：2026-12-12 03:32:59 UTC
 
 ## 系列展示站（豆码涌现学习站（BeanCode Emergence） · 更多精选内容）
 
 - [DeepSeek Harness 插件库](https://github.com/soycodetrail/deepseek-harness-plugins) · [主站模块](https://soycodetrail.top/dsh-plugins) · [在线浏览](https://soycodetrail.github.io/deepseek-harness-plugins/)
+- [AI 技能工坊](https://github.com/soycodetrail/ai-skills-workshop) · [主站模块](https://soycodetrail.top/skills) · [在线浏览](https://soycodetrail.github.io/ai-skills-workshop/)
+- [开源书籍宝库](https://github.com/soycodetrail/ai-books-treasury) · [主站模块](https://soycodetrail.top/books) · [在线浏览](https://soycodetrail.github.io/ai-books-treasury/)
 
 ## 内容导航（919 个条目 / 15 个分类）
 
@@ -34,7 +36,7 @@
 
 ### Web 应用
 
-- [Todo App - Apple 风格](https://github.com/filipecalegario/awesome-vibe-coding) — 用 Next.js 15 + Tailwind + shadcn/ui 构建的现代待办应用，支持拖拽排序、深色模式、localStorage 持久化。  
+- [Todo App - Apple 风格](https://github.com/sujjeee/nextjs-dnd) — 用 Next.js + Tailwind + shadcn/ui 构建的现代待办应用，支持拖拽排序、深色模式与本地持久化。  
   标签：Next.js / Tailwind / shadcn/ui / TypeScript
 - [Personal Tech Blog](https://vibecoding.app/) — 10 分钟搭建的个人技术博客，支持 Markdown、暗色主题、文章分类和 RSS 订阅。  
   标签：Next.js / MDX / Tailwind / Vercel
@@ -659,7 +661,7 @@
 
 - [Pomodoro Timer - 番茄时钟](https://bolt.new/) — 极简番茄工作法计时器，支持自定义时长、白噪音背景和统计报告。  
   标签：Vue 3 / Pinia / Web Audio API / PWA
-- [个人财务仪表盘](https://github.com/topics/vibecoding) — 可视化个人收支管理工具，支持多账户、预算设置和图表分析。  
+- [个人财务仪表盘](https://github.com/maybe-finance/maybe) — 开源个人收支与净资产管理工具，支持多账户、预算设置、投资组合与图表分析。  
   标签：React / Chart.js / Supabase / PWA
 - [Markdown 在线编辑器](https://v0.dev/) — 所见即所得的 Markdown 编辑器，支持实时预览、导出 PDF 和代码高亮。  
   标签：React / CodeMirror / marked / PWA
@@ -894,7 +896,7 @@
 
 ### 游戏
 
-- [2048 Game - AI 版](https://github.com/topics/vibe-coding) — 经典 2048 游戏加 AI 自动求解器，支持键盘操作和 AI 演示模式。  
+- [2048 Game - AI 版](https://github.com/rlorenzo/2048-Solver) — 经典 2048 游戏加 AI 自动求解器，支持键盘操作、时间线回放和 AI 策略演示。  
   标签：TypeScript / Canvas / AI / 算法
 - [Fly Pieter 飞行模拟器](https://fly.pieter.com) — Pieter Levels 用 Cursor 仅 3 小时做出的 3D 多人飞行游戏，17 天冲到 $1M ARR，马斯克亲自转发，是 Vibe Coding 最出圈的标志性作品。  
   标签：Three.js / 多人在线 / 广告变现 / 浏览器游戏
