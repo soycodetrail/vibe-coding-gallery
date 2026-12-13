@@ -1,7 +1,7 @@
 # Vibe Coding 作品展
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Items](https://img.shields.io/badge/items-1296-2563eb)](https://soycodetrail.github.io/vibe-coding-gallery/)
+[![Items](https://img.shields.io/badge/items-1305-2563eb)](https://soycodetrail.github.io/vibe-coding-gallery/)
 [![Categories](https://img.shields.io/badge/categories-13-059669)](#内容导航)
 [![Live Showcase](https://img.shields.io/badge/Live-GitHub%20Pages-0ea5e9)](https://soycodetrail.github.io/vibe-coding-gallery/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-16a34a)](CONTRIBUTING.md)
@@ -14,7 +14,7 @@
 >
 > **关注我们**：小红书「豆奶与程序猫」 · 微信 `beancode2665` · [B站](https://search.bilibili.com/upuser?keyword=%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB) · [抖音](https://www.douyin.com/search/%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB?type=user) · [GitHub @soycodetrail](https://github.com/soycodetrail)
 >
-> 最近同步：`2026-12-12 16:39:15 UTC`（由脚本自动同步自 豆码涌现学习站（BeanCode Emergence））
+> 最近同步：`2026-12-13 16:01:02 UTC`（由脚本自动同步自 豆码涌现学习站（BeanCode Emergence））
 
 ## 系列展示站（豆码涌现学习站（BeanCode Emergence） · 更多精选内容）
 
@@ -24,23 +24,23 @@
 
 <a id="内容导航" name="内容导航"></a>
 
-## 内容导航（1296 个精选条目 / 13 个分类）
+## 内容导航（1305 个精选条目 / 13 个分类）
 
 > 各分类内部按热度优先、同热度按名称排序；点击任意分类即可跳转，也可在[在线卡片站](https://soycodetrail.github.io/vibe-coding-gallery/)中按关键字与标签即时筛选。
 
 - [Web 应用](#cat-web-应用)（72）
-- [游戏](#cat-游戏)（90）
-- [效率工具](#cat-效率工具)（164）
+- [游戏](#cat-游戏)（91）
+- [效率工具](#cat-效率工具)（166）
 - [Agent](#cat-agent)（175）
 - [AI 工具](#cat-ai-工具)（267）
-- [金融财经](#cat-金融财经)（42）
+- [金融财经](#cat-金融财经)（43）
 - [AI办公](#cat-ai办公)（133）
-- [教育学习](#cat-教育学习)（78）
-- [设计创意](#cat-设计创意)（118）
+- [教育学习](#cat-教育学习)（79）
+- [设计创意](#cat-设计创意)（120）
 - [电商营销](#cat-电商营销)（52）
 - [音乐音频](#cat-音乐音频)（29）
-- [医疗健康](#cat-医疗健康)（48）
-- [社交社区](#cat-社交社区)（28）
+- [医疗健康](#cat-医疗健康)（49）
+- [社交社区](#cat-社交社区)（29）
 
 ---
 
@@ -195,7 +195,7 @@
 
 <a id="cat-游戏" name="cat-游戏"></a>
 
-### 游戏（90）
+### 游戏（91）
 
 - [《八十亿分之一》One in 8 Billion](https://1in8b.life) — 韩国开发者 Jin's Earth 用 Claude Opus 约 4 小时开发的人生模拟互动作品，单帖 5700 万+ 浏览、《勇者斗恶龙》堀井雄二转发、2 万+ 同时在线，是 vibe coding 的现象级叙事实验。  
   标签：5700万浏览 / 堀井雄二转发 / 2万+在线 / 人生模拟
@@ -315,6 +315,8 @@
   标签：5619 Star / 一人游戏工作室 / 游戏画布 / 开源
 - [Oyster Arcade](https://arcade.oyster.to) — 复古 CRT 风格的街机合集，内含太空侵略者等多款小游戏，宣称端到端用 Claude Code 构建。  
   标签：街机 / 复刻 / 合集
+- [Pixelcore - 让 Agent 做像素游戏的技能包](https://github.com/xikhar/pixelcore) — 开源的 Agent Skill，让编码助手按规范化流程制作像素艺术游戏与动画，涵盖精灵、场景与逐帧动画，GitHub 2,685 星，AI 创作新玩法。  
+  标签：像素艺术 / 游戏开发 / Agent Skills / 动画
 - [PokeBonk - 一人用 AI 两周搓出的 3D 宝可梦割草爆款](https://pokebonk.com/) — 西班牙独立开发者 Charcher 借助 Blender + Claude Opus 生成 3D 资产、AI 辅助写代码，两周独自完成的 3D 宝可梦幸存者游戏：关都 151 只宝可梦、进化链、属性克制、多人联机一应俱全；2026-10-14 上线后预告片吸引 100 万人围观、注册玩家突破 50.4 万、数日内总玩家破 100 万，服务器被挤爆紧急扩容，登顶国内外游戏热榜。  
   标签：100 万+玩家 / 一人开发 / 两周完成 / 3D 割草 / 宝可梦
 - [PortWatch VI - GTA VI 到底能不能在 PC 上跑](https://github.com/4lwayz/portwatch-vi) — 实时追踪「GTA VI 到底能不能在 PC 上跑」的社区移植进展，把全球玩家的逆向、重编译与模拟努力汇总成一个页面，话题性拉满；GitHub 7,907 星（2026-12-01 实测），单周暴涨约 7,450 星、登顶 GitHub 飙升榜第 6。  
@@ -380,7 +382,7 @@
 
 <a id="cat-效率工具" name="cat-效率工具"></a>
 
-### 效率工具（164）
+### 效率工具（166）
 
 - [个人财务仪表盘](https://github.com/maybe-finance/maybe) — 开源个人收支与净资产管理工具，支持多账户、预算设置、投资组合与图表分析。  
   标签：React / Chart.js / Supabase / PWA
@@ -546,6 +548,8 @@
   标签：MCP / HTML 转 Markdown / Node.js
 - [i-have-adhd - 让 Agent 别把答案埋起来](https://github.com/ayghri/i-have-adhd) — ayghri 开源的 ADHD 友好型 Agent 输出技能：强制编码 Agent 把关键结论、答案与下一步直接亮在显眼处，而不是藏进冗长输出里；GitHub 5.4 万+ Star、GitHub Trending 周榜第一，解决「答案被埋」的普遍痛点。  
   标签：5.4万 Star / Agent 输出 / ADHD 友好
+- [iDroid - 手机上原生运行 iOS 的硬核项目](https://github.com/tiann/idroid) — 无需刷机、无需 root、不靠 CPU 模拟，在安卓 arm64 手机上以 App 形式原生启动未修改的 iOS 系统，GitHub 9,929 星，本周飙升榜第 2。  
+  标签：iOS / Android / 系统模拟 / 开源
 - [Immich Photo Manager](https://github.com/drolosoft/immich-photo-manager) — 为自托管照片库 Immich 打造的自然语言管理界面，用一句话完成照片搜索、整理与批量操作。  
   标签：Immich / NL Interface / Photos
 - [IrisGo - 一人公司的「示教式」自动化](https://irisgo.ai/solopreneur) — Product Hunt 2026-10-07 日榜热门（356 票）：演示一次操作，把收件箱、会议纪要、待办等重复工作转成可复用流程，全程本地运行、敏感数据不外流，专为独立开发者与一人公司打造。  
@@ -656,6 +660,8 @@
   标签：TypeScript / ai / automatic / automation
 - [ShortGPT](https://github.com/RayVentura/ShortGPT) — ShortGPT - Experimental AI framework for youtube shorts / tiktok channel automation  
   标签：Python / ai / artificial-intelligence / automation
+- [simbox - Linux上近原生跑苹果生态](https://github.com/anshpay/simbox) — 在 Linux 上以近原生速度运行 iOS/iPadOS/watchOS/tvOS 模拟器，零虚拟机、免 Mac 开发 SwiftUI 与 XCTest，316ms 唤醒 macOS KVM，GitHub 2,828 星。  
+  标签：iOS模拟器 / Linux / 跨平台开发 / 开源
 - [Site Spy - 把任意网页变成 RSS 监控源](https://sitespy.app) — 浏览器扩展 + 网页面板：监控任意页面的变化并以 diff 形式呈现，支持元素级精准追踪（只盯价格 / 库存 / 标题），变化即推送，还能把每个监控导出为 RSS、并开放 MCP 给 AI Agent。Hacker News 2026-03-11 登顶 320 分，是 Visualping / Distill 的轻量替代。  
   标签：HN 320 分 / 元素级监控 / RSS 导出 / MCP
 - [skills](https://github.com/browser-act/skills) — Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms when stuck. Parallel multi-task executio  
@@ -1607,7 +1613,7 @@
 
 <a id="cat-金融财经" name="cat-金融财经"></a>
 
-### 金融财经（42）
+### 金融财经（43）
 
 - [500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects) — The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides l  
   标签：Python / ai-agents / genai / 41.3k Stars
@@ -1671,6 +1677,8 @@
   标签：7.6万星 / 开源金融 / 量化数据 / AI Agent
 - [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) — World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn  
   标签：Python / agent / agentic-ai / ai
+- [Quant Trading Math - 量化交易数学速查库](https://github.com/51bodila/quant-trading-math) — 开源量化交易数学体系：10 个层级、50 个公式、148 个经测试可用的 Python 函数，覆盖任意交易系统并附面试题，GitHub 3,469 星，金融编程实战宝典。  
+  标签：量化交易 / Python / 金融数学 / 开源
 - [SaaStr.ai - AI 估值计算器](https://www.saastr.ai/) — SaaStr 创始人 Jason Lemkin 用 Replit Agent + Claude Code 手搓的 SaaS 估值工具，输入 ARR/增长率即出可辩护估值区间；上线 45 天狂揽 50 万用户，每月处理数十万次估值计算。  
   标签：50 万用户 / 45 天 / 估值工具 / 非技术创始人
 - [Sure 理财分支](https://github.com/we-promise/sure) — Maybe Finance 的活跃维护分支，浏览器、macOS 与移动端均可使用，持续更新理财功能。  
@@ -1967,7 +1975,7 @@
 
 <a id="cat-教育学习" name="cat-教育学习"></a>
 
-### 教育学习（78）
+### 教育学习（79）
 
 - [灵珠 - 人人可用的 AI 创造平台](https://lzhu.cn/) — 上海语生科学出品的国产 Vibe Coding 平台，已深入教育、医疗、中小企业与政务。学生 AI 应用生成成功率 98.1%，更有 10 岁小学生独立做出「超级吃豆大冒险」。  
   标签：国产 / 教育 / 中小学生 / 98%成功率
@@ -2023,6 +2031,8 @@
   标签：Dart / ai / education / english-learning
 - [FootballGPT - 用 Claude 做的 AI 足球教练，2.1 万人注册](https://footballgpt.co) — 面向足球教练的 AI 助手：自动排训练课、画动态战术跑位图、分析比赛与技术视频并给出执教建议，还有球员/家长/足球经理游戏模式。TrustMRR 经 Stripe 验证 MRR $4,296、462 个活跃订阅（2026-12-07），官网自述注册用户超 21,000；创始人 2026-01 起用 Claude Code 从零 vibe code，无团队无融资。  
   标签：$4,296 MRR / 2.1万用户 / Stripe验证 / 体育 AI
+- [Game-Anything - 把知识变成可玩游戏的 AI 框架](https://github.com/HKUDS/Game-Anything) — HKUDS 开源「Play Games, Learn Anything」，一句话让 AI 把任意知识点做成浏览器游戏，GitHub 6,462 星，MIT 协议，内置 16 款跨学科游戏与 Agent 训练环境。  
+  标签：AI教育 / 游戏化学习 / Agent Skills / MIT
 - [Gauth Unlimited Digital Canvas - 无限白板上的 AI 家教](https://www.gauth.com/course) — Gauth 推出的 AI Course 无限数字画布：把整门课铺在一块可缩放白板上，章节并排、板书同步、随时向 AI Tutor 提问并导出 PDF。Product Hunt 当日榜 #1（480+ 票），App 累计下载超 2 亿、月活约 8600 万。  
   标签：Product Hunt #1 / 2 亿+ 下载 / AI 白板家教
 - [GradLoom](https://gradloom.app) — 帮助学生与应届生规划职业方向的平台，可按国家查询职业路径与薪资。  
@@ -2128,7 +2138,7 @@
 
 <a id="cat-设计创意" name="cat-设计创意"></a>
 
-### 设计创意（118）
+### 设计创意（120）
 
 - [归藏 PPT Skill - AI 生成专业级网页 PPT](https://github.com/op7418/guizang-ppt-skill) — 歸藏开源的 AI 编码 Agent 技能包，把 PPT 生成做成版式工程（电子杂志风 + 瑞士国际主义风），25 天破万 Star、GitHub 已超 2.3 万 Star，AGPL 协议。  
   标签：开源 / AI PPT / 版式工程 / 2.3万 Star
@@ -2252,6 +2262,8 @@
   标签：22.8K 星 / 99种电影风格 / 代码拍片 / Claude Code / 开源
 - [Liquid Glass - 用 WebGPU 折射做React玻璃拟态控件](https://github.com/bilalgursen/liquid-glass) — 开源 React 玻璃拟态控件库：每个按钮、开关、滑块都是真实折射的 WebGPU 玻璃材质，把苹果式液态玻璃设计带进 Web。GitHub 权威 Star 数 2,506（2026-12-07 实测），单日新增约 894 星，冲上 Git of Anton 前端设计榜。  
   标签：2,500+ Star / WebGPU / 玻璃拟态 / React 控件
+- [Live2D Studio - 零SDK的WebGL2角色工作室](https://github.com/misakago/langcore-live2d-studio) — LangCore 开源的 Live2D Studio，47 部件角色绑定、Physics3 物理、本地隐私 ARKit 面部追踪，桌面移动端五语言界面并带 Agent Skill，GitHub 2,887 星。  
+  标签：Live2D / 数字人 / WebGL2 / Agent Skills
 - [Logo Generator Skill](https://github.com/op7418/logo-generator-skill) — 专业 SVG Logo 生成技能，依据产品特征产出 6 个以上候选方案并附带高端展示排版。  
   标签：SVG / Skill / 标志设计
 - [LogoCreator](https://github.com/Nutlope/logocreator) — 基于 Flux 模型的免费开源 Logo 生成器，几秒钟生成品牌 Logo 并导出整套品牌物料，无需注册。  
@@ -2302,6 +2314,8 @@
   标签：57K Star / PPT 生成 / AI 演示 / 开源
 - [qiaomu-design](https://github.com/joeseesun/qiaomu-design) — 偏执型设计顾问：反 AI 味设计 + 风格试衣间 + 58 站设计系统库的 Claude Code Skill | Opinionated design advisor for Claude Code: anti-generic UI, style fitting room, 58 real-sit  
   标签：JavaScript / agent-skill / chinese-typography / claude-code
+- [Qwen-SVG - 用纯代码统一生成图像视频声音](https://github.com/QwenLM/Qwen-SVG) — 阿里通义千问开源多模态模型，把视觉、语言、音频统一写成一份可读可编辑的 SVG 代码，一个文件同时绘图、动画、排版与合成声音，GitHub 2,891 星。  
+  标签：多模态生成 / SVG / AI创作 / 阿里开源
 - [React Bits - 最大的开源 React 动画交互组件库](https://github.com/DavidHDev/react-bits) — 「The largest open-source library of animated, interactive components」：数百个可直接复制粘贴的动画组件与效果，通过 shadcn CLI 安装，专治 AI 生成应用「能跑但不好看」的痛点，是让 vibe coding 产品界面更精致的首选设计资源。GitHub 5.2 万+ Star（API 实测 52,194），2026-11 GitHub 涨星榜常客。  
   标签：5.2万 Star / 动画组件 / shadcn CLI / UI 设计 / 开源
 - [ReelMimic - 给参考视频一键复刻同款风格](https://github.com/edenfunf/reelmimic) — GitHub 1.7k+ Star 的本地 AI 视频工具：丢入一段参考视频 + 一句话，自动拆解镜头节奏/转场/配色，由最多 6 个 Agent 并行生成、各自审查，输出同风格全新 2D 动画（水彩/像素/动漫等 7 种画风）。2026-09 上线即登 GitHub Trending。  
@@ -2541,7 +2555,7 @@
 
 <a id="cat-医疗健康" name="cat-医疗健康"></a>
 
-### 医疗健康（48）
+### 医疗健康（49）
 
 - [AbMaxx - AI 腹肌教练，月入 4.7 万美元](https://abmaxx.app) — 拍照分析你的腹部形态、按体格与目标定制训练计划并追踪进度；RevenueCat 验证近 30 天收入 $47,034、MRR $24,302、6,924 个付费订阅、App Store 4.7 分（2,460 评分）（TrustMRR 2026-11-30），Lovable vibe coding 出来的健身变现爆款。  
   标签：$47K月收入 / AI健身 / 6924订阅 / 4.7分 / Vibe Coding
@@ -2631,6 +2645,8 @@
   标签：NLP / PyTorch / 聊天机器人
 - [Table Habit](https://github.com/friesi23/mhabit) — 开源微习惯打卡应用，含积分体系、成长图表与 WebDAV 多端同步，注重隐私本地存储。  
   标签：Flutter / 习惯打卡 / WebDAV
+- [Universal Brain - 统一脑信号基础模型](https://github.com/facebookresearch/universal-brain) — Meta（Facebook Research）开源的通用脑模型，用单一基础模型统一处理 EEG、MEG、iEEG、fMRI 与 fNIRS 五种脑信号，GitHub 1,466 星，医疗 AI 全新底座。  
+  标签：脑科学 / 基础模型 / 医疗AI / Meta开源
 - [Workout Tracker](https://github.com/jovandeginste/workout-tracker) — 面向个人或家庭使用的运动追踪 Web 应用，侧重跑步等 GPX 轨迹活动的记录与分析。  
   标签：GPX / Go / 运动记录
 - [Yoga Pose Detection App](https://github.com/amartya04/Yoga-Pose-Detection-App) — 基于 React 的瑜伽体式检测网页应用，摄像头实时识别并对照标准姿势。  
@@ -2642,7 +2658,7 @@
 
 <a id="cat-社交社区" name="cat-社交社区"></a>
 
-### 社交社区（28）
+### 社交社区（29）
 
 - [/dev/null - 48 小时直播搭出的开发者社交网络](https://dev-null.sh/) — Product Hunt 2026-10-20 当日榜 #1（482 票），并在 Hacker News 与 X 全网爆火：JetBrains 办公室 48 小时直播从零搭出的开发者社交网络，用 GitHub 登录、发 "commit"、点 "star"；Vercel CEO Guillermo Rauch 盛赞 "really well done"，开源（615）。  
   标签：PH #1 / 482 票 / 48h 直播 / 开源
@@ -2664,6 +2680,8 @@
   标签：AI 小程序 / 互动游戏 / TikTok 式 / 零代码 / 60万+ 安装
 - [Instagram Agent Skill - 13 个技能包揽账号内容运营](https://github.com/Jakeschincariol/instagram-agent-skill) — 为 Claude Code 打造的 13 个 /ig-* 技能，覆盖 Reels 脚本、爆款研究、caption 优化、去 AI 味、主页评分、一周排期与数据复盘，本地 Python 工具零依赖、按账号自身基线判断什么是真爆款；GitHub 10,391 星（2026-11-30 实测），11 月单月新增 6,511 星登上 GitHub 月榜。  
   标签：10.4K 星 / 13个IG技能 / 内容运营 / Agent Skill / 开源
+- [LangBot - 让 AI 在聊天软件里干活的Agent平台](https://github.com/langbot-app/LangBot) — 开源多平台聊天机器人框架，覆盖微信/企微/飞书/钉钉/QQ/Telegram/Discord 等，集成工作流、Agent 与知识库编排，GitHub 23,837 星，周增 4,351 登增长榜。  
+  标签：聊天机器人 / Agent框架 / 知识库 / 开源
 - [Lemmy](https://github.com/LemmyNet/lemmy) — 联邦化的 Reddit 类链接聚合与讨论社区，支持投票、板块与跨实例互动，常作为去中心化论坛方案。  
   标签：论坛 / 联邦宇宙 / Reddit 类
 - [Mastodon 长毛象](https://github.com/mastodon/mastodon) — 最知名的去中心化联邦微博客网络，基于 ActivityPub 协议，任何人都可以自建实例加入联邦宇宙。  

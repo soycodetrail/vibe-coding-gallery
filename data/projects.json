@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T16:39:15.249Z",
+  "updatedAt": "2026-12-13T16:01:02.594Z",
   "items": [
     {
       "name": "Todo App - Apple 风格",
@@ -20555,6 +20555,150 @@
       "icon": "",
       "bg": "linear-gradient(135deg, #b45309 0%, #f59e0b 100%)",
       "tool": "Cursor",
+      "hot": 0
+    },
+    {
+      "name": "Game-Anything - 把知识变成可玩游戏的 AI 框架",
+      "desc": "HKUDS 开源「Play Games, Learn Anything」，一句话让 AI 把任意知识点做成浏览器游戏，GitHub 6,462 星，MIT 协议，内置 16 款跨学科游戏与 Agent 训练环境。",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "category": "教育学习",
+      "tags": [
+        "AI教育",
+        "游戏化学习",
+        "Agent Skills",
+        "MIT"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #3d1a6b 0%, #5b2ea8 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "LangBot - 让 AI 在聊天软件里干活的Agent平台",
+      "desc": "开源多平台聊天机器人框架，覆盖微信/企微/飞书/钉钉/QQ/Telegram/Discord 等，集成工作流、Agent 与知识库编排，GitHub 23,837 星，周增 4,351 登增长榜。",
+      "url": "https://github.com/langbot-app/LangBot",
+      "category": "社交社区",
+      "tags": [
+        "聊天机器人",
+        "Agent框架",
+        "知识库",
+        "开源"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #12294d 0%, #274b8f 100%)",
+      "tool": "多模型集成",
+      "hot": 0
+    },
+    {
+      "name": "iDroid - 手机上原生运行 iOS 的硬核项目",
+      "desc": "无需刷机、无需 root、不靠 CPU 模拟，在安卓 arm64 手机上以 App 形式原生启动未修改的 iOS 系统，GitHub 9,929 星，本周飙升榜第 2。",
+      "url": "https://github.com/tiann/idroid",
+      "category": "效率工具",
+      "tags": [
+        "iOS",
+        "Android",
+        "系统模拟",
+        "开源"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #8a1c1c 0%, #c42b2b 100%)",
+      "tool": "C++",
+      "hot": 0
+    },
+    {
+      "name": "Qwen-SVG - 用纯代码统一生成图像视频声音",
+      "desc": "阿里通义千问开源多模态模型，把视觉、语言、音频统一写成一份可读可编辑的 SVG 代码，一个文件同时绘图、动画、排版与合成声音，GitHub 2,891 星。",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "category": "设计创意",
+      "tags": [
+        "多模态生成",
+        "SVG",
+        "AI创作",
+        "阿里开源"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #5c1f0e 0%, #a83a12 100%)",
+      "tool": "通义千问",
+      "hot": 0
+    },
+    {
+      "name": "Pixelcore - 让 Agent 做像素游戏的技能包",
+      "desc": "开源的 Agent Skill，让编码助手按规范化流程制作像素艺术游戏与动画，涵盖精灵、场景与逐帧动画，GitHub 2,685 星，AI 创作新玩法。",
+      "url": "https://github.com/xikhar/pixelcore",
+      "category": "游戏",
+      "tags": [
+        "像素艺术",
+        "游戏开发",
+        "Agent Skills",
+        "动画"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #7a1240 0%, #cf2d6b 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "Live2D Studio - 零SDK的WebGL2角色工作室",
+      "desc": "LangCore 开源的 Live2D Studio，47 部件角色绑定、Physics3 物理、本地隐私 ARKit 面部追踪，桌面移动端五语言界面并带 Agent Skill，GitHub 2,887 星。",
+      "url": "https://github.com/misakago/langcore-live2d-studio",
+      "category": "设计创意",
+      "tags": [
+        "Live2D",
+        "数字人",
+        "WebGL2",
+        "Agent Skills"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0a4f4f 0%, #137a72 100%)",
+      "tool": "WebGL2",
+      "hot": 0
+    },
+    {
+      "name": "simbox - Linux上近原生跑苹果生态",
+      "desc": "在 Linux 上以近原生速度运行 iOS/iPadOS/watchOS/tvOS 模拟器，零虚拟机、免 Mac 开发 SwiftUI 与 XCTest，316ms 唤醒 macOS KVM，GitHub 2,828 星。",
+      "url": "https://github.com/anshpay/simbox",
+      "category": "效率工具",
+      "tags": [
+        "iOS模拟器",
+        "Linux",
+        "跨平台开发",
+        "开源"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #14285c 0%, #3f4fb0 100%)",
+      "tool": "KVM",
+      "hot": 0
+    },
+    {
+      "name": "Universal Brain - 统一脑信号基础模型",
+      "desc": "Meta（Facebook Research）开源的通用脑模型，用单一基础模型统一处理 EEG、MEG、iEEG、fMRI 与 fNIRS 五种脑信号，GitHub 1,466 星，医疗 AI 全新底座。",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "category": "医疗健康",
+      "tags": [
+        "脑科学",
+        "基础模型",
+        "医疗AI",
+        "Meta开源"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #04452f 0%, #0a7a4f 100%)",
+      "tool": "PyTorch",
+      "hot": 0
+    },
+    {
+      "name": "Quant Trading Math - 量化交易数学速查库",
+      "desc": "开源量化交易数学体系：10 个层级、50 个公式、148 个经测试可用的 Python 函数，覆盖任意交易系统并附面试题，GitHub 3,469 星，金融编程实战宝典。",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "category": "金融财经",
+      "tags": [
+        "量化交易",
+        "Python",
+        "金融数学",
+        "开源"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0d3b38 0%, #167a70 100%)",
+      "tool": "Python",
       "hot": 0
     }
   ],
