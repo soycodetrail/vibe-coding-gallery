@@ -1,8 +1,8 @@
 # Vibe Coding 作品展
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Items](https://img.shields.io/badge/items-1305-2563eb)](https://soycodetrail.github.io/vibe-coding-gallery/)
-[![Categories](https://img.shields.io/badge/categories-13-059669)](#内容导航)
+[![Items](https://img.shields.io/badge/items-1314-2563eb)](https://soycodetrail.github.io/vibe-coding-gallery/)
+[![Categories](https://img.shields.io/badge/categories-14-059669)](#内容导航)
 [![Live Showcase](https://img.shields.io/badge/Live-GitHub%20Pages-0ea5e9)](https://soycodetrail.github.io/vibe-coding-gallery/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-16a34a)](CONTRIBUTING.md)
 
@@ -14,7 +14,7 @@
 >
 > **关注我们**：小红书「豆奶与程序猫」 · 微信 `beancode2665` · [B站](https://search.bilibili.com/upuser?keyword=%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB) · [抖音](https://www.douyin.com/search/%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB?type=user) · [GitHub @soycodetrail](https://github.com/soycodetrail)
 >
-> 最近同步：`2026-12-13 16:01:02 UTC`（由脚本自动同步自 豆码涌现学习站（BeanCode Emergence））
+> 最近同步：`2026-12-14 16:01:22 UTC`（由脚本自动同步自 豆码涌现学习站（BeanCode Emergence））
 
 ## 系列展示站（豆码涌现学习站（BeanCode Emergence） · 更多精选内容）
 
@@ -24,29 +24,30 @@
 
 <a id="内容导航" name="内容导航"></a>
 
-## 内容导航（1305 个精选条目 / 13 个分类）
+## 内容导航（1314 个精选条目 / 14 个分类）
 
 > 各分类内部按热度优先、同热度按名称排序；点击任意分类即可跳转，也可在[在线卡片站](https://soycodetrail.github.io/vibe-coding-gallery/)中按关键字与标签即时筛选。
 
-- [Web 应用](#cat-web-应用)（72）
+- [Web 应用](#cat-web-应用)（73）
 - [游戏](#cat-游戏)（91）
-- [效率工具](#cat-效率工具)（166）
-- [Agent](#cat-agent)（175）
+- [效率工具](#cat-效率工具)（169）
+- [Agent](#cat-agent)（176）
 - [AI 工具](#cat-ai-工具)（267）
 - [金融财经](#cat-金融财经)（43）
 - [AI办公](#cat-ai办公)（133）
-- [教育学习](#cat-教育学习)（79）
+- [教育学习](#cat-教育学习)（80）
 - [设计创意](#cat-设计创意)（120）
-- [电商营销](#cat-电商营销)（52）
+- [电商营销](#cat-电商营销)（54）
 - [音乐音频](#cat-音乐音频)（29）
 - [医疗健康](#cat-医疗健康)（49）
 - [社交社区](#cat-社交社区)（29）
+- [AI工具](#cat-ai工具)（1）
 
 ---
 
 <a id="cat-web-应用" name="cat-web-应用"></a>
 
-### Web 应用（72）
+### Web 应用（73）
 
 - [1001 Albums Generator](https://1001albumsgenerator.com) — 每天随机推荐《1001 Albums You Must Hear Before You Die》专辑并打分记录的音乐打卡工具。  
   标签：音乐 / 每日推荐 / 收藏打卡
@@ -60,6 +61,8 @@
   标签：TypeScript / anthropic / artificial-intelligence / gemini
 - [ARTEX](https://github.com/BaaRai/ARTEX) — ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGP  
   标签：Go / ai / ai-agents / artex
+- [Artie Catalog - 几分钟画清数据血缘的免费目录](https://www.artie.com/catalog) — Product Hunt 2026-12-09 热榜 125 票，免费数据目录工具，帮团队与 AI Agent 在几分钟内映射数据血缘，查清表来源、依赖项以及 PII 存在哪里。  
+  标签：数据目录 / 数据血缘 / PII / Agent友好
 - [awesome-opensource-boilerplates](https://github.com/EinGuterWaran/awesome-opensource-boilerplates) — A curated list of production-ready and free SaaS boilerplates and starter templates. Build your next software-as-a-service project with battle-tested  
   标签：awesome / awesome-list / boilerplate / 2.0k Stars
 - [bolt.diy](https://github.com/stackblitz-labs/bolt.diy) — 社区维护的开源 Bolt.new 替代品，可在浏览器里用提示词生成完整全栈应用，支持 19+ AI 提供商与本地模型。  
@@ -382,7 +385,7 @@
 
 <a id="cat-效率工具" name="cat-效率工具"></a>
 
-### 效率工具（166）
+### 效率工具（169）
 
 - [个人财务仪表盘](https://github.com/maybe-finance/maybe) — 开源个人收支与净资产管理工具，支持多账户、预算设置、投资组合与图表分析。  
   标签：React / Chart.js / Supabase / PWA
@@ -436,10 +439,14 @@
   标签：书签管理 / AI 分类 / 效率工具
 - [budibase](https://github.com/Budibase/budibase) — AI agents, automations and apps that run your operations. Model agnostic.  
   标签：TypeScript / ai-agents / ai-agents-automation / ai-app-builder-free
+- [Buffy by Freebuff - 免费无限制的个人 AI 助手](https://freebuff.com/buffy) — Product Hunt 2026-12-08 日榜第 1 名、419 票的爆款个人 AI 助手，能连接工具、代购物、安排任务并主动协助工作，覆盖 iOS、Android、Web 与桌面端。  
+  标签：个人助手 / 主动AI / 跨平台 / PH日榜第一
 - [burnd](https://github.com/garvitsurana271/burnd) — 成本控制 CLI，识别 8 种常见 token 泄漏模式并给出节省估算，帮团队管住 AI 编码开销。  
   标签：Cost / CLI / Optimization
 - [cadence](https://github.com/cadence-workflow/cadence) — Cadence is a distributed, scalable, durable, and highly available orchestration engine to execute asynchronous long-running business logic in a scalab  
   标签：Go / cadence / distributed-systems / golang
+- [Callhome - 让编码 Agent 自己搞定 Webhook 调试](https://callhome.dev) — Product Hunt 2026-12-08 热榜 419 票、Apache-2.0 开源，安全团队 Casco 出品的 webhook.site 替代，让 Claude Code、Cursor、Codex 经 MCP 自建回调端点并捕获请求，无需人工刷新。  
+  标签：Webhook调试 / MCP / 开源 / 编码Agent
 - [camofox-browser](https://github.com/jo-inc/camofox-browser) — Stealth headless browser for AI agents — bypass Cloudflare, bot detection, and anti-scraping. Drop-in Puppeteer/Playwright replacement.  
   标签：JavaScript / ai-agent / anti-bot / antidetect-browser
 - [cc-cost](https://github.com/lob-labs/cc-cost) — 单文件 Python 命令行工具，汇报 Claude Code 使用成本、缓存命中率与最贵对话轮次。  
@@ -582,6 +589,8 @@
   标签：Product Hunt 172 / AI 文档 / 桌面应用
 - [Mirora](https://mirora.me) — 专为 ADHD 人群设计的语音思维捕捉工具，说话即自动整理账单/日程/提醒，完全免费。  
   标签：ADHD / 语音输入 / 记忆助手
+- [Mo for Pull Requests - 守在 PR 上的 AI 测试工程师](https://momentic.ai/mo) — Product Hunt 2026-12-09 热榜 137 票，Momentic 推出的 AI QA 工程师，读取 PR diff 后在浏览器、iOS 与 Android 模拟器里自动跑关键流程，并附上复现步骤、视频与分诊说明。  
+  标签：AI测试 / PR自动化 / QA / 移动端
 - [mobile-agent-testers - 20 个 AI 测试员同时在 20 台手机上找 Bug](https://github.com/pierridotite/mobile-agent-testers) — 用 GitHub 免费 runner，让 20 个 Claude Code Agent 在 iOS 模拟器和 Android 模拟器上并行上手 20 台手机，自动发现流程断裂、翻译错误、布局错乱和无障碍问题，把移动端 QA 成本打下来；GitHub 2,700 星（2026-11-28 实测），11 月中旬建仓即登开源热榜。  
   标签：2.7K 星 / 20 台手机并行 / 移动 QA / Claude Code / 开源
 - [mobilerun](https://github.com/droidrun/mobilerun) — Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and emulators or automate cloud phon  
@@ -719,7 +728,7 @@
 
 <a id="cat-agent" name="cat-agent"></a>
 
-### Agent（175）
+### Agent（176）
 
 - [activepieces](https://github.com/activepieces/activepieces) — AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs fo  
   标签：TypeScript / ai-agent / ai-agent-tools / ai-agents
@@ -849,6 +858,8 @@
   标签：JavaScript / agent-skills / ai-agent / automation
 - [Elephant-Goldfish Model - Google 开源的设计与评审 Agent](https://github.com/google/elephant-goldfish-model) — Google 出品、20,237（单周 +4,419、增速榜第 2）；用带全新上下文的子 Agent 起草软件设计规格并交叉评审，把 Spec-Driven Development 做成可安装的 Claude Code / Codex / Gemini 插件，Apache 2.0 开源。  
   标签：20.2K Star / Google 开源 / 设计评审 / 多 Agent / Apache 2.0
+- [Evals by Agnost AI - 用生产数据养出自己的 Agent 评测集](https://agnost.ai/evals) — Product Hunt 2026-12-09 热榜 370 票，把生产环境真实对话转成黄金数据集的 AI Agent 评估平台，支持 LLM 评判器、Python 检查与 MCP/CLI/SDK/CI 多渠道对比。  
+  标签：Agent评测 / 黄金数据集 / MCP / 生产追踪
 - [Executive AI Assistant](https://github.com/langchain-ai/executive-ai-assistant) — LangChain 生产级 AI 邮件助理，可在 LangGraph Platform 上运行，通过人类确认环节代你起草、分类和回复邮件。  
   标签：LangGraph / Email / Human-in-loop
 - [firecrawl](https://github.com/firecrawl/firecrawl) — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everythin  
@@ -1975,7 +1986,7 @@
 
 <a id="cat-教育学习" name="cat-教育学习"></a>
 
-### 教育学习（79）
+### 教育学习（80）
 
 - [灵珠 - 人人可用的 AI 创造平台](https://lzhu.cn/) — 上海语生科学出品的国产 Vibe Coding 平台，已深入教育、医疗、中小企业与政务。学生 AI 应用生成成功率 98.1%，更有 10 岁小学生独立做出「超级吃豆大冒险」。  
   标签：国产 / 教育 / 中小学生 / 98%成功率
@@ -2053,6 +2064,8 @@
   标签：语言学习 / 对话陪练 / LLM
 - [learnhouse](https://github.com/learnhouse/learnhouse) — The Next-gen Open Source learning platform for everyone  
   标签：Python / ai / ai-powered / api
+- [Lenz - 给 ChatGPT 与 Claude 配一双事实核查的眼睛](https://lenz.io) — Product Hunt 2026-12-09 日榜第 3 名、339 票，作为 ChatGPT 与 Claude 官方插件自动核验草稿里的事实、数字与引用，多模型交叉验证并附来源证据，AI 通识素养实用底座。  
+  标签：事实核查 / 引用验证 / AI素养 / 多模型
 - [Mathematics-for-ML](https://github.com/dair-ai/Mathematics-for-ML) — A collection of resources to learn mathematics for machine learning  
   标签：ai / deep-learning / machine-learning / 6.5k Stars
 - [Melodre](https://github.com/MaxDevv/Melodre) — 听音符序列并用耳朵辨认的练耳应用，使用 Tone.js 加 Salamander 钢琴采样发声。  
@@ -2383,7 +2396,7 @@
 
 <a id="cat-电商营销" name="cat-电商营销"></a>
 
-### 电商营销（52）
+### 电商营销（54）
 
 - [AdAnt AI - 给病毒式社媒广告当「Claude」](https://adant.ai) — AdAnt AI 是一支创意 Agent 团队，研究 TikTok / Instagram / YouTube 爆款规律并生成高转化社媒广告。Product Hunt 2026-08-05 登顶（385-596 票），团队曾打造 5000 万+ 自然播放、平均降低 60% 获客成本。  
   标签：PH #1 或 #2 / 385-596 票 / 5000 万+ 播放 / CAC -60%
@@ -2451,6 +2464,8 @@
   标签：EDM / Newsletter / 自托管
 - [LocalRank.so - 本地 SEO 工具，累计收入 75 万美元](https://localrank.so) — 一站式本地 SEO 工具，帮代理商不招人也能让客户 30 天冲上 Google 第一；Stripe 验证 MRR $16,362、累计收入 $756,010（TrustMRR 2026-11-30），Cursor 开发的 B2B 变现标杆。  
   标签：$16K MRR / 本地SEO / $756K累计 / Cursor开发 / B2B
+- [Makelead - 从 LinkedIn 挖潜客的 AI SDR](https://makelead.io) — Product Hunt 2026-12-09 热榜 139 票，面向创始人与代理机构的 AI SDR，按理想客户画像每天在 LinkedIn 找潜客、写消息、跨渠道跟进，并由 AI setter 挖掘需求引导至会议。  
+  标签：销售拓客 / LinkedIn / AI SDR / 自动化外联
 - [Maxma - 7×24 小时替你优化付费广告的 AI 队友](https://maxma.ai) — 前宝洁、Asana 营销科学家创办的全自动付费广告 Agent：从搭建追踪、在 10+ 广告平台投放，到素材打标分析、真实增量效果测量与下一分钱该花在哪，端到端替你干完整个专家团队的活；任何改动都要你批准才执行，$99/月起。2026-11-10 登 Product Hunt 当日榜 #2（335 票、38 评论），是 AI 营销 Agent 赛道的新爆款。  
   标签：PH 日榜#2 / 335 票 / AI 广告 Agent / $99/月起 / P&G 团队
 - [Medusa Next.js 店面](https://github.com/medusajs/nextjs-starter-medusa) — 开源无头电商平台 Medusa 的官方 Next.js 前端起步模板，几分钟即可搭出自有品牌商店。  
@@ -2467,6 +2482,8 @@
   标签：GTM / AI Agent / Product Hunt #1 / 452 票
 - [Post Bridge - 用 Cursor 做进 Stripe 收入榜第 3 的 Shopify 神器](https://postbridge.app) — 把已有的 WordPress 博客挂到 Shopify 店铺的子目录下，让 SEO 权重全部沉淀在真正卖货的域名上，约 1 分钟接入、保留原编辑器与插件；独立开发者用 Cursor 做成，Stripe 验证 48,821 美元 MRR，位列 SHIPPED&PAID「AI 打造应用收入榜」全球第 3（2026-11 榜单）。  
   标签：$48.8K MRR / 收入榜第3 / Shopify / SEO / Stripe验证
+- [Postatron - 一个 Agent 管 8 个社交平台](https://postatron.com) — Product Hunt 2026-12-09 热榜 106 票，让 AI Agent 一次管理 8 个社交平台的发布、排期、分析与互动，通过 MCP 连接 Claude、ChatGPT、Cursor 与 Codex，并提供仪表盘与 REST API。  
+  标签：社媒运营 / MCP / 多平台 / 营销Agent
 - [Postiz - Agentic 社交媒体调度平台](https://github.com/gitroomhq/postiz-app) — 开源的 Agentic 社媒调度与增长平台，用 AI Agent 自动规划、撰写并排期多平台内容；GitHub 40.8K，社区活跃，适合个人与团队的内容营销。  
   标签：40.8K / 开源 / 社媒调度 / Agentic
 - [Rankfender - 面向人与 AI Agent 的 SEO / GEO 操作系统](https://rankfender.com) — Product Hunt 2026-11-06 当日榜 #1（PH 13 周年当天）；把 Google 与 ChatGPT / Claude / Gemini 等 8 个 AI 助手的品牌可见度审计、文章写作、WordPress 一键发布整合为一，起价 $89/月，G2 与 Product Hunt 均有真实好评。  
@@ -2718,6 +2735,13 @@
   标签：5000万访问 / HN 爆款 / 反 AI-slop / 真人扮演 AI
 - [YouWare - 全球首个 Vibe Coding 社区](https://youware.com/) — 专为 Vibe Coding 打造的分享社区，10 万+ 创作者、30 万+ 项目在这里发布作品、互相 remix，Product Hunt 斩获 1.2K upvotes。  
   标签：社区 / 10万创作者 / 30万项目 / PH 1.2K
+
+<a id="cat-ai工具" name="cat-ai工具"></a>
+
+### AI工具（1）
+
+- [CybeDefend Open Source - 编码 Agent 能跑的开源 Snyk 替代](https://cybedefend.com) — Product Hunt 2026-12-05 日榜第 4 名、196 票，GitHub 559 星的开源 Agentic ASPM 安全平台，一条斜杠命令即可审计代码、依赖、密钥与容器，并用利用测试证明每个漏洞。  
+  标签：应用安全 / 开源 / Snyk替代 / AppSec
 
 
 ---

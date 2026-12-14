@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T16:01:02.594Z",
+  "updatedAt": "2026-12-14T16:01:22.841Z",
   "items": [
     {
       "name": "Todo App - Apple 风格",
@@ -20700,6 +20700,150 @@
       "bg": "linear-gradient(135deg, #0d3b38 0%, #167a70 100%)",
       "tool": "Python",
       "hot": 0
+    },
+    {
+      "name": "Buffy by Freebuff - 免费无限制的个人 AI 助手",
+      "desc": "Product Hunt 2026-12-08 日榜第 1 名、419 票的爆款个人 AI 助手，能连接工具、代购物、安排任务并主动协助工作，覆盖 iOS、Android、Web 与桌面端。",
+      "url": "https://freebuff.com/buffy",
+      "category": "效率工具",
+      "tags": [
+        "个人助手",
+        "主动AI",
+        "跨平台",
+        "PH日榜第一"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #862727 0%, #b63535 100%)",
+      "tool": "AI Agent",
+      "hot": 0
+    },
+    {
+      "name": "Evals by Agnost AI - 用生产数据养出自己的 Agent 评测集",
+      "desc": "Product Hunt 2026-12-09 热榜 370 票，把生产环境真实对话转成黄金数据集的 AI Agent 评估平台，支持 LLM 评判器、Python 检查与 MCP/CLI/SDK/CI 多渠道对比。",
+      "url": "https://agnost.ai/evals",
+      "category": "Agent",
+      "tags": [
+        "Agent评测",
+        "黄金数据集",
+        "MCP",
+        "生产追踪"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #865427 0%, #b67135 100%)",
+      "tool": "LLM Evals",
+      "hot": 0
+    },
+    {
+      "name": "Lenz - 给 ChatGPT 与 Claude 配一双事实核查的眼睛",
+      "desc": "Product Hunt 2026-12-09 日榜第 3 名、339 票，作为 ChatGPT 与 Claude 官方插件自动核验草稿里的事实、数字与引用，多模型交叉验证并附来源证据，AI 通识素养实用底座。",
+      "url": "https://lenz.io",
+      "category": "教育学习",
+      "tags": [
+        "事实核查",
+        "引用验证",
+        "AI素养",
+        "多模型"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #828627 0%, #afb635 100%)",
+      "tool": "ChatGPT / Claude App",
+      "hot": 0
+    },
+    {
+      "name": "Callhome - 让编码 Agent 自己搞定 Webhook 调试",
+      "desc": "Product Hunt 2026-12-08 热榜 419 票、Apache-2.0 开源，安全团队 Casco 出品的 webhook.site 替代，让 Claude Code、Cursor、Codex 经 MCP 自建回调端点并捕获请求，无需人工刷新。",
+      "url": "https://callhome.dev",
+      "category": "效率工具",
+      "tags": [
+        "Webhook调试",
+        "MCP",
+        "开源",
+        "编码Agent"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #3f8627 0%, #55b635 100%)",
+      "tool": "Claude Code / MCP",
+      "hot": 0
+    },
+    {
+      "name": "CybeDefend Open Source - 编码 Agent 能跑的开源 Snyk 替代",
+      "desc": "Product Hunt 2026-12-05 日榜第 4 名、196 票，GitHub 559 星的开源 Agentic ASPM 安全平台，一条斜杠命令即可审计代码、依赖、密钥与容器，并用利用测试证明每个漏洞。",
+      "url": "https://cybedefend.com",
+      "category": "AI工具",
+      "tags": [
+        "应用安全",
+        "开源",
+        "Snyk替代",
+        "AppSec"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #278652 0%, #35b66f 100%)",
+      "tool": "AI Agent / Go",
+      "hot": 0
+    },
+    {
+      "name": "Makelead - 从 LinkedIn 挖潜客的 AI SDR",
+      "desc": "Product Hunt 2026-12-09 热榜 139 票，面向创始人与代理机构的 AI SDR，按理想客户画像每天在 LinkedIn 找潜客、写消息、跨渠道跟进，并由 AI setter 挖掘需求引导至会议。",
+      "url": "https://makelead.io",
+      "category": "电商营销",
+      "tags": [
+        "销售拓客",
+        "LinkedIn",
+        "AI SDR",
+        "自动化外联"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #2e9a9e 0%, #29bcc2 100%)",
+      "tool": "AI SDR",
+      "hot": 0
+    },
+    {
+      "name": "Postatron - 一个 Agent 管 8 个社交平台",
+      "desc": "Product Hunt 2026-12-09 热榜 106 票，让 AI Agent 一次管理 8 个社交平台的发布、排期、分析与互动，通过 MCP 连接 Claude、ChatGPT、Cursor 与 Codex，并提供仪表盘与 REST API。",
+      "url": "https://postatron.com",
+      "category": "电商营销",
+      "tags": [
+        "社媒运营",
+        "MCP",
+        "多平台",
+        "营销Agent"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #274086 0%, #3557b6 100%)",
+      "tool": "MCP",
+      "hot": 0
+    },
+    {
+      "name": "Artie Catalog - 几分钟画清数据血缘的免费目录",
+      "desc": "Product Hunt 2026-12-09 热榜 125 票，免费数据目录工具，帮团队与 AI Agent 在几分钟内映射数据血缘，查清表来源、依赖项以及 PII 存在哪里。",
+      "url": "https://www.artie.com/catalog",
+      "category": "Web 应用",
+      "tags": [
+        "数据目录",
+        "数据血缘",
+        "PII",
+        "Agent友好"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #502786 0%, #6d35b6 100%)",
+      "tool": "Data Catalog",
+      "hot": 0
+    },
+    {
+      "name": "Mo for Pull Requests - 守在 PR 上的 AI 测试工程师",
+      "desc": "Product Hunt 2026-12-09 热榜 137 票，Momentic 推出的 AI QA 工程师，读取 PR diff 后在浏览器、iOS 与 Android 模拟器里自动跑关键流程，并附上复现步骤、视频与分诊说明。",
+      "url": "https://momentic.ai/mo",
+      "category": "效率工具",
+      "tags": [
+        "AI测试",
+        "PR自动化",
+        "QA",
+        "移动端"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #86277a 0%, #b635a5 100%)",
+      "tool": "AI QA",
+      "hot": 0
     }
   ],
   "categories": [
@@ -20766,6 +20910,11 @@
     {
       "key": "社交社区",
       "label": "社交社区",
+      "icon": ""
+    },
+    {
+      "key": "AI工具",
+      "label": "AI工具",
       "icon": ""
     }
   ]
