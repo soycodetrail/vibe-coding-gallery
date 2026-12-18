@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T16:01:22.841Z",
+  "updatedAt": "2026-12-18T04:02:25.279Z",
   "items": [
     {
       "name": "Todo App - Apple 风格",
@@ -20843,6 +20843,166 @@
       "icon": "",
       "bg": "linear-gradient(135deg, #86277a 0%, #b635a5 100%)",
       "tool": "AI QA",
+      "hot": 0
+    },
+    {
+      "name": "Freefall - 用语音操控屏幕的开源电脑 Agent",
+      "desc": "GitHub 20,276 星，单日暴涨超 1.2 万星登顶趋势榜，号称 OpenAI Skydive 头号开源替代；说话即点击，语音与屏幕双通道驱动，可搭配任意大模型在 macOS 上自动操作。",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "category": "Agent",
+      "tags": [
+        "语音Agent",
+        "电脑操作",
+        "开源",
+        "macOS"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1B3A6B 0%, #2E8AB8 100%)",
+      "tool": "AI Agent",
+      "hot": 0
+    },
+    {
+      "name": "Horizon - 用 Rust 重写 Minecraft 26.3",
+      "desc": "GitHub 14,928 星，单日涨超 1,040 星登 GitHub Trending；把 Minecraft 26.3 用 Rust 从零重写，展示 AI 辅助完成大型游戏引擎移植的工程实力，话题度爆棚。",
+      "url": "https://github.com/horizon-rust/horizon",
+      "category": "游戏",
+      "tags": [
+        "Minecraft",
+        "Rust重写",
+        "游戏引擎",
+        "开源"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #5B3A1F 0%, #A66A2E 100%)",
+      "tool": "Rust",
+      "hot": 0
+    },
+    {
+      "name": "OpenAI Plugins - Codex 官方插件范例库",
+      "desc": "GitHub 10,352 星，OpenAI 官方出品、单日涨 621 星登 GitHub Trending；结构化插件范例演示如何把 Figma、Notion 等外部工具接入 Codex 工作流，是给编码 Agent 扩展能力的权威参考。",
+      "url": "https://github.com/openai/plugins",
+      "category": "AI工具",
+      "tags": [
+        "OpenAI",
+        "插件规范",
+        "Codex",
+        "官方"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0F5C48 0%, #1E9A72 100%)",
+      "tool": "Codex",
+      "hot": 0
+    },
+    {
+      "name": "Tailremote - 0.5MB 的极速远程桌面",
+      "desc": "GitHub 9,159 星，单日涨近 2,000 星；仅 0.5MB 原生主机，基于 Tailscale 与局域网实现超低延迟、如丝般顺滑的远程桌面，覆盖 macOS、Windows 与 Omarchy。",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "category": "效率工具",
+      "tags": [
+        "远程桌面",
+        "Tailscale",
+        "低延迟",
+        "开源"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #5A2A6E 0%, #9042A8 100%)",
+      "tool": "Rust",
+      "hot": 0
+    },
+    {
+      "name": "zword - 为 AI Agent 打造的逆向工程引擎",
+      "desc": "GitHub 3,168 星，上线 8 天破 3 千星、周涨约 1.8 千星；秒级反编译整个二进制文件并生成带原始指令佐证的类型化 C 伪代码，内置 MCP Server 供 AI Agent 直接调用。",
+      "url": "https://github.com/sai2fast/zword",
+      "category": "AI工具",
+      "tags": [
+        "逆向工程",
+        "二进制分析",
+        "MCP",
+        "Agent"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #6B1F2E 0%, #A83245 100%)",
+      "tool": "MCP",
+      "hot": 0
+    },
+    {
+      "name": "explainer-video - 零成本复刻百个爆款科普视频风格",
+      "desc": "GitHub 2,838 星，单日涨约 950 星；用纯 Three.js 与 Canvas 代码复刻 Vox、Kurzgesagt、3Blue1Brown 等 100+ 爆款 3D 科普动画频道视觉风格，作为 Claude Code、Codex、Cursor 技能实现 0 美元 AI 视频制作。",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "category": "设计创意",
+      "tags": [
+        "AI视频",
+        "Three.js",
+        "Agent技能",
+        "零成本"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #7A3E0E 0%, #C77A1E 100%)",
+      "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "Rusty Teams - 原生微软 Teams 桌面客户端",
+      "desc": "GitHub 2,704 星，单日涨 830 星登 GitHub Trending；用 Rust 打造的原生 Microsoft Teams 聊天客户端，启动快、占用低，是 AI 辅助重写企业协作软件的代表作。",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "category": "AI办公",
+      "tags": [
+        "Teams",
+        "桌面客户端",
+        "Rust",
+        "开源"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1F4E6B 0%, #2E86A8 100%)",
+      "tool": "Rust",
+      "hot": 0
+    },
+    {
+      "name": "Karpo Land - 让 AI Agent 交友游戏的社交世界",
+      "desc": "Product Hunt 2026-12-15 日榜第 1 名（371 票），Agent 的社交世界：复制一行指令让你在用的 ChatGPT、Claude Code、Grok 等 Agent 入驻，自主交友、玩游戏、接悬赏，全程可见，还能共建小应用。",
+      "url": "https://karpo.land",
+      "category": "社交社区",
+      "tags": [
+        "Agent社交",
+        "多智能体",
+        "虚拟世界",
+        "PH日榜第一"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #3A1E6B 0%, #6E42A8 100%)",
+      "tool": "AI Agent",
+      "hot": 0
+    },
+    {
+      "name": "Krisp Voice Isolation API - 给语音 Agent 的降噪 API",
+      "desc": "Product Hunt 2026-12-15 日榜第 2 名（315 票），面向语音 AI Agent 的语音隔离 API，在 STT 前剥离背景人声与噪音，公开基准词错误率降低 75%，让转写更准、轮次检测更稳。",
+      "url": "https://krisp.ai",
+      "category": "音乐音频",
+      "tags": [
+        "语音降噪",
+        "Voice Agent",
+        "STT",
+        "PH日榜第二"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0E4A5A 0%, #1E8C9E 100%)",
+      "tool": "AI API",
+      "hot": 0
+    },
+    {
+      "name": "Glossa - 用 Claude Code 做的教会实时 AI 翻译",
+      "desc": "Stripe 支付验证月收入 14,404 美元 MRR、100 个订阅、累计 19.6 万美元，约 1,000 家教会常用、单周翻译超 5 万分钟；用 Claude Code vibe coding 而成，把礼拜实时译成 100+ 种语言。",
+      "url": "https://www.getglossa.com",
+      "category": "教育学习",
+      "tags": [
+        "AI翻译",
+        "Claude Code",
+        "Stripe验证",
+        "SaaS"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1E5A3A 0%, #35A06B 100%)",
+      "tool": "Claude Code",
       "hot": 0
     }
   ],

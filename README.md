@@ -1,7 +1,7 @@
 # Vibe Coding 作品展
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Items](https://img.shields.io/badge/items-1314-2563eb)](https://soycodetrail.github.io/vibe-coding-gallery/)
+[![Items](https://img.shields.io/badge/items-1324-2563eb)](https://soycodetrail.github.io/vibe-coding-gallery/)
 [![Categories](https://img.shields.io/badge/categories-14-059669)](#内容导航)
 [![Live Showcase](https://img.shields.io/badge/Live-GitHub%20Pages-0ea5e9)](https://soycodetrail.github.io/vibe-coding-gallery/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-16a34a)](CONTRIBUTING.md)
@@ -14,7 +14,7 @@
 >
 > **关注我们**：小红书「豆奶与程序猫」 · 微信 `beancode2665` · [B站](https://search.bilibili.com/upuser?keyword=%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB) · [抖音](https://www.douyin.com/search/%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB?type=user) · [GitHub @soycodetrail](https://github.com/soycodetrail)
 >
-> 最近同步：`2026-12-14 16:01:22 UTC`（由脚本自动同步自 豆码涌现学习站（BeanCode Emergence））
+> 最近同步：`2026-12-18 04:02:25 UTC`（由脚本自动同步自 豆码涌现学习站（BeanCode Emergence））
 
 ## 系列展示站（豆码涌现学习站（BeanCode Emergence） · 更多精选内容）
 
@@ -24,24 +24,24 @@
 
 <a id="内容导航" name="内容导航"></a>
 
-## 内容导航（1314 个精选条目 / 14 个分类）
+## 内容导航（1324 个精选条目 / 14 个分类）
 
 > 各分类内部按热度优先、同热度按名称排序；点击任意分类即可跳转，也可在[在线卡片站](https://soycodetrail.github.io/vibe-coding-gallery/)中按关键字与标签即时筛选。
 
 - [Web 应用](#cat-web-应用)（73）
-- [游戏](#cat-游戏)（91）
-- [效率工具](#cat-效率工具)（169）
-- [Agent](#cat-agent)（176）
+- [游戏](#cat-游戏)（92）
+- [效率工具](#cat-效率工具)（170）
+- [Agent](#cat-agent)（177）
 - [AI 工具](#cat-ai-工具)（267）
 - [金融财经](#cat-金融财经)（43）
-- [AI办公](#cat-ai办公)（133）
-- [教育学习](#cat-教育学习)（80）
-- [设计创意](#cat-设计创意)（120）
+- [AI办公](#cat-ai办公)（134）
+- [教育学习](#cat-教育学习)（81）
+- [设计创意](#cat-设计创意)（121）
 - [电商营销](#cat-电商营销)（54）
-- [音乐音频](#cat-音乐音频)（29）
+- [音乐音频](#cat-音乐音频)（30）
 - [医疗健康](#cat-医疗健康)（49）
-- [社交社区](#cat-社交社区)（29）
-- [AI工具](#cat-ai工具)（1）
+- [社交社区](#cat-社交社区)（30）
+- [AI工具](#cat-ai工具)（3）
 
 ---
 
@@ -198,7 +198,7 @@
 
 <a id="cat-游戏" name="cat-游戏"></a>
 
-### 游戏（91）
+### 游戏（92）
 
 - [《八十亿分之一》One in 8 Billion](https://1in8b.life) — 韩国开发者 Jin's Earth 用 Claude Opus 约 4 小时开发的人生模拟互动作品，单帖 5700 万+ 浏览、《勇者斗恶龙》堀井雄二转发、2 万+ 同时在线，是 vibe coding 的现象级叙事实验。  
   标签：5700万浏览 / 堀井雄二转发 / 2万+在线 / 人生模拟
@@ -294,6 +294,8 @@
   标签：解谜 / 休闲 / 策略
 - [HALDANE-4](https://haldane4.denisbondare.com) — Vibe Jam 2026 获 Cursor 官方「最具原创性」特别奖（$1,000），科幻 4X 策略游戏，宏大的太空文明叙事。  
   标签：Cursor 最佳原创 / Vibe Jam / 策略
+- [Horizon - 用 Rust 重写 Minecraft 26.3](https://github.com/horizon-rust/horizon) — GitHub 14,928 星，单日涨超 1,040 星登 GitHub Trending；把 Minecraft 26.3 用 Rust 从零重写，展示 AI 辅助完成大型游戏引擎移植的工程实力，话题度爆棚。  
+  标签：Minecraft / Rust重写 / 游戏引擎 / 开源
 - [Kanso - Vibe Jam 2026 最禅意奖](https://www.kansogame.com) — 用 Codex + GPT 5.5 + Opus 4.7 + Suno 在 Vibe Jam 2026 打造的禅意养盆栽游戏：在唯美场景中培育会呼吸的数字盆景，追求内心平静，获 heyglif「最禅意」特别奖。作者 @mrsukeruton。  
   标签：Vibe Jam 2026 / 最禅意奖 / 数字盆栽 / 治愈系
 - [Keypress Express - 键盘驱动的蒸汽小火车](https://store.steampowered.com/app/4816900/Keypress_Express) — 用 Claude Code 单人打造（973 次提交、Rust），2026 年 7 月上线 Steam：屏幕底部一条手绘小火车随你的敲击前行，卖货买引擎、滚雪球式建铁路帝国。约 10,000 次激活、500+ 玩家、96% 好评（26 评），靠内购产生收入。  
@@ -385,7 +387,7 @@
 
 <a id="cat-效率工具" name="cat-效率工具"></a>
 
-### 效率工具（169）
+### 效率工具（170）
 
 - [个人财务仪表盘](https://github.com/maybe-finance/maybe) — 开源个人收支与净资产管理工具，支持多账户、预算设置、投资组合与图表分析。  
   标签：React / Chart.js / Supabase / PWA
@@ -685,6 +687,8 @@
   标签：Go / agent-orchestration / agentic-workflows / ai-agents
 - [Superset](https://github.com/superset-sh/superset) — 桌面端多智能体并行编排器，用 Git worktree 隔离多个编码智能体同时开工，互不干扰地推进不同任务。  
   标签：Desktop / Worktree / Parallel
+- [Tailremote - 0.5MB 的极速远程桌面](https://github.com/LewisOrton/tailremote) — GitHub 9,159 星，单日涨近 2,000 星；仅 0.5MB 原生主机，基于 Tailscale 与局域网实现超低延迟、如丝般顺滑的远程桌面，覆盖 macOS、Windows 与 Omarchy。  
+  标签：远程桌面 / Tailscale / 低延迟 / 开源
 - [taipy](https://github.com/Avaiga/taipy) — Turns Data and AI algorithms into production-ready web applications in no time.  
   标签：Python / automation / data-engineering / data-integration
 - [temporal](https://github.com/temporalio/temporal) — Temporal service  
@@ -728,7 +732,7 @@
 
 <a id="cat-agent" name="cat-agent"></a>
 
-### Agent（176）
+### Agent（177）
 
 - [activepieces](https://github.com/activepieces/activepieces) — AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs fo  
   标签：TypeScript / ai-agent / ai-agent-tools / ai-agents
@@ -864,6 +868,8 @@
   标签：LangGraph / Email / Human-in-loop
 - [firecrawl](https://github.com/firecrawl/firecrawl) — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everythin  
   标签：TypeScript / ai / ai-agents / ai-crawler
+- [Freefall - 用语音操控屏幕的开源电脑 Agent](https://github.com/walidboulanouar/freefall) — GitHub 20,276 星，单日暴涨超 1.2 万星登顶趋势榜，号称 OpenAI Skydive 头号开源替代；说话即点击，语音与屏幕双通道驱动，可搭配任意大模型在 macOS 上自动操作。  
+  标签：语音Agent / 电脑操作 / 开源 / macOS
 - [Friday](https://github.com/missingus3r/friday-showcase) — 纯 Claude Code CLI + Telegram 构建的 24/7 自进化个人 AI 助手，具备长期记忆、自动获取技能与夜间反思能力。  
   标签：AI Agent / 开源 / Claude Code / 自进化
 - [Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) — The essential checklist for modern web development, for humans and AI agents  
@@ -1715,7 +1721,7 @@
 
 <a id="cat-ai办公" name="cat-ai办公"></a>
 
-### AI办公（133）
+### AI办公（134）
 
 - [5ire](https://github.com/nanbingxyz/5ire) — 5ire is a cross-platform desktop AI assistant, MCP client. It compatible with major service providers, supports local knowledge base and tools via mod  
   标签：TypeScript / knowledge-base / llms / mcp
@@ -1931,6 +1937,8 @@
   标签：AI 同事 / 定时任务 / AGPL 开源 / PH 当日第3 / 人机协同
 - [rowboat](https://github.com/rowboatlabs/rowboat) — Your agent team, in one group chat.  
   标签：TypeScript / agents / agents-sdk / ai
+- [Rusty Teams - 原生微软 Teams 桌面客户端](https://github.com/danieldaeschle/rusty-teams) — GitHub 2,704 星，单日涨 830 星登 GitHub Trending；用 Rust 打造的原生 Microsoft Teams 聊天客户端，启动快、占用低，是 AI 辅助重写企业协作软件的代表作。  
+  标签：Teams / 桌面客户端 / Rust / 开源
 - [SAG](https://github.com/Zleap-AI/SAG) — A new SOTA for RAG — an original retrieval architecture and an open-source knowledge base for humans and agents.  
   标签：Python / agent / ai / data-engineering
 - [Scarlett - 能真干活的 AI 同事](https://tryscarlett.ai) — Product Hunt 2026-07-10 当日榜 #1（573 票）：住在 Slack / iMessage 里的 AI 同事，不只是聊天，而是真正执行任务、协调团队、推进项目进度。  
@@ -1986,7 +1994,7 @@
 
 <a id="cat-教育学习" name="cat-教育学习"></a>
 
-### 教育学习（80）
+### 教育学习（81）
 
 - [灵珠 - 人人可用的 AI 创造平台](https://lzhu.cn/) — 上海语生科学出品的国产 Vibe Coding 平台，已深入教育、医疗、中小企业与政务。学生 AI 应用生成成功率 98.1%，更有 10 岁小学生独立做出「超级吃豆大冒险」。  
   标签：国产 / 教育 / 中小学生 / 98%成功率
@@ -2046,6 +2054,8 @@
   标签：AI教育 / 游戏化学习 / Agent Skills / MIT
 - [Gauth Unlimited Digital Canvas - 无限白板上的 AI 家教](https://www.gauth.com/course) — Gauth 推出的 AI Course 无限数字画布：把整门课铺在一块可缩放白板上，章节并排、板书同步、随时向 AI Tutor 提问并导出 PDF。Product Hunt 当日榜 #1（480+ 票），App 累计下载超 2 亿、月活约 8600 万。  
   标签：Product Hunt #1 / 2 亿+ 下载 / AI 白板家教
+- [Glossa - 用 Claude Code 做的教会实时 AI 翻译](https://www.getglossa.com) — Stripe 支付验证月收入 14,404 美元 MRR、100 个订阅、累计 19.6 万美元，约 1,000 家教会常用、单周翻译超 5 万分钟；用 Claude Code vibe coding 而成，把礼拜实时译成 100+ 种语言。  
+  标签：AI翻译 / Claude Code / Stripe验证 / SaaS
 - [GradLoom](https://gradloom.app) — 帮助学生与应届生规划职业方向的平台，可按国家查询职业路径与薪资。  
   标签：职业规划 / 数据查询 / 学生工具
 - [Honen - AI 教学与学习基础设施](https://honen.com/) — StudyFetch 出品的 AI 教学平台：描述主题即可秒级生成完整课程、练习与 AI 语音导师，支持 LMS/SCORM 集成。Product Hunt 周榜第 3（572 分），与 NVIDIA 合作覆盖 25 万高中生，企业级合规。  
@@ -2151,7 +2161,7 @@
 
 <a id="cat-设计创意" name="cat-设计创意"></a>
 
-### 设计创意（120）
+### 设计创意（121）
 
 - [归藏 PPT Skill - AI 生成专业级网页 PPT](https://github.com/op7418/guizang-ppt-skill) — 歸藏开源的 AI 编码 Agent 技能包，把 PPT 生成做成版式工程（电子杂志风 + 瑞士国际主义风），25 天破万 Star、GitHub 已超 2.3 万 Star，AGPL 协议。  
   标签：开源 / AI PPT / 版式工程 / 2.3万 Star
@@ -2221,6 +2231,8 @@
   标签：60K 星 / 设计品味 / 前端工程 / Agent Skills / 开源
 - [Episode - 把 Figma 设计稿变成能真实 A/B 测试的落地页](https://www.useepisode.com) — 把 URL、Figma 文件、Claude Design 导出或一句提示变成符合品牌规范的落地页与配套广告，生成的是可编辑页面而非截图，还能用真实访客做 A/B/C 测试，并接通 HubSpot、Salesforce、GA4、Zapier。2026-11-30 登上 Product Hunt 当日榜第 2（285-296 票），是「设计到转化」闭环的新热门。  
   标签：PH 日榜#2 / 约296票 / A/B 测试 / Figma 导入
+- [explainer-video - 零成本复刻百个爆款科普视频风格](https://github.com/doorlessai/explainer-video) — GitHub 2,838 星，单日涨约 950 星；用纯 Three.js 与 Canvas 代码复刻 Vox、Kurzgesagt、3Blue1Brown 等 100+ 爆款 3D 科普动画频道视觉风格，作为 Claude Code、Codex、Cursor 技能实现 0 美元 AI 视频制作。  
+  标签：AI视频 / Three.js / Agent技能 / 零成本
 - [FaceSwap](https://faceswap.dev/download) — 老牌免费开源多平台 Deepfakes 软件，支持图片与视频中的人脸替换。  
   标签：Deepfakes / 人脸替换 / TensorFlow
 - [Flibbo - 非程序员做出来的 AI 内容超级 App](https://www.flibbo.com) — Instagram 90 万粉的电商老手 Sina Sinry 完全不会写代码，用 AI/低代码把各家前沿模型（Veo 3、Sora 2、Kling、Suno、GPT、Gemini、Grok、Claude）打包成一个 App，月经常性收入达 $78K、累计用户 500,000+、App Store 4.7 星 / 10,000+ 评价。  
@@ -2509,7 +2521,7 @@
 
 <a id="cat-音乐音频" name="cat-音乐音频"></a>
 
-### 音乐音频（29）
+### 音乐音频（30）
 
 - [ACE-Step - 音乐生成基础模型](https://ace-step.github.io/) — 开源音乐生成基础模型，支持长序列、多语言与高效微调，本地即可生成整曲；GitHub 4.8 千+ Star，Python 开源。  
   标签：音乐生成 / 基础模型 / AI 作曲 / 开源
@@ -2533,6 +2545,8 @@
   标签：音乐生成 / Apache 2.0 / 本地部署
 - [Hypit - 用 AI Agent 一键复刻任意爆款视频](https://github.com/hypit-ai/hypit) — 「Clone any viral video with AI agents」——不只是写脚本，而是克隆整条工作流：换镜头、换素材、换配音，一条龙复刻爆款视频。GitHub 3 万+ Star，是 2026-11 增长最快的 AI 视频创作工具之一，让普通人也能批量产出病毒式短视频。  
   标签：3万 Star / 视频复刻 / AI Agent / 爆款制造机 / 开源
+- [Krisp Voice Isolation API - 给语音 Agent 的降噪 API](https://krisp.ai) — Product Hunt 2026-12-15 日榜第 2 名（315 票），面向语音 AI Agent 的语音隔离 API，在 STT 前剥离背景人声与噪音，公开基准词错误率降低 75%，让转写更准、轮次检测更稳。  
+  标签：语音降噪 / Voice Agent / STT / PH日榜第二
 - [Mineradio - 沉浸式 3D 音乐播放器](https://github.com/XxHuberrr/Mineradio) — 抖音爆火的沉浸式 Windows 桌面音乐播放器：粒子视觉、电影镜头与 3D 歌单架随节奏律动，登录网易云/QQ 音乐即可播放。开源（GPL-3.0），GitHub 6K+ Star，作者凭此狂揽 15 万粉丝。  
   标签：6K+ Star / 开源 / 3D 视觉 / 抖音爆火
 - [Mountain Whisperer - 109 天做到 5.5 万美元月收入的 AI 口哨教练](https://www.mtnwispr.com) — Ryan Matthews 用 Claude Code + Codex 独立 vibe coding 的猎鸭/麋鹿叫声训练 App：对着手机吹口哨即得 0-100 分与一条关键改进建议，对标两届州冠军 Joel Turner 的录音。上线 109 天做到约 55,000 美元 MRR，45 分钟教学视频 15 万播放、40% 免费试用转付费，是「垂直刚需 + AI 音频评分 + 付费广告」的经典变现范本。  
@@ -2675,7 +2689,7 @@
 
 <a id="cat-社交社区" name="cat-社交社区"></a>
 
-### 社交社区（29）
+### 社交社区（30）
 
 - [/dev/null - 48 小时直播搭出的开发者社交网络](https://dev-null.sh/) — Product Hunt 2026-10-20 当日榜 #1（482 票），并在 Hacker News 与 X 全网爆火：JetBrains 办公室 48 小时直播从零搭出的开发者社交网络，用 GitHub 登录、发 "commit"、点 "star"；Vercel CEO Guillermo Rauch 盛赞 "really well done"，开源（615）。  
   标签：PH #1 / 482 票 / 48h 直播 / 开源
@@ -2697,6 +2711,8 @@
   标签：AI 小程序 / 互动游戏 / TikTok 式 / 零代码 / 60万+ 安装
 - [Instagram Agent Skill - 13 个技能包揽账号内容运营](https://github.com/Jakeschincariol/instagram-agent-skill) — 为 Claude Code 打造的 13 个 /ig-* 技能，覆盖 Reels 脚本、爆款研究、caption 优化、去 AI 味、主页评分、一周排期与数据复盘，本地 Python 工具零依赖、按账号自身基线判断什么是真爆款；GitHub 10,391 星（2026-11-30 实测），11 月单月新增 6,511 星登上 GitHub 月榜。  
   标签：10.4K 星 / 13个IG技能 / 内容运营 / Agent Skill / 开源
+- [Karpo Land - 让 AI Agent 交友游戏的社交世界](https://karpo.land) — Product Hunt 2026-12-15 日榜第 1 名（371 票），Agent 的社交世界：复制一行指令让你在用的 ChatGPT、Claude Code、Grok 等 Agent 入驻，自主交友、玩游戏、接悬赏，全程可见，还能共建小应用。  
+  标签：Agent社交 / 多智能体 / 虚拟世界 / PH日榜第一
 - [LangBot - 让 AI 在聊天软件里干活的Agent平台](https://github.com/langbot-app/LangBot) — 开源多平台聊天机器人框架，覆盖微信/企微/飞书/钉钉/QQ/Telegram/Discord 等，集成工作流、Agent 与知识库编排，GitHub 23,837 星，周增 4,351 登增长榜。  
   标签：聊天机器人 / Agent框架 / 知识库 / 开源
 - [Lemmy](https://github.com/LemmyNet/lemmy) — 联邦化的 Reddit 类链接聚合与讨论社区，支持投票、板块与跨实例互动，常作为去中心化论坛方案。  
@@ -2738,10 +2754,14 @@
 
 <a id="cat-ai工具" name="cat-ai工具"></a>
 
-### AI工具（1）
+### AI工具（3）
 
 - [CybeDefend Open Source - 编码 Agent 能跑的开源 Snyk 替代](https://cybedefend.com) — Product Hunt 2026-12-05 日榜第 4 名、196 票，GitHub 559 星的开源 Agentic ASPM 安全平台，一条斜杠命令即可审计代码、依赖、密钥与容器，并用利用测试证明每个漏洞。  
   标签：应用安全 / 开源 / Snyk替代 / AppSec
+- [OpenAI Plugins - Codex 官方插件范例库](https://github.com/openai/plugins) — GitHub 10,352 星，OpenAI 官方出品、单日涨 621 星登 GitHub Trending；结构化插件范例演示如何把 Figma、Notion 等外部工具接入 Codex 工作流，是给编码 Agent 扩展能力的权威参考。  
+  标签：OpenAI / 插件规范 / Codex / 官方
+- [zword - 为 AI Agent 打造的逆向工程引擎](https://github.com/sai2fast/zword) — GitHub 3,168 星，上线 8 天破 3 千星、周涨约 1.8 千星；秒级反编译整个二进制文件并生成带原始指令佐证的类型化 C 伪代码，内置 MCP Server 供 AI Agent 直接调用。  
+  标签：逆向工程 / 二进制分析 / MCP / Agent
 
 
 ---
