@@ -2770,15 +2770,15 @@
 
 欢迎通过 Issue 或 Pull Request 推荐优质、真实可达且站内未收录的资源，格式规范见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
-## 加入学习交流群（【豆码涌现】学习站）
+## 加入学习交流群（【豆码涌现】AI 创作 & AI 编程 & AI 办公）
 
 > **想一起折腾 AI、少踩坑、第一时间拿最新资源？欢迎扫码入群**
 >
 > - 群内同步更新：**AI 视频工具 / Agent Skill / Vibe Coding 作品 / DSH 插件 / 开源好书**
 > - 安装报错、选型纠结、想法卡壳，直接发群里一起交流
-> - **群码 7 天内有效**；若提示已过期或满员，加微信 `beancode2665` 备注「**入群**」拉你进来
+> - **群码 7 天内有效（12 月 28 日前）**；若提示已过期或满员，加微信 `beancode2665` 备注「**入群**」拉你进来
 
-<img src="wechat-group-qr-light.png" alt="【豆码涌现】学习站微信群二维码" width="220" />
+<img src="wechat-group-qr-light.png" alt="【豆码涌现】AI创作&AI编程&AI办公微信群二维码" width="220" />
 
 ## 联系作者与关注主理人（豆奶与程序猫）
 
