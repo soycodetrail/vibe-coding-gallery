@@ -21,6 +21,7 @@
 - [DeepSeek Harness 插件库](https://github.com/soycodetrail/deepseek-harness-plugins) · [主站模块](https://soycodetrail.top/dsh-plugins) · [在线浏览](https://soycodetrail.github.io/deepseek-harness-plugins/)
 - [AI 技能工坊](https://github.com/soycodetrail/ai-skills-workshop) · [主站模块](https://soycodetrail.top/skills) · [在线浏览](https://soycodetrail.github.io/ai-skills-workshop/)
 - [开源书籍宝库](https://github.com/soycodetrail/ai-books-treasury) · [主站模块](https://soycodetrail.top/books) · [在线浏览](https://soycodetrail.github.io/ai-books-treasury/)
+- [AI 视频工具与 Skill](https://github.com/soycodetrail/ai-video-tools-and-skills) · [主站模块](https://soycodetrail.top/ai-video) · [在线浏览](https://soycodetrail.github.io/ai-video-tools-and-skills/)
 
 <a id="内容导航" name="内容导航"></a>
 
