@@ -8,15 +8,15 @@
 
 > 精选全球爆火的 AI 辅助开发作品——好玩、实用、灵感满满
 >
-> 隶属于 **豆码涌现学习站（BeanCode Emergence）** — 面向青少儿与终身学习者的 AI 教育生态（AI 素养筑基 + AI 编程 / AI 创作 / AI 办公三大实战方向）。
+> 隶属于 **豆码涌现（BeanCode Emergence）** — 面向青少儿与终身学习者的 AI 教育生态（AI 素养筑基 + AI 编程 / AI 创作 / AI 办公三大实战方向）。
 >
 > **快捷直达**：[主站模块](https://soycodetrail.top/vibe-coding) · [在线浏览（可搜索筛选）](https://soycodetrail.github.io/vibe-coding-gallery/) · [豆码涌现全站](https://soycodetrail.top) · [推荐资源](CONTRIBUTING.md)
 >
 > **关注我们**：小红书「豆奶与程序猫」 · 微信 `beancode2665` · [B站](https://search.bilibili.com/upuser?keyword=%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB) · [抖音](https://www.douyin.com/search/%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB?type=user) · [GitHub @soycodetrail](https://github.com/soycodetrail)
 >
-> 最近同步：`2026-12-18 04:02:25 UTC`（由脚本自动同步自 豆码涌现学习站（BeanCode Emergence））
+> 最近同步：`2026-12-18 04:02:25 UTC`（由脚本自动同步自 豆码涌现（BeanCode Emergence））
 
-## 系列展示站（豆码涌现学习站（BeanCode Emergence） · 更多精选内容）
+## 系列展示站（豆码涌现（BeanCode Emergence） · 更多精选内容）
 
 - [DeepSeek Harness 插件库](https://github.com/soycodetrail/deepseek-harness-plugins) · [主站模块](https://soycodetrail.top/dsh-plugins) · [在线浏览](https://soycodetrail.github.io/deepseek-harness-plugins/)
 - [AI 技能工坊](https://github.com/soycodetrail/ai-skills-workshop) · [主站模块](https://soycodetrail.top/skills) · [在线浏览](https://soycodetrail.github.io/ai-skills-workshop/)
@@ -2794,4 +2794,4 @@
 - **GitHub**：[soycodetrail](https://github.com/soycodetrail)
 - **合作 / 交流邮箱**：1019296134@qq.com
 
-> 内容源自 [豆码涌现学习站（BeanCode Emergence） · https://soycodetrail.top](https://soycodetrail.top)，转载请注明出处并保留上述联系方式。
+> 内容源自 [豆码涌现（BeanCode Emergence） · https://soycodetrail.top](https://soycodetrail.top)，转载请注明出处并保留上述联系方式。

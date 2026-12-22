@@ -1,6 +1,6 @@
 # 贡献指南（Vibe Coding 作品展）
 
-感谢你参与共建 **豆码涌现学习站（BeanCode Emergence）** 系列开源资源库。
+感谢你参与共建 **豆码涌现（BeanCode Emergence）** 系列开源资源库。
 
 ## 推荐新资源的标准
 
