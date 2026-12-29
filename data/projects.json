@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T04:02:25.279Z",
+  "updatedAt": "2026-12-29T22:01:12.338Z",
   "items": [
     {
       "name": "Todo App - Apple 风格",
@@ -21003,6 +21003,166 @@
       "icon": "",
       "bg": "linear-gradient(135deg, #1E5A3A 0%, #35A06B 100%)",
       "tool": "Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "Cinetic - 让编码 Agent 执导电影级产品发布片",
+      "desc": "GitHub 15,727 星、MIT 开源，曾以单日涨超 1,360 星登顶 GitHub Trending；装上它后 Claude Code、Codex 能按一句 brief 写脚本、用 Remotion 编排动画、卡点配乐并输出 1920×1080@60fps 成片与可编辑源码。",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "category": "设计创意",
+      "tags": [
+        "AI视频",
+        "Remotion",
+        "Agent技能",
+        "开源"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4C1D3A 0%, #B0457A 100%)",
+      "tool": "Claude Code / Codex",
+      "hot": 0
+    },
+    {
+      "name": "Google GNM - 开源参数化 3D 数字人基础模型",
+      "desc": "GitHub 11,365 星、Apache-2.0，Google 开源的参数化 3D 人像生态（GNM Head 等），含眼球、牙齿、舌头等内部解剖结构与 OpenXR 表情通道，只用授权或合成数据训练，为 3D 创作与 AI 视觉提供可复用底座。",
+      "url": "https://google.github.io/GNM/",
+      "category": "AI 工具",
+      "tags": [
+        "3D数字人",
+        "开源模型",
+        "Apache-2.0",
+        "OpenXR"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1B3B4A 0%, #3D8FA6 100%)",
+      "tool": "Google Research / JAX",
+      "hot": 0
+    },
+    {
+      "name": "NVIDIA NOCA - 英伟达开源的安全电脑操作 Agent",
+      "desc": "GitHub 14,462 星、Apache-2.0，NVIDIA 官方开源电脑操作 Agent 与 CLI，在隔离目标机上覆盖桌面、浏览器与终端工作流；Product Hunt 2026-12-29 日榜第 4 名（119 票）。",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "category": "Agent",
+      "tags": [
+        "Computer Use",
+        "开源",
+        "Agent CLI",
+        "桌面自动化"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #15302B 0%, #2E7D68 100%)",
+      "tool": "NVIDIA 开源",
+      "hot": 0
+    },
+    {
+      "name": "Smooth - 用 Rust 重写的 Windows 11 桌面体验",
+      "desc": "GitHub 11,926 星、GPL-3.0，上线 5 天破万星：为 Windows 11 打造的全新顶栏、主面板、开始菜单与窗口切换器，用 Rust 实现，给系统桌面一次「重做皮肤」级的高颜值升级。",
+      "url": "https://github.com/fursonek/smooth",
+      "category": "效率工具",
+      "tags": [
+        "Windows 11",
+        "Rust",
+        "桌面增强",
+        "开源"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #3D2A12 0%, #9A6A22 100%)",
+      "tool": "Rust",
+      "hot": 0
+    },
+    {
+      "name": "TinyDroid - 50MB 内存跑完整 Android 模拟器",
+      "desc": "GitHub 2,096 星，上线两天破两千星：单进程、无虚拟机的 Android 11 模拟器，整套系统只占约 50MB 内存，在 Windows、Linux 和浏览器里都能直接跑 App。",
+      "url": "https://github.com/zhinea/tinydroid",
+      "category": "效率工具",
+      "tags": [
+        "Android模拟器",
+        "无虚拟机",
+        "浏览器运行",
+        "开源"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #1E2A5A 0%, #4763C4 100%)",
+      "tool": "C / WebAssembly",
+      "hot": 0
+    },
+    {
+      "name": "PocketNT - 在 Android 手机上原生跑 Windows 程序",
+      "desc": "GitHub 2,333 星、GPL-3.0，上线四天破两千星：自带用户态 NT 内核，ARM64 原生运行、x64 与 32 位 x86 通过 Windows 自带转译层执行，无需虚拟机即可在 Android 手机上跑 Windows 应用。",
+      "url": "https://pocketnt.com",
+      "category": "效率工具",
+      "tags": [
+        "Windows on Android",
+        "用户态内核",
+        "免虚拟机",
+        "开源"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #2B1B3D 0%, #6E4AA8 100%)",
+      "tool": "C++ / Android",
+      "hot": 0
+    },
+    {
+      "name": "GFlow4AI - 给 AI Agent 用的开源 Google Flow 创作工作室",
+      "desc": "GitHub 2,063 星，上线首日即冲上趋势榜：免费开源的 Windows 工作室，让 Claude、ChatGPT、Cursor 等任意 MCP/REST Agent 用你自己的 Google Flow 账号生成图片与视频，MIT 许可。",
+      "url": "https://gflow4ai.andrewbabo.com",
+      "category": "设计创意",
+      "tags": [
+        "AI创作",
+        "MCP",
+        "Google Flow",
+        "开源"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #4A2010 0%, #C0622A 100%)",
+      "tool": "MCP / Claude",
+      "hot": 0
+    },
+    {
+      "name": "git.gp - 把 GitHub 提交记录变成赛车游戏",
+      "desc": "由 Mintlify 创始人 Han Wang 打造，Product Hunt 2026-12-24 日榜第 2 名（190 票、8 条评论）：输入 GitHub 用户名，系统读取近 365 天贡献格子生成城市赛道，可挑战最快圈、与好友完成「主场/客场」对战并生成成绩海报。",
+      "url": "https://git.gp",
+      "category": "游戏",
+      "tags": [
+        "GitHub",
+        "赛车游戏",
+        "数据可视化",
+        "PH日榜第二"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #0F3D2E 0%, #2E8F6A 100%)",
+      "tool": "Codex / Claude Code",
+      "hot": 0
+    },
+    {
+      "name": "NotClass - 不替你想答案的白板 AI 老师",
+      "desc": "Product Hunt 2026-12-28 日榜第 9 名（92 票、11 条评论），由 Chris Messina 推荐：AI 老师在共享白板上边画边讲，先演一遍你的猜想再追问下一步，把「懂了」留成待验证的理解，是 AI 素养与自主学习的教育新范式。",
+      "url": "https://www.notclass.com",
+      "category": "教育学习",
+      "tags": [
+        "AI教育",
+        "白板教学",
+        "自主学习",
+        "PH日榜第九"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #2A3348 0%, #5E76A8 100%)",
+      "tool": "AI Tutor",
+      "hot": 0
+    },
+    {
+      "name": "Recupra - 帮诊所把空置号源变成收入的 AI 语音 Agent",
+      "desc": "Product Hunt 2026-12-22 日榜第 3 名（265 票、43 条评论），用 Claude Code 打造：自动识别取消、爽约与逾期复诊患者，打电话发短信把他们重新约回并写入 EHR，诊所按实际到诊付费，已有诊所每月填满 100+ 预约。",
+      "url": "https://recupra.com",
+      "category": "医疗健康",
+      "tags": [
+        "医疗健康",
+        "语音Agent",
+        "AI办公",
+        "PH日榜第三"
+      ],
+      "icon": "",
+      "bg": "linear-gradient(135deg, #3B1424 0%, #A8325C 100%)",
+      "tool": "Claude Code / Retell AI",
       "hot": 0
     }
   ],

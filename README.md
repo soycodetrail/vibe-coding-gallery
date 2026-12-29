@@ -1,7 +1,7 @@
 # Vibe Coding 作品展
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Items](https://img.shields.io/badge/items-1324-2563eb)](https://soycodetrail.github.io/vibe-coding-gallery/)
+[![Items](https://img.shields.io/badge/items-1334-2563eb)](https://soycodetrail.github.io/vibe-coding-gallery/)
 [![Categories](https://img.shields.io/badge/categories-14-059669)](#内容导航)
 [![Live Showcase](https://img.shields.io/badge/Live-GitHub%20Pages-0ea5e9)](https://soycodetrail.github.io/vibe-coding-gallery/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-16a34a)](CONTRIBUTING.md)
@@ -14,7 +14,7 @@
 >
 > **关注我们**：小红书「豆奶与程序猫」 · 微信 `beancode2665` · [B站](https://search.bilibili.com/upuser?keyword=%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB) · [抖音](https://www.douyin.com/search/%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB?type=user) · [GitHub @soycodetrail](https://github.com/soycodetrail)
 >
-> 最近同步：`2026-12-18 04:02:25 UTC`（由脚本自动同步自 豆码涌现（BeanCode Emergence））
+> 最近同步：`2026-12-29 22:01:12 UTC`（由脚本自动同步自 豆码涌现（BeanCode Emergence））
 
 ## 系列展示站（豆码涌现（BeanCode Emergence） · 更多精选内容）
 
@@ -25,22 +25,22 @@
 
 <a id="内容导航" name="内容导航"></a>
 
-## 内容导航（1324 个精选条目 / 14 个分类）
+## 内容导航（1334 个精选条目 / 14 个分类）
 
 > 各分类内部按热度优先、同热度按名称排序；点击任意分类即可跳转，也可在[在线卡片站](https://soycodetrail.github.io/vibe-coding-gallery/)中按关键字与标签即时筛选。
 
 - [Web 应用](#cat-web-应用)（73）
-- [游戏](#cat-游戏)（92）
-- [效率工具](#cat-效率工具)（170）
-- [Agent](#cat-agent)（177）
-- [AI 工具](#cat-ai-工具)（267）
+- [游戏](#cat-游戏)（93）
+- [效率工具](#cat-效率工具)（173）
+- [Agent](#cat-agent)（178）
+- [AI 工具](#cat-ai-工具)（268）
 - [金融财经](#cat-金融财经)（43）
 - [AI办公](#cat-ai办公)（134）
-- [教育学习](#cat-教育学习)（81）
-- [设计创意](#cat-设计创意)（121）
+- [教育学习](#cat-教育学习)（82）
+- [设计创意](#cat-设计创意)（123）
 - [电商营销](#cat-电商营销)（54）
 - [音乐音频](#cat-音乐音频)（30）
-- [医疗健康](#cat-医疗健康)（49）
+- [医疗健康](#cat-医疗健康)（50）
 - [社交社区](#cat-社交社区)（30）
 - [AI工具](#cat-ai工具)（3）
 
@@ -199,7 +199,7 @@
 
 <a id="cat-游戏" name="cat-游戏"></a>
 
-### 游戏（92）
+### 游戏（93）
 
 - [《八十亿分之一》One in 8 Billion](https://1in8b.life) — 韩国开发者 Jin's Earth 用 Claude Opus 约 4 小时开发的人生模拟互动作品，单帖 5700 万+ 浏览、《勇者斗恶龙》堀井雄二转发、2 万+ 同时在线，是 vibe coding 的现象级叙事实验。  
   标签：5700万浏览 / 堀井雄二转发 / 2万+在线 / 人生模拟
@@ -291,6 +291,8 @@
   标签：Vibe Jam 2026 / 最多传送奖 / 2D 赛车 / 2 秒加载
 - [GeoSports - 用 Claude Code 12 小时搓出的地理问答爆款](https://geosports.app) — 体育创作者 Frank Michael Smith 用 Claude Code 12 小时做出每日体育地理问答游戏，5 个月狂揽 1500 万+ 次游玩、约 70 万月活，Pro 订阅月入约 $4 万，两度登上全美电视，App Store 4.9 星。  
   标签：1500 万+ 游玩 / 月入 $4 万 / App Store 4.9 星
+- [git.gp - 把 GitHub 提交记录变成赛车游戏](https://git.gp) — 由 Mintlify 创始人 Han Wang 打造，Product Hunt 2026-12-24 日榜第 2 名（190 票、8 条评论）：输入 GitHub 用户名，系统读取近 365 天贡献格子生成城市赛道，可挑战最快圈、与好友完成「主场/客场」对战并生成成绩海报。  
+  标签：GitHub / 赛车游戏 / 数据可视化 / PH日榜第二
 - [Grid Golf](https://gridgolf.netlify.app) — 高尔夫主题网格解谜游戏，规划最短杆数把球送进洞，规则简单越玩越烧脑。  
   标签：解谜 / 休闲 / 策略
 - [HALDANE-4](https://haldane4.denisbondare.com) — Vibe Jam 2026 获 Cursor 官方「最具原创性」特别奖（$1,000），科幻 4X 策略游戏，宏大的太空文明叙事。  
@@ -388,7 +390,7 @@
 
 <a id="cat-效率工具" name="cat-效率工具"></a>
 
-### 效率工具（170）
+### 效率工具（173）
 
 - [个人财务仪表盘](https://github.com/maybe-finance/maybe) — 开源个人收支与净资产管理工具，支持多账户、预算设置、投资组合与图表分析。  
   标签：React / Chart.js / Supabase / PWA
@@ -638,6 +640,8 @@
   标签：9.4K 星 / 旧手机改造 / 桌面控制台 / 124小组件 / 开源
 - [Plannotator - 让人始终掌控 Agent 的协作评审工作台](https://github.com/backnotprop/plannotator) — 「Stay in the loop」的 Agent 工作台：把规划、决策、标注、代码评审和团队反馈收拢到一处，一条命令即可把所有人意见回传给 Agent。GitHub 1.2 万+ Star，2026-11 GitHub Trending 周榜新秀，精准命中「Agent 能写之后，团队更需要评审与验收」的刚需。  
   标签：1.2万 Star / Agent 评审 / 人机协作 / 代码标注 / Trending 新秀
+- [PocketNT - 在 Android 手机上原生跑 Windows 程序](https://pocketnt.com) — GitHub 2,333 星、GPL-3.0，上线四天破两千星：自带用户态 NT 内核，ARM64 原生运行、x64 与 32 位 x86 通过 Windows 自带转译层执行，无需虚拟机即可在 Android 手机上跑 Windows 应用。  
+  标签：Windows on Android / 用户态内核 / 免虚拟机 / 开源
 - [PopTranslate - 图拉鼎的 Mac 划词翻译与改写神器](https://poptranslate.app/) — 图拉鼎（TuluDing）用 3-4 个月 vibe coding 打造的 macOS 划词翻译 / 改写工具，支持任意界面选中即译、语气改写与润色，是独立开发者借 AI 快速交付桌面生产力工具的标杆案例。  
   标签：macOS 划词翻译 / 图拉鼎 / AI 改写 / 独立开发 / 生产力
 - [Prayer Lock - 先祷告，再解锁手机](https://prayerlock.com) — 基督徒习惯养成 App：打开被锁 App 前先完成一段 AI 生成的祈祷。创始人 Mau Baron 用 Cursor + ChatGPT + Codex 仅 3 天写完，半年做到月营收 $21K、累计 5.8 万下载、App Store 4.9 星，靠 TikTok Spark Ads 把获客成本压到 $3/试用。  
@@ -680,6 +684,8 @@
   标签：Python / agent-infrastructure / ai-agents / automation
 - [SlapMac](https://slapmac.com/) — 开发者用 Claude Code 48 小时做出「拍打 MacBook 会惨叫」的趣味 App，上线 3 天安装破 7000、营收达 $5000，被 500+ 电台报道。  
   标签：病毒传播 / 3 天 5000 美元 / macOS
+- [Smooth - 用 Rust 重写的 Windows 11 桌面体验](https://github.com/fursonek/smooth) — GitHub 11,926 星、GPL-3.0，上线 5 天破万星：为 Windows 11 打造的全新顶栏、主面板、开始菜单与窗口切换器，用 Rust 实现，给系统桌面一次「重做皮肤」级的高颜值升级。  
+  标签：Windows 11 / Rust / 桌面增强 / 开源
 - [sniff 质检一条龙](https://github.com/Aboudjem/sniff) — 一条命令跑完 QA 套件：死链检测、无障碍审计、视觉回归与 Lighthouse 性能评分，适合 vibe coded 站点验收。  
   标签：QA / Accessibility / Lighthouse
 - [social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills) — AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTub  
@@ -698,6 +704,8 @@
   标签：时间统计 / 计时 / 仪表盘
 - [Tinycast - 原生 macOS 启动器](https://github.com/abue-ammar/tinycast) — 全原生 macOS 启动器：极速唤起 App、全局热键、剪贴板历史一站式搞定，无 electron、零卡顿；上线即登顶 GitHub Trending（单日 +1k Star），GitHub 8K+ Star，被独立开发者圈疯传。  
   标签：8K Star / GitHub Trending / macOS 启动器 / 原生
+- [TinyDroid - 50MB 内存跑完整 Android 模拟器](https://github.com/zhinea/tinydroid) — GitHub 2,096 星，上线两天破两千星：单进程、无虚拟机的 Android 11 模拟器，整套系统只占约 50MB 内存，在 Windows、Linux 和浏览器里都能直接跑 App。  
+  标签：Android模拟器 / 无虚拟机 / 浏览器运行 / 开源
 - [ToneAdapt - Cursor 做出的吉他音色匹配 App](https://toneadapt.com/) — 21 岁大学生 Kyan 用 Cursor 一周做出的吉他音色匹配 App，输入歌曲与你的设备即还原对应效果器设置。5 个月破 10 万用户、月营收约 $25K（网页 $11.5K + 移动 $14K），靠日更 3 条短视频冷启动。  
   标签：$25K/月 / 10 万+ 用户 / 吉他音色 / 短视频冷启动
 - [ToolJet](https://github.com/ToolJet/ToolJet) — Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI  
@@ -733,7 +741,7 @@
 
 <a id="cat-agent" name="cat-agent"></a>
 
-### Agent（177）
+### Agent（178）
 
 - [activepieces](https://github.com/activepieces/activepieces) — AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs fo  
   标签：TypeScript / ai-agent / ai-agent-tools / ai-agents
@@ -973,6 +981,8 @@
   标签：4.8K 星 / n8n 官方 / 个人 Agent / 本地运行 / 开源
 - [nuclear](https://github.com/nukeop/nuclear) — Streaming music player that finds free music for you  
   标签：TypeScript / desktop-app / linux / mac
+- [NVIDIA NOCA - 英伟达开源的安全电脑操作 Agent](https://github.com/NVIDIA/NOCA) — GitHub 14,462 星、Apache-2.0，NVIDIA 官方开源电脑操作 Agent 与 CLI，在隔离目标机上覆盖桌面、浏览器与终端工作流；Product Hunt 2026-12-29 日榜第 4 名（119 票）。  
+  标签：Computer Use / 开源 / Agent CLI / 桌面自动化
 - [oh-my-pi](https://github.com/can1357/oh-my-pi) — ⌥ Coding agent with the IDE wired in. Built by Stencil Labs.  
   标签：TypeScript / ai-agent / ai-coding-agent / anthropic
 - [Omni - 本地工作流变云端长时 Agent](https://xpander.ai/omni) — xpander 出品的 AI 工程师：把本地的 Claude/Codex 工作流部署成可调度的云端长时运行智能体，自动测试、比较模型、调试失败运行，可团队共享。Product Hunt 381 票（2026-08-17）。  
@@ -1092,7 +1102,7 @@
 
 <a id="cat-ai-工具" name="cat-ai-工具"></a>
 
-### AI 工具（267）
+### AI 工具（268）
 
 - [9router](https://github.com/decolua/9router) — Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback,  
   标签：JavaScript / ai-agents / ai-gateway / anthropic
@@ -1310,6 +1320,8 @@
   标签：Shell / cursor / error / 25.9k Stars
 - [go-stock](https://github.com/ArvinLovegood/go-stock) — AI赋能股票分析：AI加持的股票分析/选股工具。股票行情获取，AI热点资讯分析，AI资金/财务分析，涨跌报警推送。支持A股，港股，美股。支持市场整体/个股情绪分析，AI辅助选股等。数据全部保留在本地。支持DeepSeek，OpenAI， Ollama，LMStudio，AnythingLLM，硅基流  
   标签：Go / ai-tools / deepseek / golang
+- [Google GNM - 开源参数化 3D 数字人基础模型](https://google.github.io/GNM/) — GitHub 11,365 星、Apache-2.0，Google 开源的参数化 3D 人像生态（GNM Head 等），含眼球、牙齿、舌头等内部解剖结构与 OpenXR 表情通道，只用授权或合成数据训练，为 3D 创作与 AI 视觉提供可复用底座。  
+  标签：3D数字人 / 开源模型 / Apache-2.0 / OpenXR
 - [Google Skills - 谷歌官方 Agent Skills 标准库](https://github.com/google/skills) — Google 官方为 Claude Code、Cursor、Codex 等 40+ 编码 Agent 打造的 Agent Skills 集合，覆盖 Google 搜索、地图、Gemini、Workspace 等产品能力，一行 npx skills add 即可安装。GitHub 24,451（REST API 2026-11-20 实测），是继 Anthropic Skills 之后又一官方技能标准，把大厂工具链直接装进你的 Agent。  
   标签：2.4万 Star / Google 官方 / Agent Skills / 编码 Agent / 开源
 - [google-ads-meta-ads-mcp](https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp) — Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + Google Analytics MCP (GA4) + Search Console in one hosted remote MCP for Claude, ChatGPT, Cu  
@@ -1995,7 +2007,7 @@
 
 <a id="cat-教育学习" name="cat-教育学习"></a>
 
-### 教育学习（81）
+### 教育学习（82）
 
 - [灵珠 - 人人可用的 AI 创造平台](https://lzhu.cn/) — 上海语生科学出品的国产 Vibe Coding 平台，已深入教育、医疗、中小企业与政务。学生 AI 应用生成成功率 98.1%，更有 10 岁小学生独立做出「超级吃豆大冒险」。  
   标签：国产 / 教育 / 中小学生 / 98%成功率
@@ -2101,6 +2113,8 @@
   标签：JavaScript / ai / coreml / deep-learning
 - [Nora AI](https://noratutor.xyz) — 支持视频对话的 AI 家教应用，可根据学生情况制定学习计划。  
   标签：AI 家教 / 视频对话 / LLM
+- [NotClass - 不替你想答案的白板 AI 老师](https://www.notclass.com) — Product Hunt 2026-12-28 日榜第 9 名（92 票、11 条评论），由 Chris Messina 推荐：AI 老师在共享白板上边画边讲，先演一遍你的猜想再追问下一步，把「懂了」留成待验证的理解，是 AI 素养与自主学习的教育新范式。  
+  标签：AI教育 / 白板教学 / 自主学习 / PH日榜第九
 - [Obsidian Skills - 让 AI Agent 读懂你的知识库](https://github.com/obsidianmd/obsidian-skills) — Obsidian 官方出品的 Agent Skills，教 AI 助手原生使用 Obsidian 与 Markdown、Bases、JSON Canvas 等开放格式，让笔记库变成可被 Agent 读写的结构化知识；GitHub 53,961 星，官方维护持续更新。  
   标签：54K 星 / Obsidian 官方 / 知识管理 / PKM / 开源
 - [onnx](https://github.com/onnx/onnx) — Open standard for machine learning interoperability  
@@ -2162,7 +2176,7 @@
 
 <a id="cat-设计创意" name="cat-设计创意"></a>
 
-### 设计创意（121）
+### 设计创意（123）
 
 - [归藏 PPT Skill - AI 生成专业级网页 PPT](https://github.com/op7418/guizang-ppt-skill) — 歸藏开源的 AI 编码 Agent 技能包，把 PPT 生成做成版式工程（电子杂志风 + 瑞士国际主义风），25 天破万 Star、GitHub 已超 2.3 万 Star，AGPL 协议。  
   标签：开源 / AI PPT / 版式工程 / 2.3万 Star
@@ -2206,6 +2220,8 @@
   标签：PH 日榜 #4 / 287 票 / 本地 AI 剪辑 / XML 导出
 - [Chronicle 2.0 - 避开「AI 味」的 AI 演示文稿](https://chroniclehq.com) — Chronicle 把笔记 / 提示 / 已有幻灯片变成品牌一致、不像 AI 生成的高质量演示稿，靠对话式反复打磨成片。Product Hunt 周榜 #1（716-766 票），2026 年 AI 演示工具口碑之选。  
   标签：PH 周榜 #1 / 716-766 票 / 品牌一致 / 对话式打磨
+- [Cinetic - 让编码 Agent 执导电影级产品发布片](https://github.com/Leonxlnx/cinetic) — GitHub 15,727 星、MIT 开源，曾以单日涨超 1,360 星登顶 GitHub Trending；装上它后 Claude Code、Codex 能按一句 brief 写脚本、用 Remotion 编排动画、卡点配乐并输出 1920×1080@60fps 成片与可编辑源码。  
+  标签：AI视频 / Remotion / Agent技能 / 开源
 - [Claude Directory](https://github.com/pulkitxm/claude-directory) — 用 Claude 构建的 AI 生成 UI 实验集合，包含 Hero 区块、GLSL 着色器、设计系统与 3D 组件等作品。  
   标签：GLSL / UI 实验 / Three.js
 - [Clayzo - 给编码 Agent 用的动画引擎](https://clayzo.com) — 获 Afore Capital 投资的「编码 Agent 动画引擎」：一句 npx 命令装进 Claude Code、Codex、Cursor，你只描述运动效果，Agent 写动画、看结果、自动迭代，导出视频或直接在网页实时播放，WebGL 播放器体积仅 Rive 的零头。上线登上 Product Hunt 2026-11-02 日榜（194 票），把动画制作从手工关键帧变成一句话的事，是 design-meets-coding 的热门新工具。  
@@ -2252,6 +2268,8 @@
   标签：AI演示 / 1亿用户 / 文档生成 / 网页
 - [Garden Skills - 中文社区的 Agent Skills 花园](https://github.com/ConardLi/garden-skills) — ConardLi（程序猿小卡）开源的中文 Agent Skills 合集：motion-showreel 用代码生成产品短片、web-design-engineer 精修网页设计、gpt-image-2 海报与 UI 视觉、beautiful-article 把 PDF/链接排版成精美文章、kb-retriever 分层检索本地知识库。GitHub 15,494（API 实测），MIT 协议，是中文圈最实用的 Skills 工具箱。  
   标签：1.5万 Star / 中文开源 / Agent Skills / 网页设计 / MIT
+- [GFlow4AI - 给 AI Agent 用的开源 Google Flow 创作工作室](https://gflow4ai.andrewbabo.com) — GitHub 2,063 星，上线首日即冲上趋势榜：免费开源的 Windows 工作室，让 Claude、ChatGPT、Cursor 等任意 MCP/REST Agent 用你自己的 Google Flow 账号生成图片与视频，MIT 许可。  
+  标签：AI创作 / MCP / Google Flow / 开源
 - [Glam AI - 趋势模板生成视觉内容](https://glam.ai) — 面向创作者的 AI 视觉内容工厂：从 2000+ 每日更新的社媒爆款模板里挑趋势，上传一张照片即可生成 viral 级图片/短视频。移动端累计 1600 万+ 月下载，2026-03 网页版登 Product Hunt 当日 #2（589 票），把「追趋势」变成零门槛创作。  
   标签：PH 当日 #2 / 1600万月下载 / 趋势模板 / 创作者
 - [Glam Up - 非技术创始人做的 AI 美妆顾问](https://glamup.ai/) — 非技术创始人 Nicole 与合伙人用 AI 辅助（React Native）做出 AI 美妆顾问，上传自拍即获脸型、肤色与妆容分析；Google Play 100 万+ 下载、约 $15 万月经常性收入、半年破百万用户。  
@@ -2587,7 +2605,7 @@
 
 <a id="cat-医疗健康" name="cat-医疗健康"></a>
 
-### 医疗健康（49）
+### 医疗健康（50）
 
 - [AbMaxx - AI 腹肌教练，月入 4.7 万美元](https://abmaxx.app) — 拍照分析你的腹部形态、按体格与目标定制训练计划并追踪进度；RevenueCat 验证近 30 天收入 $47,034、MRR $24,302、6,924 个付费订阅、App Store 4.7 分（2,460 评分）（TrustMRR 2026-11-30），Lovable vibe coding 出来的健身变现爆款。  
   标签：$47K月收入 / AI健身 / 6924订阅 / 4.7分 / Vibe Coding
@@ -2667,6 +2685,8 @@
   标签：医疗 / 诊后随访 / 医生自研 / 黑客松前三
 - [PyHealth](https://github.com/sunlabuiuc/PyHealth) — A deep learning toolkit for healthcare AI: EHR (MIMIC, eICU, OMOP), clinical text, signals and imaging. 30+ models, reproducible pipelines.  
   标签：Python / benchmark / clinical-data / clinical-nlp
+- [Recupra - 帮诊所把空置号源变成收入的 AI 语音 Agent](https://recupra.com) — Product Hunt 2026-12-22 日榜第 3 名（265 票、43 条评论），用 Claude Code 打造：自动识别取消、爽约与逾期复诊患者，打电话发短信把他们重新约回并写入 EHR，诊所按实际到诊付费，已有诊所每月填满 100+ 预约。  
+  标签：医疗健康 / 语音Agent / AI办公 / PH日榜第三
 - [seismometer](https://github.com/epic-open-source/seismometer) — AI model evaluation with a focus on healthcare  
   标签：Jupyter Notebook / health-ai / healthcare / 273 Stars
 - [Stateshift - 非程序员用 Claude Code 重构的焦虑自救 App](https://stateshift.app) — 一套 15 天呼吸与身体练习 program，帮用户重建焦虑背后的神经系统模式。创始人 Jonny Miller 自称「这辈子没写过一行代码」，用 Claude Code + Codex 花几周独立重构整个 App，$200/月 Claude Code 占其技术栈约 95%。TrustMRR 经 RevenueCat 验证：近 30 天 $14,726、MRR $7,970、累计 $129,683（2026-12-07 实测），App Store 4.8 星。  
